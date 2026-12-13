@@ -1,11 +1,11 @@
 {
-        "bangla": "বাংলা",
-        "eng": "English",
-        "math": "গণিত",
-        "gk": "সাধারণ জ্ঞান",
+        "Non_IT_Job": "নন-আইটি জব",
+        "Ramayana": "রামায়ণ",
+        "Mahabharata": "মহাভারত",
+        "IT_Job": "আইটি জব",
+        "Puranas": "পুরাণ",
         "Vedas": "বেদ",
         "Upanishad":"উপনিষদ",
-        "Non_IT_Job": "নন-আইটি জব",
         "Satyartha_Prakash": "সত্যার্থ প্রকাশ",
         "term": "গ্রন্থ",
         "subtitles": [
