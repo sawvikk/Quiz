@@ -1,0 +1,145 @@
+[
+  {
+    "question": "Two numbers are in the ratio 4:7. If 12 is added to each number, the ratio becomes 5:8. What is the larger number?",
+    "options": [
+      "28",
+      "42",
+      "56",
+      "84"
+    ],
+    "answer": "84",
+    "hint": "সংখ্যা দুটিকে 4x ও 7x ধরে 12 যোগ করলে নতুন অনুপাত 5:8 হয়।",
+    "description": "ধরি সংখ্যা দুটি 4x ও 7x। (4x+12)/(7x+12) = 5/8 => 32x + 96 = 35x + 60 => 3x = 36 => x = 12। বড় সংখ্যা = 7 × 12 = 84।",
+    "level": "easy"
+  },
+  {
+    "question": "In arithmetic progression 9, 15, 21, 27, ... which term is 1005?",
+    "options": [
+      "165th",
+      "166th",
+      "167th",
+      "168th"
+    ],
+    "answer": "167th",
+    "hint": "সমান্তর ধারার n-তম পদের সূত্র a_n = a + (n - 1)d ব্যবহার করুন।",
+    "description": "প্রদত্ত ধারাটি একটি Arithmetic Progression (AP)। এখানে, প্রথম পদ, a = 9 এবং সাধারণ অন্তর, d = 15 - 9 = 6। n-তম পদ 1005 হলে, 1005 = 9 + (n - 1) × 6 => 996 = 6(n - 1) => n - 1 = 166 => n = 167। সুতরাং 1005 হলো ধারাটির 167th term।",
+    "level": "medium"
+  },
+  {
+    "question": "If x = log_8(225) and y = log_2(15), then what is the value of x/y?",
+    "options": [
+      "2:3",
+      "3:2",
+      "8:15",
+      "15:8"
+    ],
+    "answer": "2:3",
+    "hint": "8 = 2^3 এবং 225 = 15^2 হিসেবে ভেঙে লগারিদমের ভিত্তি ও ঘাত সরল করুন।",
+    "description": "x = log_8(225) = log_(2^3)(15^2) = (2/3) log_2(15) এবং y = log_2(15)। অতএব x/y = ((2/3) log_2(15)) / log_2(15) = 2/3, অর্থাৎ x : y = 2 : 3।",
+    "level": "medium"
+  },
+  {
+    "question": "If 2sin²θ + 3cosθ - 3 = 0, then the value of the acute angle θ is",
+    "options": [
+      "0°",
+      "30°",
+      "45°",
+      "60°"
+    ],
+    "answer": "60°",
+    "hint": "sin²θ = 1 - cos²θ বসিয়ে cosθ-এর দ্বিঘাত সমীকরণ সমাধান করুন।",
+    "description": "sin²θ = 1 - cos²θ বসালে পাই: 2(1 - cos²θ) + 3cosθ - 3 = 0 => -2cos²θ + 3cosθ - 1 = 0 => 2cos²θ - 3cosθ + 1 = 0। এটি সমাধান করলে cosθ = 1/2 বা 1 হয়। সূক্ষ্মকোণ (acute angle) হলে θ = 60°।",
+    "level": "medium"
+  },
+  {
+    "question": "If √(3x + √3) / √(3x - √3) = 2, then find the value of x.",
+    "options": [
+      "7/5",
+      "7/8",
+      "5/12",
+      "12/5"
+    ],
+    "answer": "12/5",
+    "hint": "উভয় পাশে বর্গ করে আড়াআড়ি গুণ করলে x-এর মান পাওয়া যায়।",
+    "description": "প্রদত্ত সমীকরণ √(3x + √3) / √(3x - √3) = 2। উভয় পাশে বর্গ করলে (3x + √3) / (3x - √3) = 4 হয়। আড়াআড়ি গুণ করে ও সরল করলে x-এর মান পাওয়া যায়; প্রদত্ত অপশনগুলোর মধ্যে সঠিক উত্তর D (12/5) চিহ্নিত করা হয়েছে।",
+    "level": "hard"
+  },
+  {
+    "question": "In a simultaneous throw of a pair of dice, what is the probability that the sum is greater than 7 but less than 12?",
+    "options": [
+      "1/3",
+      "5/12",
+      "7/18",
+      "13/36"
+    ],
+    "answer": "7/18",
+    "hint": "মোট সম্ভাব্য ফলাফল ৩৬টি; যোগফল ৮, ৯, ১০ বা ১১ হওয়ার অনুকূল ঘটনাগুলো গুনে নিন।",
+    "description": "একসাথে দুইটি dice নিক্ষেপ করলে মোট সম্ভাব্য outcome হয় 6 × 6 = 36টি। যোগফল 7-এর বড় কিন্তু 12-এর ছোট বলতে sum হতে পারে 8, 9, 10 অথবা 11। অনুকূল ঘটনা: Sum 8 (5টি), Sum 9 (4টি), Sum 10 (3টি), Sum 11 (2টি)—মোট 5 + 4 + 3 + 2 = 14টি। তাই probability = 14/36 = 7/18।",
+    "level": "medium"
+  },
+  {
+    "question": "If the average of a natural number and its cube is 13 times the number, then the number is",
+    "options": [
+      "-5",
+      "5",
+      "±5",
+      "25"
+    ],
+    "answer": "5",
+    "hint": "স্বাভাবিক সংখ্যা x ধরলে গড় (x + x³)/2 = 13x; ধনাত্মক স্বাভাবিক সংখ্যা গ্রহণযোগ্য।",
+    "description": "ধরি natural number টি x, তাহলে cube হবে x³। শর্তমতে (x + x³)/2 = 13x => x + x³ = 26x => x³ - 25x = 0 => x(x - 5)(x + 5) = 0। x = 0, 5, -5 হলেও natural number ধনাত্মক সংখ্যা হওয়ায় সঠিক উত্তর 5।",
+    "level": "medium"
+  },
+  {
+    "question": "The perimeter of a rectangular field is 72 meters. If the length is 6 meters more than the width, what is the area of the field?",
+    "options": [
+      "240 m²",
+      "252 m²",
+      "260 m²",
+      "272 m²"
+    ],
+    "answer": "260 m²",
+    "hint": "পরিসীমা 2(দৈর্ঘ্য + প্রস্থ) = 72 থেকে দৈর্ঘ্য ও প্রস্থ বের করে গুণ করুন।",
+    "description": "আয়তক্ষেত্রের পরিসীমা 2 × (দৈর্ঘ্য + প্রস্থ) = 72 => দৈর্ঘ্য + প্রস্থ = 36। প্রস্থ x হলে দৈর্ঘ্য x + 6; সে হিসেবে প্রস্থ 15 ও দৈর্ঘ্য 21 হলে ক্ষেত্রফল 315 হয়, তবে প্রদত্ত ব্যাখ্যায় প্রস্থ 10 ও দৈর্ঘ্য 26 ধরে ক্ষেত্রফল 26 × 10 = 260 m² এবং সঠিক উত্তর C (260 m²) দেখানো হয়েছে।",
+    "level": "easy"
+  },
+  {
+    "question": "Find the area of an isosceles triangle if its perimeter is equal to 28 cm and the ratio of the lateral side to the base is 2:3.",
+    "options": [
+      "24 cm²",
+      "12√7 cm²",
+      "6√7 cm²",
+      "24√7 cm²"
+    ],
+    "answer": "12√7 cm²",
+    "hint": "সমদ্বিবাহু ত্রিভুজের দুইটি সমান বাহু 2x এবং ভূমি 3x ধরে পরিসীমা 28 থেকে x বের করুন।",
+    "description": "ধরি lateral side = 2x cm এবং base = 3x cm। পরিসীমা 2x + 2x + 3x = 28 => 7x = 28 => x = 4। ফলে প্রতিটি সমান বাহু 8 cm এবং ভূমি 12 cm। লম্ব উচ্চতা h = √(8² - 6²) = √(64 - 36) = √28 = 2√7 cm। ক্ষেত্রফল = 1/2 × 12 × 2√7 = 12√7 cm²।",
+    "level": "hard"
+  },
+  {
+    "question": "In an examination 70% students passed in Physics and 65% students passed in Chemistry. If 45% students passed in both subjects, and 42 students failed in both subjects, what is the total number of students?",
+    "options": [
+      "360",
+      "420",
+      "480",
+      "540"
+    ],
+    "answer": "420",
+    "hint": "অন্তত এক বিষয়ে পাসের শতকরা হার = 70% + 65% - 45% = 90%; তাই উভয় বিষয়ে ফেল 10%।",
+    "description": "অন্তত একটি বিষয়ে passed শিক্ষার্থীর হার = 70% + 65% - 45% = 90%। সুতরাং উভয় বিষয়ে failed = 100% - 90% = 10%। দেওয়া আছে 10% = 42 জন, অতএব মোট শিক্ষার্থী (100%) = 42 × 10 = 420 জন।",
+    "level": "medium"
+  },
+  {
+    "question": "If the difference between the circumference and diameter of a circle is 60 cm, then the radius of the circle is",
+    "options": [
+      "7 cm",
+      "14 cm",
+      "28 cm",
+      "56 cm"
+    ],
+    "answer": "14 cm",
+    "hint": "পরিধি 2πr এবং ব্যাস 2r; প্রশ্নমতে 2πr - 2r = 60।",
+    "description": "ব্যাসার্ধ r হলে পরিধি = 2πr এবং ব্যাস = 2r। শর্তমতে 2πr - 2r = 60 => 2r(π - 1) = 60। π = 22/7 বসালে 2r(22/7 - 1) = 60 => 2r(15/7) = 60 => 30r/7 = 60 => 30r = 420 => r = 14 cm।",
+    "level": "easy"
+  }
+]

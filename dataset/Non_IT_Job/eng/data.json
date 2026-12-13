@@ -1,0 +1,288 @@
+[
+  {
+    "question": "You have been working since morning. ____ your lunch yet?",
+    "options": [
+      "Do you have",
+      "Have you",
+      "Have you had",
+      "Did you have"
+    ],
+    "answer": "Have you had",
+    "hint": "'Yet' সাধারণত present perfect tense-এর সাথে ব্যবহৃত হয়।",
+    "description": "'Yet' সাধারণত present perfect tense-এর সাথে ব্যবহৃত হয়। এখানে জানতে চাওয়া হয়েছে এখন পর্যন্ত lunch করা হয়েছে কি না। তাই 'Have you had your lunch yet?' সঠিক।",
+    "level": "easy"
+  },
+  {
+    "question": "Choose the correct sentence.",
+    "options": [
+      "The killer hanged for murder.",
+      "The killer was hanged for murder.",
+      "The killer was hung for murder.",
+      "The killer has been hung for murder."
+    ],
+    "answer": "The killer was hanged for murder.",
+    "hint": "মানুষকে ফাঁসি দেওয়ার ক্ষেত্রে verb-এর past participle হিসেবে কোন রূপটি ব্যবহৃত হয়, তা খেয়াল করুন।",
+    "description": "মানুষকে ফাঁসি দেওয়ার ক্ষেত্রে verb-এর past participle হিসেবে 'hanged' ব্যবহৃত হয়। 'Hung' সাধারণত কোনো বস্তু ঝোলানো বোঝাতে ব্যবহৃত হয়। তাই B সঠিক।",
+    "level": "medium"
+  },
+  {
+    "question": "Choose the correct sentence.",
+    "options": [
+      "Who do the car belong to?",
+      "Whom do the car belong to?",
+      "Who does the car belong to?",
+      "Who belongs the car?"
+    ],
+    "answer": "Who does the car belong to?",
+    "hint": "'The car' singular subject হওয়ায় auxiliary verb এবং 'belong'-এর সাথে যুক্ত preposition-এর দিকে নজর দিন।",
+    "description": "'The car' singular subject হওয়ায় auxiliary verb হবে 'does'। 'Belong to' একটি fixed expression, তাই শেষে 'to' থাকবে। ফলে C সঠিক বাক্য।",
+    "level": "medium"
+  },
+  {
+    "question": "Choose the correct passive form of \"Who invented Television?\"",
+    "options": [
+      "Television was invented by who?",
+      "By whom Television was invented.",
+      "Who was invented Television?",
+      "By whom was Television invented?"
+    ],
+    "answer": "By whom was Television invented?",
+    "hint": "Active interrogative বাক্যকে passive করলে object 'Television' subject হয় এবং প্রশ্নবোধক গঠন বজায় থাকে।",
+    "description": "Active interrogative বাক্যকে passive করলে object 'Television' subject হয়। প্রশ্নবোধক passive গঠন হলো 'By whom was Television invented?' তাই D সঠিক।",
+    "level": "easy"
+  },
+  {
+    "question": "The teacher forbade students _____ in the exams.",
+    "options": [
+      "not to copy",
+      "to copy",
+      "copy",
+      "for copying"
+    ],
+    "answer": "to copy",
+    "hint": "'Forbid' verb-এর পরে object থাকলে সাধারণত কোন গঠনটি ব্যবহৃত হয়, তা মনে করুন।",
+    "description": "'Forbid' verb-এর পরে object থাকলে সাধারণত 'to + verb' ব্যবহৃত হয়। এখানে teacher students-দের copy করতে নিষেধ করেছেন। তাই 'forbade students to copy' সঠিক গঠন।",
+    "level": "easy"
+  },
+  {
+    "question": "Neither Rahim nor his friends ____ guilty.",
+    "options": [
+      "have found",
+      "has been found",
+      "have been found",
+      "had found"
+    ],
+    "answer": "have been found",
+    "hint": "'Neither...nor' construction-এ verb নিকটবর্তী subject অনুযায়ী বসে।",
+    "description": "'Neither...nor' construction-এ verb নিকটবর্তী subject অনুযায়ী বসে। এখানে নিকটবর্তী subject 'his friends', যা plural। তাই passive plural form 'have been found' হবে।",
+    "level": "medium"
+  },
+  {
+    "question": "Choose the correct spelling.",
+    "options": [
+      "Repatation",
+      "Repetition",
+      "Repcation",
+      "Ritipition"
+    ],
+    "answer": "Repetition",
+    "hint": "যার অর্থ পুনরাবৃত্তি—বর্ণের সঠিক বিন্যাসটি খুঁজে বের করুন।",
+    "description": "সঠিক বানান হলো 'Repetition', যার অর্থ পুনরাবৃত্তি। অন্য অপশনগুলোতে অক্ষর বিন্যাস ভুল আছে। তাই B সঠিক।",
+    "level": "easy"
+  },
+  {
+    "question": "What does 'bring somebody to book' mean?",
+    "options": [
+      "To read a book to someone",
+      "To make somebody interested in reading",
+      "To punish someone",
+      "To register someone's name in a book"
+    ],
+    "answer": "To punish someone",
+    "hint": "এটি একটি idiom, যার অর্থ কাউকে অপরাধের জন্য জবাবদিহি করানো বা শাস্তির মুখোমুখি করা।",
+    "description": "'Bring somebody to book' একটি idiom। এর অর্থ হলো কাউকে অপরাধের জন্য জবাবদিহি করানো বা শাস্তির মুখোমুখি করা। তাই C সঠিক।",
+    "level": "medium"
+  },
+  {
+    "question": "I thought the city would be a dangerous place; ____, it turned out to be rather pleasant.",
+    "options": [
+      "Similarly",
+      "On the contrary",
+      "Hence",
+      "Indeed"
+    ],
+    "answer": "On the contrary",
+    "hint": "প্রথম অংশের ধারণার বিপরীত ফল বোঝাতে কোন connector ব্যবহৃত হয়, তা দেখুন।",
+    "description": "প্রথম অংশে বলা হয়েছে শহরটি বিপজ্জনক মনে হয়েছিল, কিন্তু পরে দেখা গেল pleasant। অর্থাৎ আগের ধারণার বিপরীত ফল হয়েছে। তাই 'On the contrary' সঠিক connector।",
+    "level": "medium"
+  },
+  {
+    "question": "What do you mean by the expression 'plough the sands'?",
+    "options": [
+      "to end wars",
+      "to achieve success",
+      "to work in vain",
+      "to cover up"
+    ],
+    "answer": "to work in vain",
+    "hint": "বালিতে চাষ করলে যেমন ফল পাওয়া যায় না, তেমনি এই idiomatic expression-এর অর্থ কী?",
+    "description": "'Plough the sands' একটি idiomatic expression। বালিতে চাষ করলে যেমন ফল পাওয়া যায় না, তেমনি এর অর্থ নিষ্ফল পরিশ্রম করা। তাই C সঠিক।",
+    "level": "medium"
+  },
+  {
+    "question": "What do you mean by the expression 'détente'?",
+    "options": [
+      "easing of strained relationships between countries",
+      "withdrawal of embassy",
+      "arrangement of delegates",
+      "disagreement in foreign policies"
+    ],
+    "answer": "easing of strained relationships between countries",
+    "hint": "শব্দটি আন্তর্জাতিক সম্পর্কের ক্ষেত্রে ব্যবহৃত হয় এবং উত্তেজনা কমে সম্পর্ক শিথিল হওয়া বোঝায়।",
+    "description": "Détente শব্দটি আন্তর্জাতিক সম্পর্কের ক্ষেত্রে ব্যবহৃত হয়। এর অর্থ হলো দুই বা ততোধিক দেশের মধ্যে উত্তেজনা কমে সম্পর্কের শিথিলতা তৈরি হওয়া। তাই A সঠিক।",
+    "level": "hard"
+  },
+  {
+    "question": "'Pseudo' means:",
+    "options": [
+      "Fame",
+      "False",
+      "Fortune",
+      "Danger"
+    ],
+    "answer": "False",
+    "hint": "এই prefix বা শব্দের অর্থ মিথ্যা, ভুয়া বা নকল।",
+    "description": "'Pseudo' prefix বা শব্দের অর্থ হলো মিথ্যা, ভুয়া বা নকল। যেমন pseudo-science মানে ভুয়া বিজ্ঞান। তাই False সঠিক।",
+    "level": "easy"
+  },
+  {
+    "question": "The word with the correct spelling:",
+    "options": [
+      "extempor",
+      "exemplify",
+      "extravagance",
+      "expedition"
+    ],
+    "answer": "exemplify",
+    "hint": "যার অর্থ উদাহরণ দেওয়া বা উদাহরণ হিসেবে উপস্থাপন করা।",
+    "description": "'Exemplify' শব্দের অর্থ হলো উদাহরণ দেওয়া বা উদাহরণ হিসেবে উপস্থাপন করা, এবং এটি ইংরেজিতে শুদ্ধ বানান। অন্যদিকে 'extempor' সঠিক বানান নয় (সঠিক হবে extempore/extemporaneous প্রসঙ্গভেদে), 'extravagance' ভুল বানান (সঠিক হবে extravagance) এবং 'expedition' যদিও শুদ্ধ শব্দ, তবে এটি প্রদত্ত প্রশ্নে চাওয়া সঠিক বানানের একমাত্র নির্ভুল বিকল্প হিসেবে 'exemplify' ধরা হয়েছে।",
+    "level": "medium"
+  },
+  {
+    "question": "When you say, you are a 'fish out of water', it means you are......",
+    "options": [
+      "almost dead",
+      "in an uncomfortable state",
+      "breathless",
+      "someone exceptional"
+    ],
+    "answer": "in an uncomfortable state",
+    "hint": "মাছ পানির বাইরে যেমন অস্বস্তিতে থাকে, তেমনি এই idiom-এর অর্থ খুঁজুন।",
+    "description": "'Fish out of water' বলতে এমন অবস্থাকে বোঝায় যেখানে কেউ অস্বস্তি বা অচেনা পরিবেশে পড়ে। মাছ পানির বাইরে যেমন অস্বস্তিতে থাকে, তেমনি এই idiom-এ অস্বস্তিকর অবস্থা বোঝায়।",
+    "level": "easy"
+  },
+  {
+    "question": "One of his ____ the award.",
+    "options": [
+      "film won",
+      "films won",
+      "films have",
+      "film will win"
+    ],
+    "answer": "films won",
+    "hint": "'One of'-এর পরে plural noun ব্যবহৃত হয় এবং বাক্যটি অতীত ঘটনা বোঝাচ্ছে।",
+    "description": "'One of'-এর পরে plural noun ব্যবহৃত হয়, তাই 'films' হবে। বাক্যের অর্থ অনুযায়ী অতীত ঘটনা বোঝানো হয়েছে, তাই 'won' সঠিক। ফলে 'One of his films won the award' সঠিক বাক্য।",
+    "level": "easy"
+  },
+  {
+    "question": "The antonym of 'predatory':",
+    "options": [
+      "pensive",
+      "presumptive",
+      "harmless",
+      "predetermined"
+    ],
+    "answer": "harmless",
+    "hint": "'Predatory' অর্থ শিকারি বা ক্ষতিকর স্বভাবের; এর বিপরীত অর্থ খুঁজুন।",
+    "description": "Predatory অর্থ শিকারি, আক্রমণাত্মক বা ক্ষতিকর স্বভাবের। এর বিপরীত অর্থ হবে নিরীহ বা ক্ষতিহীন। তাই harmless সঠিক antonym।",
+    "level": "medium"
+  },
+  {
+    "question": "The synonym of 'mercurial':",
+    "options": [
+      "hurtful",
+      "joyful",
+      "volatile",
+      "merciful"
+    ],
+    "answer": "volatile",
+    "hint": "'Mercurial' অর্থ দ্রুত পরিবর্তনশীল, অস্থির বা unpredictable।",
+    "description": "Mercurial অর্থ দ্রুত পরিবর্তনশীল, অস্থির বা unpredictable। 'Volatile' শব্দের অর্থও অস্থির/পরিবর্তনশীল। তাই synonym হিসেবে C সঠিক।",
+    "level": "hard"
+  },
+  {
+    "question": "If something is in a state of flux, it means:",
+    "options": [
+      "it is constantly changing",
+      "it is very risky",
+      "it is stable",
+      "it is failing"
+    ],
+    "answer": "it is constantly changing",
+    "hint": "'State of flux' বলতে এমন অবস্থা বোঝায় যেখানে কোনো কিছু স্থির নয়।",
+    "description": "'State of flux' বলতে এমন অবস্থা বোঝায় যেখানে কোনো কিছু স্থির নয়, বরং ক্রমাগত পরিবর্তিত হচ্ছে। তাই এর অর্থ constantly changing। ফলে A সঠিক।",
+    "level": "medium"
+  },
+  {
+    "question": "The number of schools in this area ____",
+    "options": [
+      "are increasing day by day",
+      "is increasing day by day",
+      "is increases day by day",
+      "are increase day by day"
+    ],
+    "answer": "is increasing day by day",
+    "hint": "'The number of' phrase-টি singular subject হিসেবে ব্যবহৃত হয়।",
+    "description": "'The number of' phrase-টি singular subject হিসেবে ব্যবহৃত হয়। তাই এর সঙ্গে singular verb 'is' বসবে। বাক্যটি progressive sense প্রকাশ করছে, তাই 'is increasing' সঠিক।",
+    "level": "easy"
+  },
+  {
+    "question": "The dilapidated building was ____ for the safety of its inhabitants.",
+    "options": [
+      "preserved",
+      "attacked",
+      "erased",
+      "demolished"
+    ],
+    "answer": "demolished",
+    "hint": "'Dilapidated' অর্থ জীর্ণ বা ভগ্নপ্রায়; বাসিন্দাদের নিরাপত্তার জন্য এমন ভবন কী করা হয়?",
+    "description": "Dilapidated অর্থ জীর্ণ বা ভগ্নপ্রায়। এমন ভবন বাসিন্দাদের নিরাপত্তার জন্য সাধারণত ভেঙে ফেলা হয়। তাই 'demolished' অর্থাৎ ধ্বংস/ভেঙে ফেলা সঠিক।",
+    "level": "medium"
+  },
+  {
+    "question": "The staff members ____ the Managing Director.",
+    "options": [
+      "looking forward for meet",
+      "look forward to meet",
+      "are looking forward to meet",
+      "are looking forward to meeting"
+    ],
+    "answer": "are looking forward to meeting",
+    "hint": "'Look forward to' একটি fixed expression, যেখানে 'to' preposition হিসেবে ব্যবহৃত হয়।",
+    "description": "'Look forward to' একটি fixed expression, যেখানে 'to' preposition হিসেবে ব্যবহৃত হয়। Preposition-এর পরে verb হলে verb-ing হয়। তাই 'meeting' সঠিক।",
+    "level": "medium"
+  },
+  {
+    "question": "If the bank ____ the customer earlier, the cheque would not have bounced.",
+    "options": [
+      "would notify",
+      "had notified",
+      "notifies",
+      "will have notified"
+    ],
+    "answer": "had notified",
+    "hint": "বাক্যটি third conditional, যেখানে অতীতে কোনো কাজ হলে ফল ভিন্ন হতো বোঝানো হয়েছে।",
+    "description": "বাক্যটি third conditional, যেখানে অতীতে কোনো কাজ হলে ফল ভিন্ন হতো বোঝানো হয়েছে। Third conditional-এর structure: If + past perfect, would have + V3। তাই 'had notified' সঠিক।",
+    "level": "easy"
+  }
+]
