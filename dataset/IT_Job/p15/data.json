@@ -1,0 +1,2328 @@
+
+[
+  {
+    "question": "Which component of a data communication system is responsible for sending the data?",
+    "options": [
+      "Sender",
+      "Receiver",
+      "Medium",
+      "Protocol"
+    ],
+    "answer": "Sender",
+    "hint": "It is the source from which the information originates.",
+    "description": "The sender is the device or system that originates and transmits a message to another device.",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following is NOT one of the five fundamental components of a data communication system?",
+    "options": [
+      "Compiler",
+      "Sender",
+      "Receiver",
+      "Protocol"
+    ],
+    "answer": "Compiler",
+    "hint": "The five components are Sender, Receiver, Message, Transmission Medium, and Protocol.",
+    "description": "A compiler translates programming languages, whereas the five fundamental components of data communication are sender, receiver, message, medium, and protocol.",
+    "level": "easy"
+  },
+  {
+    "question": "In data communication, what does a protocol primarily define?",
+    "options": [
+      "Rules of communication",
+      "Physical cable length",
+      "Storage capacity",
+      "Processing speed"
+    ],
+    "answer": "Rules of communication",
+    "hint": "It establishes how devices communicate and exchange data.",
+    "description": "A communication protocol defines the rules and conventions governing data formatting, transmission, reception, and error handling.",
+    "level": "easy"
+  },
+  {
+    "question": "Which transmission mode allows data to travel in only one direction?",
+    "options": [
+      "Simplex",
+      "Half Duplex",
+      "Full Duplex",
+      "Multiplex"
+    ],
+    "answer": "Simplex",
+    "hint": "A traditional television broadcast is a common example.",
+    "description": "Simplex communication permits data transmission in one direction only, from sender to receiver.",
+    "level": "easy"
+  },
+  {
+    "question": "Which transmission mode allows communication in both directions, but not simultaneously?",
+    "options": [
+      "Half Duplex",
+      "Simplex",
+      "Full Duplex",
+      "Parallel"
+    ],
+    "answer": "Half Duplex",
+    "hint": "A walkie-talkie is a common example of this mode.",
+    "description": "Half Duplex allows both devices to transmit and receive data, but only one direction can be active at a time.",
+    "level": "easy"
+  },
+  {
+    "question": "Which transmission mode allows both devices to send and receive data simultaneously?",
+    "options": [
+      "Full Duplex",
+      "Half Duplex",
+      "Simplex",
+      "Asynchronous"
+    ],
+    "answer": "Full Duplex",
+    "hint": "A conventional telephone conversation is an example.",
+    "description": "Full Duplex enables simultaneous two-way communication between two devices.",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following is an example of Simplex communication?",
+    "options": [
+      "Television broadcasting",
+      "Telephone conversation",
+      "Walkie-talkie",
+      "Video conference"
+    ],
+    "answer": "Television broadcasting",
+    "hint": "The audience receives information but does not transmit information back through the broadcast channel.",
+    "description": "Traditional television broadcasting uses Simplex communication because information travels from the broadcasting station to viewers in one direction.",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following is an example of Half Duplex communication?",
+    "options": [
+      "Walkie-talkie",
+      "Television broadcast",
+      "Telephone call",
+      "Live video conference"
+    ],
+    "answer": "Walkie-talkie",
+    "hint": "Only one person can transmit at a time.",
+    "description": "A walkie-talkie uses Half Duplex communication because both users can transmit, but not simultaneously.",
+    "level": "easy"
+  },
+  {
+    "question": "In which transmission technique are multiple bits transmitted simultaneously through separate communication lines?",
+    "options": [
+      "Parallel Transmission",
+      "Serial Transmission",
+      "Asynchronous Transmission",
+      "Simplex Transmission"
+    ],
+    "answer": "Parallel Transmission",
+    "hint": "Think of transmitting an entire group of bits at the same time.",
+    "description": "Parallel transmission sends multiple bits simultaneously using multiple separate data paths.",
+    "level": "medium"
+  },
+  {
+    "question": "Which transmission technique sends data bits one after another through a single communication channel?",
+    "options": [
+      "Serial Transmission",
+      "Parallel Transmission",
+      "Full Duplex",
+      "Simplex"
+    ],
+    "answer": "Serial Transmission",
+    "hint": "USB communication is a common example.",
+    "description": "Serial transmission sends data sequentially, one bit at a time, over a communication channel.",
+    "level": "easy"
+  },
+  {
+    "question": "Which transmission technique is generally more suitable for long-distance communication because it reduces synchronization and wiring problems?",
+    "options": [
+      "Serial Transmission",
+      "Parallel Transmission",
+      "Simplex Transmission",
+      "Half Duplex"
+    ],
+    "answer": "Serial Transmission",
+    "hint": "It generally requires fewer physical data lines.",
+    "description": "Serial transmission is widely used for long-distance communication because it requires fewer conductors and avoids many timing-skew problems associated with parallel transmission.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following is a characteristic of an analog signal?",
+    "options": [
+      "Continuous variation",
+      "Discrete values only",
+      "Binary values only",
+      "Fixed voltage only"
+    ],
+    "answer": "Continuous variation",
+    "hint": "It can take an infinite number of values within a given range.",
+    "description": "An analog signal varies continuously with time and can represent a continuous range of amplitudes.",
+    "level": "easy"
+  },
+  {
+    "question": "Which type of signal represents information using discrete values, commonly 0 and 1?",
+    "options": [
+      "Digital Signal",
+      "Analog Signal",
+      "Radio Signal",
+      "Continuous Signal"
+    ],
+    "answer": "Digital Signal",
+    "hint": "Computers primarily process this type of signal.",
+    "description": "A digital signal represents information using discrete levels, commonly binary 0 and 1.",
+    "level": "easy"
+  },
+  {
+    "question": "Which characteristic makes digital signals generally more resistant to noise than analog signals?",
+    "options": [
+      "Signal regeneration",
+      "Continuous variation",
+      "Higher frequency",
+      "Greater cable length"
+    ],
+    "answer": "Signal regeneration",
+    "hint": "Repeaters can reconstruct digital signals instead of merely amplifying accumulated noise.",
+    "description": "Digital signals can be regenerated into recognizable discrete levels, reducing the accumulation of noise during transmission.",
+    "level": "medium"
+  },
+  {
+    "question": "Which transmission method uses start and stop bits to identify the beginning and end of each character?",
+    "options": [
+      "Asynchronous",
+      "Synchronous",
+      "Isochronous",
+      "Parallel"
+    ],
+    "answer": "Asynchronous",
+    "hint": "Each character is transmitted independently without requiring continuous shared clock synchronization.",
+    "description": "Asynchronous transmission uses start and stop bits to frame individual characters or data units.",
+    "level": "medium"
+  },
+  {
+    "question": "Which transmission method sends data in blocks or frames using synchronized timing between sender and receiver?",
+    "options": [
+      "Synchronous",
+      "Asynchronous",
+      "Simplex",
+      "Isochronous"
+    ],
+    "answer": "Synchronous",
+    "hint": "It avoids the need for separate start and stop bits for every character.",
+    "description": "Synchronous transmission uses synchronized timing and transfers data in continuous streams or blocks, improving efficiency for large data transfers.",
+    "level": "medium"
+  },
+  {
+    "question": "Which transmission method is particularly suitable for real-time audio and video communication where regular timing is important?",
+    "options": [
+      "Isochronous",
+      "Asynchronous",
+      "Simplex",
+      "Parallel"
+    ],
+    "answer": "Isochronous",
+    "hint": "It emphasizes predictable timing and regular data delivery.",
+    "description": "Isochronous transmission provides data delivery at regular time intervals, making it suitable for real-time audio and video applications.",
+    "level": "medium"
+  },
+  {
+    "question": "Which transmission method is most appropriate for a live video conference requiring predictable data delivery?",
+    "options": [
+      "Isochronous",
+      "Asynchronous",
+      "Simplex",
+      "Parallel"
+    ],
+    "answer": "Isochronous",
+    "hint": "Real-time multimedia applications are sensitive to variations in delivery timing.",
+    "description": "Isochronous transmission is designed for time-sensitive data streams such as live audio and video, where timely delivery is important.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the primary difference between synchronous and asynchronous transmission?",
+    "options": [
+      "Clock synchronization",
+      "Transmission direction",
+      "Signal amplitude",
+      "Number of devices"
+    ],
+    "answer": "Clock synchronization",
+    "hint": "One method coordinates timing between devices, while the other uses start and stop bits.",
+    "description": "Synchronous transmission coordinates timing between sender and receiver, whereas asynchronous transmission frames individual characters with start and stop bits.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following transmission methods is commonly associated with higher overhead for each character due to start and stop bits?",
+    "options": [
+      "Asynchronous",
+      "Synchronous",
+      "Isochronous",
+      "Full Duplex"
+    ],
+    "answer": "Asynchronous",
+    "hint": "Additional framing bits are transmitted along with each character.",
+    "description": "Asynchronous transmission introduces start and stop bits for individual characters, increasing transmission overhead.",
+    "level": "medium"
+  },
+  {
+    "question": "A communication system uses 8 parallel data lines. How many bits can it transmit simultaneously in one transfer?",
+    "options": [
+      "8 bits",
+      "4 bits",
+      "16 bits",
+      "64 bits"
+    ],
+    "answer": "8 bits",
+    "hint": "Each data line carries one bit simultaneously.",
+    "description": "Number of bits transmitted simultaneously = Number of parallel lines = 8 bits.",
+    "level": "easy"
+  },
+  {
+    "question": "A serial communication channel transmits data at 2,000 bits per second. How many bits can it transmit in 5 seconds?",
+    "options": [
+      "10,000 bits",
+      "5,000 bits",
+      "2,500 bits",
+      "20,000 bits"
+    ],
+    "answer": "10,000 bits",
+    "hint": "Multiply the data transmission rate by the transmission time.",
+    "description": "Total data = 2,000 × 5 = 10,000 bits.",
+    "level": "easy"
+  },
+  {
+    "question": "A communication channel has a bandwidth of 4,000 Hz and uses binary signaling. According to the Nyquist theorem, what is its maximum theoretical data rate in a noiseless channel?",
+    "options": [
+      "8,000 bps",
+      "4,000 bps",
+      "16,000 bps",
+      "2,000 bps"
+    ],
+    "answer": "8,000 bps",
+    "hint": "Use the Nyquist formula: Maximum bit rate = 2 × Bandwidth × log2(L).",
+    "description": "Nyquist bit rate = 2 × 4,000 × log2(2) = 8,000 bps, where L = 2 signal levels.",
+    "level": "hard"
+  },
+  {
+    "question": "A digital communication system transmits at 1 Mbps. How much data can it transmit in 10 seconds, ignoring overhead?",
+    "options": [
+      "10 Mb",
+      "1 Mb",
+      "100 Mb",
+      "5 Mb"
+    ],
+    "answer": "10 Mb",
+    "hint": "Multiply 1 megabit per second by 10 seconds.",
+    "description": "Total data = 1 Mbps × 10 seconds = 10 megabits (Mb). In decimal units, this equals 1.25 MB.",
+    "level": "medium"
+  },
+  {
+    "question": "Which unit measures the number of signal changes or symbols transmitted per second?",
+    "options": [
+      "Baud",
+      "Byte",
+      "Hertz",
+      "Bit"
+    ],
+    "answer": "Baud",
+    "hint": "It measures the symbol rate rather than necessarily the number of bits per second.",
+    "description": "Baud measures the number of signal symbols transmitted per second. One symbol may represent multiple bits.",
+    "level": "medium"
+  },
+  {
+    "question": "A digital communication system uses 4 distinct signal levels. How many bits can each signal element represent?",
+    "options": [
+      "2 bits",
+      "4 bits",
+      "1 bit",
+      "8 bits"
+    ],
+    "answer": "2 bits",
+    "hint": "Use the formula: Bits per symbol = log2(L).",
+    "description": "Bits per signal element = log2(4) = 2 bits.",
+    "level": "medium"
+  },
+  {
+    "question": "If a communication system transmits 1,000 symbols per second and each symbol represents 4 bits, what is the bit rate?",
+    "options": [
+      "4,000 bps",
+      "1,000 bps",
+      "2,000 bps",
+      "8,000 bps"
+    ],
+    "answer": "4,000 bps",
+    "hint": "Multiply the symbol rate by the number of bits represented by each symbol.",
+    "description": "Bit rate = 1,000 baud × 4 bits per symbol = 4,000 bps.",
+    "level": "medium"
+  },
+  {
+    "question": "Which transmission mode is used when a device can transmit and receive data simultaneously over separate communication paths?",
+    "options": [
+      "Full Duplex",
+      "Half Duplex",
+      "Simplex",
+      "Asynchronous"
+    ],
+    "answer": "Full Duplex",
+    "hint": "Both directions operate at the same time.",
+    "description": "Full Duplex communication supports simultaneous transmission and reception, potentially using separate channels or frequency bands.",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following statements about parallel transmission is correct?",
+    "options": [
+      "Multiple bits travel simultaneously",
+      "Bits travel one after another",
+      "It always uses one wire",
+      "It requires start and stop bits"
+    ],
+    "answer": "Multiple bits travel simultaneously",
+    "hint": "It uses multiple data paths to transmit a group of bits at once.",
+    "description": "Parallel transmission sends multiple bits simultaneously through separate communication lines, unlike serial transmission.",
+    "level": "medium"
+  },
+  {
+    "question": "Which type of transmission is generally preferred for applications where occasional delay is acceptable but data integrity is important?",
+    "options": [
+      "Asynchronous",
+      "Isochronous",
+      "Simplex",
+      "Full Duplex"
+    ],
+    "answer": "Asynchronous",
+    "hint": "It does not require continuous synchronized timing and is suitable for intermittent data transfer.",
+    "description": "Asynchronous transmission is useful for intermittent communication because characters can be sent independently without continuous clock synchronization.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the primary purpose of multiplexing in data communication?",
+    "options": [
+      "To combine multiple signals over one channel",
+      "To encrypt transmitted data",
+      "To detect network errors",
+      "To increase storage capacity"
+    ],
+    "answer": "To combine multiple signals over one channel",
+    "hint": "It allows multiple users or signals to share a common communication medium.",
+    "description": "Multiplexing combines multiple independent signals and transmits them through a shared communication channel. A demultiplexer separates them at the receiving end.",
+    "level": "easy"
+  },
+  {
+    "question": "Which multiplexing technique divides the available bandwidth into separate frequency bands?",
+    "options": [
+      "FDM",
+      "TDM",
+      "WDM",
+      "CDM"
+    ],
+    "answer": "FDM",
+    "hint": "Different signals are transmitted using different frequency ranges.",
+    "description": "Frequency Division Multiplexing (FDM) allocates different frequency bands to different signals, allowing simultaneous transmission.",
+    "level": "easy"
+  },
+  {
+    "question": "Which multiplexing technique allocates different time slots to different users?",
+    "options": [
+      "TDM",
+      "FDM",
+      "WDM",
+      "CDM"
+    ],
+    "answer": "TDM",
+    "hint": "Each user gets a specific time interval for transmission.",
+    "description": "Time Division Multiplexing (TDM) allows multiple signals to share a communication channel by assigning different time slots.",
+    "level": "easy"
+  },
+  {
+    "question": "Which multiplexing technique uses different wavelengths of light to transmit multiple signals through a single optical fiber?",
+    "options": [
+      "WDM",
+      "FDM",
+      "TDM",
+      "CDM"
+    ],
+    "answer": "WDM",
+    "hint": "It is commonly associated with optical fiber communication.",
+    "description": "Wavelength Division Multiplexing (WDM) transmits multiple optical signals simultaneously using different wavelengths of light through the same fiber.",
+    "level": "easy"
+  },
+  {
+    "question": "Which multiplexing technique allows multiple users to share the same frequency band using unique codes?",
+    "options": [
+      "CDM",
+      "FDM",
+      "TDM",
+      "WDM"
+    ],
+    "answer": "CDM",
+    "hint": "Each user is assigned a distinct code to distinguish their signals.",
+    "description": "Code Division Multiplexing (CDM) allows multiple users to transmit over the same frequency and time using unique codes. CDMA is a widely known implementation.",
+    "level": "medium"
+  },
+  {
+    "question": "Which multiplexing technique is most commonly associated with traditional radio and television broadcasting?",
+    "options": [
+      "FDM",
+      "TDM",
+      "CDM",
+      "WDM"
+    ],
+    "answer": "FDM",
+    "hint": "Different broadcasting channels operate at different frequencies.",
+    "description": "Frequency Division Multiplexing allows multiple broadcasting stations or channels to operate simultaneously using separate frequency bands.",
+    "level": "medium"
+  },
+  {
+    "question": "In which multiplexing technique do users transmit data in separate time slots over a shared channel?",
+    "options": [
+      "TDM",
+      "FDM",
+      "CDM",
+      "WDM"
+    ],
+    "answer": "TDM",
+    "hint": "Transmission is organized according to time rather than frequency or wavelength.",
+    "description": "TDM divides the communication channel into time slots and assigns them to different users or data streams.",
+    "level": "easy"
+  },
+  {
+    "question": "Which multiplexing technique is particularly suitable for increasing the capacity of optical fiber networks?",
+    "options": [
+      "WDM",
+      "TDM",
+      "CDM",
+      "FDM"
+    ],
+    "answer": "WDM",
+    "hint": "It uses multiple light wavelengths in a single optical fiber.",
+    "description": "Wavelength Division Multiplexing increases optical fiber capacity by carrying multiple independent signals at different wavelengths.",
+    "level": "medium"
+  },
+  {
+    "question": "If a TDM system has 8 users and each user receives one time slot per frame, how many time slots are present in each frame?",
+    "options": [
+      "8",
+      "4",
+      "16",
+      "32"
+    ],
+    "answer": "8",
+    "hint": "Each user receives exactly one time slot.",
+    "description": "Total time slots per frame = Number of users × Slots per user = 8 × 1 = 8.",
+    "level": "easy"
+  },
+  {
+    "question": "A TDM system operates at 1,000 frames per second and each frame contains 10 time slots. How many time slots are transmitted per second?",
+    "options": [
+      "10,000",
+      "1,000",
+      "5,000",
+      "100,000"
+    ],
+    "answer": "10,000",
+    "hint": "Multiply the number of frames per second by the slots per frame.",
+    "description": "Total slots per second = 1,000 × 10 = 10,000 time slots.",
+    "level": "medium"
+  },
+  {
+    "question": "A multiplexing system combines 4 channels, each requiring 2 Mbps. What is the minimum aggregate data rate, ignoring overhead?",
+    "options": [
+      "8 Mbps",
+      "4 Mbps",
+      "6 Mbps",
+      "10 Mbps"
+    ],
+    "answer": "8 Mbps",
+    "hint": "Add the data rates of all four channels.",
+    "description": "Aggregate data rate = 4 × 2 Mbps = 8 Mbps, assuming no additional overhead.",
+    "level": "medium"
+  },
+  {
+    "question": "An FDM system has a total bandwidth of 100 kHz and allocates 20 kHz to each channel. How many channels can it support, ignoring guard bands?",
+    "options": [
+      "5",
+      "4",
+      "10",
+      "20"
+    ],
+    "answer": "5",
+    "hint": "Divide the total bandwidth by the bandwidth allocated to each channel.",
+    "description": "Number of channels = 100 kHz / 20 kHz = 5 channels, ignoring guard bands.",
+    "level": "medium"
+  },
+  {
+    "question": "Which switching technique establishes a dedicated communication path between two devices before data transmission begins?",
+    "options": [
+      "Circuit Switching",
+      "Packet Switching",
+      "Message Switching",
+      "Datagram Switching"
+    ],
+    "answer": "Circuit Switching",
+    "hint": "Traditional telephone networks are a common example.",
+    "description": "Circuit Switching establishes a dedicated end-to-end communication path for the duration of a connection.",
+    "level": "easy"
+  },
+  {
+    "question": "Which switching technique divides data into smaller units called packets before transmission?",
+    "options": [
+      "Packet Switching",
+      "Circuit Switching",
+      "Message Switching",
+      "Frequency Switching"
+    ],
+    "answer": "Packet Switching",
+    "hint": "The Internet primarily uses this switching technique.",
+    "description": "Packet Switching divides messages into packets that are transmitted independently through a network and reassembled at the destination.",
+    "level": "easy"
+  },
+  {
+    "question": "Which switching technique stores the entire message at an intermediate node before forwarding it?",
+    "options": [
+      "Message Switching",
+      "Circuit Switching",
+      "Packet Switching",
+      "TDM"
+    ],
+    "answer": "Message Switching",
+    "hint": "The complete message is stored before being forwarded to the next node.",
+    "description": "Message Switching uses a store-and-forward mechanism in which the entire message is received and stored before forwarding.",
+    "level": "medium"
+  },
+  {
+    "question": "Which switching technique does NOT require a dedicated physical communication path between sender and receiver?",
+    "options": [
+      "Packet Switching",
+      "Circuit Switching",
+      "Dedicated Switching",
+      "Leased Circuit"
+    ],
+    "answer": "Packet Switching",
+    "hint": "Packets can travel through shared network links.",
+    "description": "Packet Switching uses shared network resources and does not require a dedicated end-to-end physical circuit.",
+    "level": "medium"
+  },
+  {
+    "question": "Which switching technique generally requires the entire message to be stored at each intermediate node?",
+    "options": [
+      "Message Switching",
+      "Circuit Switching",
+      "Packet Switching",
+      "WDM"
+    ],
+    "answer": "Message Switching",
+    "hint": "Unlike packet switching, it forwards the complete message as one unit.",
+    "description": "In Message Switching, each intermediate node stores the complete message before forwarding it, potentially causing significant delays.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following is a major disadvantage of Circuit Switching?",
+    "options": [
+      "Dedicated resources may remain idle",
+      "Packets may arrive out of order",
+      "Entire messages require storage",
+      "No connection can be established"
+    ],
+    "answer": "Dedicated resources may remain idle",
+    "hint": "The communication path remains reserved even when no data is being transmitted.",
+    "description": "Circuit Switching reserves dedicated resources throughout the connection, which may lead to inefficient utilization during idle periods.",
+    "level": "medium"
+  },
+  {
+    "question": "Which switching technique is generally most suitable for bursty data traffic?",
+    "options": [
+      "Packet Switching",
+      "Circuit Switching",
+      "Message Switching",
+      "None of these"
+    ],
+    "answer": "Packet Switching",
+    "hint": "It allows multiple users to share network resources dynamically.",
+    "description": "Packet Switching efficiently handles bursty traffic because network capacity can be shared among users as packets are transmitted.",
+    "level": "medium"
+  },
+  {
+    "question": "Which switching technique is traditionally associated with the Public Switched Telephone Network (PSTN)?",
+    "options": [
+      "Circuit Switching",
+      "Packet Switching",
+      "Message Switching",
+      "CDM"
+    ],
+    "answer": "Circuit Switching",
+    "hint": "Traditional telephone calls establish a dedicated connection.",
+    "description": "Traditional PSTN telephone networks primarily use Circuit Switching to establish dedicated communication paths between callers.",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following is an example of guided transmission media?",
+    "options": [
+      "Optical Fiber",
+      "Radio Waves",
+      "Microwaves",
+      "Infrared"
+    ],
+    "answer": "Optical Fiber",
+    "hint": "The signal travels through a physical transmission path.",
+    "description": "Guided media transmit signals through a physical medium, such as twisted-pair cable, coaxial cable, or optical fiber.",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following is an example of unguided transmission media?",
+    "options": [
+      "Microwaves",
+      "Twisted Pair",
+      "Coaxial Cable",
+      "Optical Fiber"
+    ],
+    "answer": "Microwaves",
+    "hint": "The signal travels through free space rather than a physical cable.",
+    "description": "Unguided media transmit electromagnetic signals through air or space. Examples include radio waves, microwaves, and infrared.",
+    "level": "easy"
+  },
+  {
+    "question": "Which transmission medium offers the highest bandwidth and is generally immune to electromagnetic interference?",
+    "options": [
+      "Optical Fiber",
+      "Twisted Pair",
+      "Coaxial Cable",
+      "Radio Waves"
+    ],
+    "answer": "Optical Fiber",
+    "hint": "It transmits information using pulses of light.",
+    "description": "Optical fiber offers very high bandwidth, low signal attenuation, and immunity to electromagnetic interference.",
+    "level": "easy"
+  },
+  {
+    "question": "Which cable consists of two insulated copper wires twisted together to reduce electromagnetic interference?",
+    "options": [
+      "Twisted Pair",
+      "Coaxial Cable",
+      "Optical Fiber",
+      "Fiber Ribbon"
+    ],
+    "answer": "Twisted Pair",
+    "hint": "It is commonly used in Ethernet LAN connections.",
+    "description": "Twisted-pair cable consists of two insulated copper conductors twisted together to reduce electromagnetic interference and crosstalk.",
+    "level": "easy"
+  },
+  {
+    "question": "Which transmission medium consists of a central conductor surrounded by insulation and a metallic shield?",
+    "options": [
+      "Coaxial Cable",
+      "Twisted Pair",
+      "Optical Fiber",
+      "Infrared"
+    ],
+    "answer": "Coaxial Cable",
+    "hint": "It is commonly associated with cable television networks.",
+    "description": "Coaxial cable contains a central conductor, dielectric insulation, metallic shielding, and an outer protective jacket.",
+    "level": "medium"
+  },
+  {
+    "question": "Which unguided transmission medium generally requires line-of-sight communication between transmitting and receiving antennas?",
+    "options": [
+      "Microwaves",
+      "Radio Waves",
+      "Twisted Pair",
+      "Coaxial Cable"
+    ],
+    "answer": "Microwaves",
+    "hint": "It is commonly used in satellite communication and point-to-point links.",
+    "description": "Terrestrial microwave communication generally requires line-of-sight propagation because these high-frequency signals are significantly obstructed by physical obstacles.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following transmission media is commonly used for short-range communication in television remote controls?",
+    "options": [
+      "Infrared",
+      "Microwave",
+      "Optical Fiber",
+      "Coaxial Cable"
+    ],
+    "answer": "Infrared",
+    "hint": "It uses electromagnetic radiation beyond the visible red spectrum.",
+    "description": "Infrared is commonly used in short-range, line-of-sight communication, including conventional television remote controls.",
+    "level": "easy"
+  },
+  {
+    "question": "Which type of switching is most suitable when a communication network must transmit messages without establishing a dedicated connection?",
+    "options": [
+      "Message Switching",
+      "Circuit Switching",
+      "Dedicated Switching",
+      "Frequency Switching"
+    ],
+    "answer": "Message Switching",
+    "hint": "It uses store-and-forward communication without reserving an end-to-end circuit.",
+    "description": "Message Switching does not establish a dedicated path. Intermediate nodes store the complete message and forward it when resources are available.",
+    "level": "medium"
+  },
+  {
+    "question": "In a packet-switched network, what is the name of the process in which packets are forwarded from one network node to another toward their destination?",
+    "options": [
+      "Routing",
+      "Multiplexing",
+      "Modulation",
+      "Encoding"
+    ],
+    "answer": "Routing",
+    "hint": "Routers determine suitable paths for packets across networks.",
+    "description": "Routing is the process of selecting paths and forwarding packets through interconnected networks toward their destinations.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following correctly matches the multiplexing technique with its corresponding resource division?",
+    "options": [
+      "FDM - Frequency",
+      "TDM - Wavelength",
+      "WDM - Time",
+      "CDM - Physical wire"
+    ],
+    "answer": "FDM - Frequency",
+    "hint": "Each multiplexing technique is named after the resource used to separate signals.",
+    "description": "FDM separates signals by frequency, TDM by time, WDM by wavelength, and CDM by unique codes.",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following is a guided transmission medium?",
+    "options": [
+      "Optical Fiber",
+      "Radio Waves",
+      "Microwaves",
+      "Infrared"
+    ],
+    "answer": "Optical Fiber",
+    "hint": "It uses a physical path to transmit signals.",
+    "description": "Guided transmission media carry signals through physical paths such as twisted-pair cables, coaxial cables, and optical fibers.",
+    "level": "easy"
+  },
+  {
+    "question": "Which transmission medium consists of two insulated copper wires twisted together to reduce electromagnetic interference?",
+    "options": [
+      "Twisted Pair",
+      "Coaxial Cable",
+      "Optical Fiber",
+      "Ribbon Cable"
+    ],
+    "answer": "Twisted Pair",
+    "hint": "It is widely used in Ethernet LAN connections.",
+    "description": "Twisted-pair cable consists of two insulated copper conductors twisted together to reduce electromagnetic interference and crosstalk.",
+    "level": "easy"
+  },
+  {
+    "question": "Which type of twisted-pair cable provides better protection against electromagnetic interference?",
+    "options": [
+      "STP",
+      "UTP",
+      "Coaxial",
+      "Fiber"
+    ],
+    "answer": "STP",
+    "hint": "Its full form is Shielded Twisted Pair.",
+    "description": "Shielded Twisted Pair (STP) includes additional shielding to reduce electromagnetic interference compared with Unshielded Twisted Pair (UTP).",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following is the most commonly used twisted-pair cable in standard Ethernet LAN installations?",
+    "options": [
+      "UTP",
+      "STP",
+      "Coaxial",
+      "Fiber"
+    ],
+    "answer": "UTP",
+    "hint": "It is inexpensive and easy to install.",
+    "description": "Unshielded Twisted Pair (UTP) is widely used in Ethernet LANs because of its low cost, flexibility, and ease of installation.",
+    "level": "easy"
+  },
+  {
+    "question": "Which cable contains a central copper conductor surrounded by insulation and a metallic shield?",
+    "options": [
+      "Coaxial Cable",
+      "Twisted Pair",
+      "Optical Fiber",
+      "USB Cable"
+    ],
+    "answer": "Coaxial Cable",
+    "hint": "It is commonly associated with cable television networks.",
+    "description": "Coaxial cable consists of a central conductor, dielectric insulation, metallic shielding, and an outer protective jacket.",
+    "level": "easy"
+  },
+  {
+    "question": "Which transmission medium carries information in the form of light pulses?",
+    "options": [
+      "Optical Fiber",
+      "Twisted Pair",
+      "Coaxial Cable",
+      "Telephone Wire"
+    ],
+    "answer": "Optical Fiber",
+    "hint": "It uses light rather than electrical signals for data transmission.",
+    "description": "Optical fiber transmits information using light pulses through a glass or plastic core.",
+    "level": "easy"
+  },
+  {
+    "question": "Which phenomenon is responsible for guiding light through an optical fiber?",
+    "options": [
+      "Total Internal Reflection",
+      "Electromagnetic Induction",
+      "Diffraction",
+      "Polarization"
+    ],
+    "answer": "Total Internal Reflection",
+    "hint": "Light is reflected back into the denser medium under specific conditions.",
+    "description": "Total Internal Reflection occurs when light travels from a denser to a less dense medium at an angle greater than the critical angle, allowing light to propagate through an optical fiber.",
+    "level": "medium"
+  },
+  {
+    "question": "Which transmission medium is generally immune to electromagnetic interference?",
+    "options": [
+      "Optical Fiber",
+      "UTP",
+      "STP",
+      "Coaxial Cable"
+    ],
+    "answer": "Optical Fiber",
+    "hint": "It transmits data using light instead of electrical current.",
+    "description": "Optical fiber is immune to electromagnetic interference because it carries optical signals rather than electrical signals.",
+    "level": "easy"
+  },
+  {
+    "question": "Which type of optical fiber generally supports longer transmission distances and higher bandwidth?",
+    "options": [
+      "Single-Mode Fiber",
+      "Multi-Mode Fiber",
+      "Plastic Fiber",
+      "Twisted Pair"
+    ],
+    "answer": "Single-Mode Fiber",
+    "hint": "It has a very small core and minimizes modal dispersion.",
+    "description": "Single-Mode Fiber supports long-distance, high-bandwidth communication by allowing light to propagate primarily in one mode.",
+    "level": "medium"
+  },
+  {
+    "question": "Which switching technique establishes a dedicated communication path before data transmission?",
+    "options": [
+      "Circuit Switching",
+      "Packet Switching",
+      "Message Switching",
+      "Datagram Switching"
+    ],
+    "answer": "Circuit Switching",
+    "hint": "Traditional telephone networks are a common example.",
+    "description": "Circuit Switching establishes a dedicated end-to-end communication path for the duration of a connection.",
+    "level": "easy"
+  },
+  {
+    "question": "Which switching technique divides data into smaller units called packets?",
+    "options": [
+      "Packet Switching",
+      "Circuit Switching",
+      "Message Switching",
+      "Frequency Switching"
+    ],
+    "answer": "Packet Switching",
+    "hint": "The Internet primarily relies on this switching technique.",
+    "description": "Packet Switching divides messages into smaller packets that are transmitted through a network and reassembled at the destination.",
+    "level": "easy"
+  },
+  {
+    "question": "Which switching technique stores the entire message at an intermediate node before forwarding it?",
+    "options": [
+      "Message Switching",
+      "Packet Switching",
+      "Circuit Switching",
+      "TDM"
+    ],
+    "answer": "Message Switching",
+    "hint": "It uses a store-and-forward mechanism for the complete message.",
+    "description": "Message Switching stores the entire message at each intermediate node before forwarding it to the next node.",
+    "level": "medium"
+  },
+  {
+    "question": "Which switching technique does not require a dedicated end-to-end communication path?",
+    "options": [
+      "Packet Switching",
+      "Circuit Switching",
+      "Dedicated Switching",
+      "Leased Circuit"
+    ],
+    "answer": "Packet Switching",
+    "hint": "Multiple users can share the available network resources.",
+    "description": "Packet Switching uses shared network resources and does not require a dedicated physical circuit between sender and receiver.",
+    "level": "medium"
+  },
+  {
+    "question": "Which switching technique may suffer from high delay because the entire message must be stored at intermediate nodes?",
+    "options": [
+      "Message Switching",
+      "Circuit Switching",
+      "Packet Switching",
+      "None of these"
+    ],
+    "answer": "Message Switching",
+    "hint": "Consider the storage requirement before forwarding a complete message.",
+    "description": "Message Switching can introduce significant delay because each intermediate node must receive and store the complete message before forwarding it.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the primary purpose of encoding in digital communication?",
+    "options": [
+      "Represent data as suitable signals",
+      "Increase storage capacity",
+      "Establish a dedicated circuit",
+      "Assign IP addresses"
+    ],
+    "answer": "Represent data as suitable signals",
+    "hint": "It converts information into a form suitable for transmission.",
+    "description": "Encoding maps digital data into signal patterns suitable for transmission through a communication medium.",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following is a line coding technique?",
+    "options": [
+      "Manchester",
+      "ASK",
+      "FSK",
+      "PSK"
+    ],
+    "answer": "Manchester",
+    "hint": "It uses transitions within bit intervals to represent binary data.",
+    "description": "Manchester encoding is a line coding technique that represents binary data using signal transitions within each bit period.",
+    "level": "medium"
+  },
+  {
+    "question": "Which line coding technique represents binary data using two voltage levels without requiring a transition in every bit interval?",
+    "options": [
+      "NRZ",
+      "Manchester",
+      "RZ",
+      "Differential Manchester"
+    ],
+    "answer": "NRZ",
+    "hint": "Its full form is Non-Return-to-Zero.",
+    "description": "NRZ encoding represents binary values using signal levels that do not necessarily return to zero between consecutive bits.",
+    "level": "medium"
+  },
+  {
+    "question": "In Return-to-Zero (RZ) encoding, what happens to the signal during each bit interval?",
+    "options": [
+      "It returns to zero",
+      "It remains constant throughout",
+      "It changes frequency",
+      "It changes phase"
+    ],
+    "answer": "It returns to zero",
+    "hint": "The signal returns to a reference level before the bit interval ends.",
+    "description": "In RZ encoding, the signal returns to the zero level during each bit interval, even when consecutive bits have the same value.",
+    "level": "medium"
+  },
+  {
+    "question": "Which encoding technique guarantees a signal transition in the middle of every bit period?",
+    "options": [
+      "Manchester",
+      "NRZ",
+      "RZ",
+      "Unipolar NRZ"
+    ],
+    "answer": "Manchester",
+    "hint": "The mid-bit transition helps in clock synchronization.",
+    "description": "Manchester encoding uses a mandatory transition at the middle of every bit period, providing synchronization between sender and receiver.",
+    "level": "medium"
+  },
+  {
+    "question": "What is a major advantage of Manchester encoding?",
+    "options": [
+      "Self-clocking capability",
+      "No bandwidth requirement",
+      "No signal transitions",
+      "Zero transmission delay"
+    ],
+    "answer": "Self-clocking capability",
+    "hint": "Its signal transitions help the receiver synchronize with the sender.",
+    "description": "Manchester encoding is self-clocking because the guaranteed mid-bit transition helps the receiver recover timing information.",
+    "level": "medium"
+  },
+  {
+    "question": "In Differential Manchester encoding, what does the presence or absence of a transition at the beginning of a bit interval represent?",
+    "options": [
+      "Binary data value",
+      "Signal amplitude",
+      "Transmission frequency",
+      "Cable length"
+    ],
+    "answer": "Binary data value",
+    "hint": "The middle transition is always present, while the beginning transition carries information.",
+    "description": "Differential Manchester encoding always has a mid-bit transition for synchronization. The presence or absence of a transition at the beginning represents the binary value, depending on the convention used.",
+    "level": "hard"
+  },
+  {
+    "question": "Which line coding technique is generally more effective at providing clock synchronization than basic NRZ encoding?",
+    "options": [
+      "Manchester",
+      "Unipolar NRZ",
+      "Polar NRZ",
+      "None of these"
+    ],
+    "answer": "Manchester",
+    "hint": "It guarantees a transition in every bit interval.",
+    "description": "Manchester encoding provides reliable clock synchronization through mandatory mid-bit transitions, unlike basic NRZ encoding, which may have long sequences without transitions.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following is a limitation of Manchester encoding compared with NRZ encoding?",
+    "options": [
+      "Higher bandwidth requirement",
+      "No synchronization",
+      "No binary representation",
+      "Cannot transmit digital data"
+    ],
+    "answer": "Higher bandwidth requirement",
+    "hint": "It requires a transition in the middle of every bit interval.",
+    "description": "Manchester encoding generally requires more bandwidth than NRZ because its mandatory transitions increase the signal's transition rate.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the primary purpose of modulation in communication systems?",
+    "options": [
+      "Vary a carrier signal using information",
+      "Remove all transmission errors",
+      "Store data permanently",
+      "Assign network addresses"
+    ],
+    "answer": "Vary a carrier signal using information",
+    "hint": "It modifies a carrier wave according to the information signal.",
+    "description": "Modulation changes a property of a carrier signal, such as amplitude, frequency, or phase, according to the information being transmitted.",
+    "level": "easy"
+  },
+  {
+    "question": "Which modulation technique varies the amplitude of a carrier signal according to the digital input?",
+    "options": [
+      "ASK",
+      "FSK",
+      "PSK",
+      "QAM"
+    ],
+    "answer": "ASK",
+    "hint": "Its full form is Amplitude Shift Keying.",
+    "description": "Amplitude Shift Keying (ASK) represents digital data by changing the amplitude of a carrier signal while keeping its frequency and phase constant.",
+    "level": "easy"
+  },
+  {
+    "question": "Which digital modulation technique represents data by changing the frequency of the carrier signal?",
+    "options": [
+      "FSK",
+      "ASK",
+      "PSK",
+      "QAM"
+    ],
+    "answer": "FSK",
+    "hint": "Its full form is Frequency Shift Keying.",
+    "description": "Frequency Shift Keying (FSK) represents digital information using different carrier frequencies for different symbols.",
+    "level": "easy"
+  },
+  {
+    "question": "Which modulation technique represents digital data by changing the phase of the carrier signal?",
+    "options": [
+      "PSK",
+      "ASK",
+      "FSK",
+      "AM"
+    ],
+    "answer": "PSK",
+    "hint": "Its full form is Phase Shift Keying.",
+    "description": "Phase Shift Keying (PSK) encodes digital information by changing the phase of the carrier signal.",
+    "level": "easy"
+  },
+  {
+    "question": "Which modulation technique combines changes in both amplitude and phase?",
+    "options": [
+      "QAM",
+      "ASK",
+      "FSK",
+      "PSK"
+    ],
+    "answer": "QAM",
+    "hint": "Its full form is Quadrature Amplitude Modulation.",
+    "description": "QAM combines amplitude and phase variations to represent multiple bits per symbol, making it suitable for high-data-rate communication.",
+    "level": "medium"
+  },
+  {
+    "question": "Which digital modulation technique is generally more resistant to amplitude noise because information is encoded in phase rather than amplitude?",
+    "options": [
+      "PSK",
+      "ASK",
+      "AM",
+      "OOK"
+    ],
+    "answer": "PSK",
+    "hint": "Consider which signal property carries the information.",
+    "description": "PSK generally offers better resistance to amplitude variations and noise than ASK because information is represented through phase changes.",
+    "level": "medium"
+  },
+  {
+    "question": "Which modulation technique is widely used in modern Wi-Fi and broadband communication systems?",
+    "options": [
+      "QAM",
+      "ASK",
+      "OOK",
+      "Simplex"
+    ],
+    "answer": "QAM",
+    "hint": "It can encode multiple bits in each symbol using amplitude and phase variations.",
+    "description": "QAM is widely used in modern wireless and broadband systems because it supports high spectral efficiency and high data rates.",
+    "level": "medium"
+  },
+  {
+    "question": "How many bits can be represented by each symbol in 16-QAM?",
+    "options": [
+      "4 bits",
+      "2 bits",
+      "8 bits",
+      "16 bits"
+    ],
+    "answer": "4 bits",
+    "hint": "Use the formula: Bits per symbol = log2(M).",
+    "description": "Bits per symbol = log2(16) = 4 bits.",
+    "level": "medium"
+  },
+  {
+    "question": "How many bits can be represented by each symbol in 64-QAM?",
+    "options": [
+      "6 bits",
+      "4 bits",
+      "8 bits",
+      "64 bits"
+    ],
+    "answer": "6 bits",
+    "hint": "Calculate log2(64).",
+    "description": "Bits per symbol = log2(64) = 6 bits.",
+    "level": "medium"
+  },
+  {
+    "question": "A digital modulation system uses 8 distinct signal symbols. How many bits can each symbol represent?",
+    "options": [
+      "3 bits",
+      "2 bits",
+      "4 bits",
+      "8 bits"
+    ],
+    "answer": "3 bits",
+    "hint": "Use log2(M), where M is the number of distinct symbols.",
+    "description": "Bits per symbol = log2(8) = 3 bits.",
+    "level": "medium"
+  },
+  {
+    "question": "A communication system uses 16-QAM and operates at 2,000 baud. What is its bit rate?",
+    "options": [
+      "8,000 bps",
+      "2,000 bps",
+      "4,000 bps",
+      "16,000 bps"
+    ],
+    "answer": "8,000 bps",
+    "hint": "Multiply the symbol rate by the number of bits per symbol.",
+    "description": "16-QAM carries log2(16) = 4 bits per symbol. Bit rate = 2,000 × 4 = 8,000 bps.",
+    "level": "medium"
+  },
+  {
+    "question": "A digital communication system uses 256 distinct signal symbols. How many bits are required to represent each symbol?",
+    "options": [
+      "8 bits",
+      "4 bits",
+      "16 bits",
+      "32 bits"
+    ],
+    "answer": "8 bits",
+    "hint": "Calculate log2(256).",
+    "description": "Bits per symbol = log2(256) = 8 bits.",
+    "level": "medium"
+  },
+  {
+    "question": "A system transmits data at 24,000 bits per second using 8 bits per symbol. What is the symbol rate?",
+    "options": [
+      "3,000 baud",
+      "8,000 baud",
+      "24,000 baud",
+      "192,000 baud"
+    ],
+    "answer": "3,000 baud",
+    "hint": "Divide the bit rate by the number of bits per symbol.",
+    "description": "Symbol rate = 24,000 / 8 = 3,000 baud.",
+    "level": "medium"
+  },
+  {
+    "question": "Which modulation technique is particularly vulnerable to amplitude noise because information is represented by changes in carrier amplitude?",
+    "options": [
+      "ASK",
+      "PSK",
+      "FSK",
+      "DPSK"
+    ],
+    "answer": "ASK",
+    "hint": "Noise that changes signal strength can affect the information being carried.",
+    "description": "ASK is relatively sensitive to amplitude noise because the information is represented by changes in the carrier's amplitude.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following correctly matches the modulation technique with the carrier property being varied?",
+    "options": [
+      "FSK - Frequency",
+      "ASK - Phase",
+      "PSK - Amplitude",
+      "QAM - Frequency only"
+    ],
+    "answer": "FSK - Frequency",
+    "hint": "Remember the full forms of ASK, FSK, PSK and QAM.",
+    "description": "ASK varies amplitude, FSK varies frequency, PSK varies phase, and QAM varies both amplitude and phase.",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following is the main difference between encoding and modulation?",
+    "options": [
+      "Encoding maps data into signal patterns; modulation varies a carrier",
+      "Encoding requires a carrier; modulation does not",
+      "Both perform exactly the same operation",
+      "Modulation is used only for storage"
+    ],
+    "answer": "Encoding maps data into signal patterns; modulation varies a carrier",
+    "hint": "One concerns representing data, while the other modifies a carrier signal for transmission.",
+    "description": "Encoding converts data into suitable signal patterns, whereas modulation changes a carrier signal's amplitude, frequency, or phase according to the information.",
+    "level": "hard"
+  },
+  {
+    "question": "Which of the following is NOT a digital modulation technique?",
+    "options": [
+      "FM",
+      "ASK",
+      "FSK",
+      "PSK"
+    ],
+    "answer": "FM",
+    "hint": "It is traditionally classified as an analog modulation technique.",
+    "description": "Frequency Modulation (FM) is traditionally an analog modulation technique, whereas ASK, FSK, and PSK are digital modulation techniques.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the primary purpose of error detection in data communication?",
+    "options": [
+      "To identify transmission errors",
+      "To increase transmission speed",
+      "To compress transmitted data",
+      "To encrypt information"
+    ],
+    "answer": "To identify transmission errors",
+    "hint": "It checks whether transmitted data has been altered during communication.",
+    "description": "Error detection techniques identify whether data has been corrupted during transmission, allowing the receiver to request retransmission when necessary.",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following techniques is commonly used for error detection in data communication?",
+    "options": [
+      "CRC",
+      "RSA",
+      "AES",
+      "HTTP"
+    ],
+    "answer": "CRC",
+    "hint": "Its full form is Cyclic Redundancy Check.",
+    "description": "Cyclic Redundancy Check (CRC) is a widely used error detection technique in communication networks and storage systems.",
+    "level": "easy"
+  },
+  {
+    "question": "Which technique adds an extra bit to a binary data unit to detect errors?",
+    "options": [
+      "Parity Bit",
+      "Checksum",
+      "Hamming Code",
+      "Encryption"
+    ],
+    "answer": "Parity Bit",
+    "hint": "It makes the number of 1s either even or odd.",
+    "description": "A parity bit is an additional bit appended to data to make the total number of binary 1s either even or odd.",
+    "level": "easy"
+  },
+  {
+    "question": "In even parity, what should be the total number of 1s in the transmitted data, including the parity bit?",
+    "options": [
+      "Even",
+      "Odd",
+      "Always zero",
+      "Always one"
+    ],
+    "answer": "Even",
+    "hint": "The name of the parity method indicates the required count.",
+    "description": "Even parity ensures that the total number of 1s, including the parity bit, is even.",
+    "level": "easy"
+  },
+  {
+    "question": "In odd parity, the total number of 1s in the data including the parity bit must be:",
+    "options": [
+      "Odd",
+      "Even",
+      "Zero",
+      "Two"
+    ],
+    "answer": "Odd",
+    "hint": "The total count must be an odd number.",
+    "description": "Odd parity ensures that the total number of binary 1s, including the parity bit, is odd.",
+    "level": "easy"
+  },
+  {
+    "question": "How many parity bits are required for a basic single-bit parity checking scheme?",
+    "options": [
+      "1",
+      "2",
+      "4",
+      "8"
+    ],
+    "answer": "1",
+    "hint": "It is a single additional bit.",
+    "description": "Basic parity checking adds one parity bit to a data unit to detect certain transmission errors.",
+    "level": "easy"
+  },
+  {
+    "question": "Which type of error cannot be detected by a simple single-bit parity check?",
+    "options": [
+      "Even number of bit errors",
+      "Odd number of bit errors",
+      "Single-bit error",
+      "Three-bit error"
+    ],
+    "answer": "Even number of bit errors",
+    "hint": "Consider how flipping an even number of bits affects the parity.",
+    "description": "A single parity bit cannot detect an even number of bit errors because the overall parity remains unchanged. It can detect any odd number of bit flips.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the main difference between error detection and error correction?",
+    "options": [
+      "Detection identifies errors; correction fixes them",
+      "Both only identify errors",
+      "Detection fixes errors; correction encrypts data",
+      "Both increase transmission speed"
+    ],
+    "answer": "Detection identifies errors; correction fixes them",
+    "hint": "One identifies corrupted data, while the other enables recovery of the correct data.",
+    "description": "Error detection identifies corrupted data, whereas error correction uses additional information to recover or reconstruct the original data.",
+    "level": "easy"
+  },
+  {
+    "question": "Which technique can detect errors using the remainder obtained from binary polynomial division?",
+    "options": [
+      "CRC",
+      "Parity",
+      "Checksum",
+      "Hamming Code"
+    ],
+    "answer": "CRC",
+    "hint": "It uses modulo-2 division with a generator polynomial.",
+    "description": "CRC performs modulo-2 polynomial division. The remainder is appended to the data and checked by the receiver to detect transmission errors.",
+    "level": "medium"
+  },
+  {
+    "question": "Which mathematical operation is primarily used in CRC calculation?",
+    "options": [
+      "XOR",
+      "AND",
+      "OR",
+      "NOT"
+    ],
+    "answer": "XOR",
+    "hint": "It is the basic operation used in modulo-2 binary division.",
+    "description": "CRC uses modulo-2 division, where subtraction and addition are performed using the XOR operation without carrying or borrowing.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following error detection techniques commonly uses one's complement arithmetic?",
+    "options": [
+      "Checksum",
+      "CRC",
+      "Parity",
+      "Hamming Code"
+    ],
+    "answer": "Checksum",
+    "hint": "The data units are added and the result is complemented.",
+    "description": "Checksum calculation commonly adds data words using one's complement arithmetic and complements the result. The receiver performs a corresponding verification.",
+    "level": "medium"
+  },
+  {
+    "question": "Which technique is commonly used for error detection in IP, TCP, and UDP protocols?",
+    "options": [
+      "Checksum",
+      "Hamming Code",
+      "Manchester Encoding",
+      "Parity Bit"
+    ],
+    "answer": "Checksum",
+    "hint": "It verifies data integrity using a calculated value transmitted with the data.",
+    "description": "Checksum mechanisms are used in network protocols. IPv4 uses a header checksum, while TCP and UDP use checksums for their segments or datagrams.",
+    "level": "medium"
+  },
+  {
+    "question": "Which error detection technique is generally considered more powerful than a simple parity bit for detecting burst errors?",
+    "options": [
+      "CRC",
+      "Single Parity",
+      "Stop Bit",
+      "NRZ"
+    ],
+    "answer": "CRC",
+    "hint": "It uses polynomial division to detect various error patterns.",
+    "description": "CRC is highly effective at detecting common error patterns, including many burst errors, and is widely used in data communication.",
+    "level": "medium"
+  },
+  {
+    "question": "Which error correction technique uses redundant bits placed at specific positions to identify and correct single-bit errors?",
+    "options": [
+      "Hamming Code",
+      "Checksum",
+      "CRC",
+      "Simple Parity"
+    ],
+    "answer": "Hamming Code",
+    "hint": "Its redundant bits are generally placed at positions that are powers of two.",
+    "description": "Hamming Code uses strategically placed parity bits to detect and correct single-bit errors in a data block.",
+    "level": "medium"
+  },
+  {
+    "question": "In a standard Hamming Code, parity bits are placed at which positions?",
+    "options": [
+      "Powers of 2",
+      "Multiples of 3",
+      "Prime numbers",
+      "Odd positions only"
+    ],
+    "answer": "Powers of 2",
+    "hint": "The first few positions are 1, 2, 4, and 8.",
+    "description": "Hamming Code places parity bits at positions 1, 2, 4, 8, 16, and so on, corresponding to powers of two.",
+    "level": "easy"
+  },
+  {
+    "question": "How many parity bits are required in a Hamming Code to encode 4 data bits?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "answer": "3",
+    "hint": "Use the condition 2^r >= m + r + 1.",
+    "description": "For m = 4, r = 3 satisfies 2^3 >= 4 + 3 + 1. Therefore, 3 parity bits are required, giving a total of 7 bits.",
+    "level": "medium"
+  },
+  {
+    "question": "How many total bits are present in a standard Hamming (7,4) code?",
+    "options": [
+      "7",
+      "4",
+      "8",
+      "11"
+    ],
+    "answer": "7",
+    "hint": "It contains 4 data bits and 3 parity bits.",
+    "description": "A Hamming (7,4) code contains 7 total bits, consisting of 4 data bits and 3 parity bits.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the minimum Hamming distance required for a code to detect up to 2 bit errors?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "5"
+    ],
+    "answer": "3",
+    "hint": "For detecting s errors, the minimum distance must be at least s + 1.",
+    "description": "The minimum Hamming distance required to detect up to s errors is s + 1. Therefore, detecting 2 errors requires a minimum distance of 3.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the minimum Hamming distance required to correct up to 2 bit errors?",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "2"
+    ],
+    "answer": "5",
+    "hint": "For correcting t errors, use the condition d_min >= 2t + 1.",
+    "description": "To correct up to t errors, minimum Hamming distance must be at least 2t + 1. For 2 errors, the required distance is 5.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the maximum number of bit errors that a standard Hamming (7,4) code can correct?",
+    "options": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "answer": "1",
+    "hint": "Its minimum Hamming distance is 3.",
+    "description": "Standard Hamming (7,4) has a minimum distance of 3 and can correct one-bit errors. It can detect up to two-bit errors, but not necessarily correct them.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the purpose of the syndrome in Hamming Code?",
+    "options": [
+      "To identify the error position",
+      "To encrypt the data",
+      "To increase transmission speed",
+      "To compress the message"
+    ],
+    "answer": "To identify the error position",
+    "hint": "It is calculated from the results of parity checks.",
+    "description": "The syndrome is a set of parity-check results used to identify the position of a single-bit error in a standard Hamming code.",
+    "level": "medium"
+  },
+  {
+    "question": "How many parity bits are required to encode 8 data bits using a standard Hamming Code?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "8"
+    ],
+    "answer": "4",
+    "hint": "Find the smallest r satisfying 2^r >= m + r + 1.",
+    "description": "For m = 8, r = 4 satisfies 2^4 >= 8 + 4 + 1, or 16 >= 13. Therefore, 4 parity bits are required.",
+    "level": "medium"
+  },
+  {
+    "question": "How many total bits are present in a standard Hamming code containing 8 data bits and 4 parity bits?",
+    "options": [
+      "12",
+      "8",
+      "10",
+      "16"
+    ],
+    "answer": "12",
+    "hint": "Add the number of data bits and parity bits.",
+    "description": "Total codeword length = 8 data bits + 4 parity bits = 12 bits.",
+    "level": "easy"
+  },
+  {
+    "question": "A binary data unit contains 1011001. What parity bit should be added for even parity?",
+    "options": [
+      "0",
+      "1",
+      "Both 0 and 1",
+      "Cannot be determined"
+    ],
+    "answer": "0",
+    "hint": "Count the number of 1s in the given data.",
+    "description": "The data contains four 1s? Actually, 1011001 contains four 1s, so even parity requires a parity bit of 0. The correct answer is 0.",
+    "level": "medium"
+  },
+  {
+    "question": "A binary data unit contains 1101010. What parity bit should be added for odd parity?",
+    "options": [
+      "1",
+      "0",
+      "Both 0 and 1",
+      "Cannot be determined"
+    ],
+    "answer": "1",
+    "hint": "Count the number of 1s and make the total odd.",
+    "description": "The data contains four 1s. Adding 1 makes the total number of 1s equal to five, which is odd.",
+    "level": "medium"
+  },
+  {
+    "question": "A Hamming Code contains 11 data bits. What is the minimum number of parity bits required?",
+    "options": [
+      "4",
+      "3",
+      "5",
+      "6"
+    ],
+    "answer": "4",
+    "hint": "Use 2^r >= m + r + 1.",
+    "description": "For m = 11, r = 4 gives 16 >= 11 + 4 + 1. Therefore, 4 parity bits are sufficient.",
+    "level": "medium"
+  },
+  {
+    "question": "If a code has a minimum Hamming distance of 5, how many errors can it detect?",
+    "options": [
+      "4",
+      "2",
+      "3",
+      "5"
+    ],
+    "answer": "4",
+    "hint": "Maximum detectable errors = d_min - 1.",
+    "description": "A code with minimum Hamming distance 5 can detect up to 5 - 1 = 4 bit errors.",
+    "level": "medium"
+  },
+  {
+    "question": "If a code has a minimum Hamming distance of 7, how many errors can it correct?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "6"
+    ],
+    "answer": "3",
+    "hint": "Maximum correctable errors = floor((d_min - 1) / 2).",
+    "description": "Correctable errors = floor((7 - 1) / 2) = 3.",
+    "level": "medium"
+  },
+  {
+    "question": "Which technique can detect and correct errors by adding redundant information to the transmitted data?",
+    "options": [
+      "Hamming Code",
+      "Simple Checksum",
+      "Basic CRC",
+      "Single Parity"
+    ],
+    "answer": "Hamming Code",
+    "hint": "It uses multiple parity bits to locate certain errors.",
+    "description": "Hamming Code is a forward error correction technique that uses redundant parity bits to identify and correct single-bit errors.",
+    "level": "medium"
+  },
+  {
+    "question": "Which technique is generally associated with Automatic Repeat reQuest (ARQ) systems?",
+    "options": [
+      "Error Detection",
+      "Error Correction only",
+      "Data Compression",
+      "Signal Modulation"
+    ],
+    "answer": "Error Detection",
+    "hint": "The receiver identifies corrupted data and requests retransmission.",
+    "description": "ARQ uses error detection to identify damaged or missing data and requests retransmission when required.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the primary purpose of flow control in data communication?",
+    "options": [
+      "To prevent receiver overload",
+      "To encrypt transmitted data",
+      "To assign IP addresses",
+      "To increase signal strength"
+    ],
+    "answer": "To prevent receiver overload",
+    "hint": "It regulates the rate of data transmission between sender and receiver.",
+    "description": "Flow control regulates the rate of data transmission so that a fast sender does not overwhelm a slower receiver.",
+    "level": "easy"
+  },
+  {
+    "question": "Which layer of the OSI model is primarily responsible for node-to-node flow control?",
+    "options": [
+      "Data Link Layer",
+      "Network Layer",
+      "Transport Layer",
+      "Application Layer"
+    ],
+    "answer": "Data Link Layer",
+    "hint": "It handles communication between directly connected nodes.",
+    "description": "The Data Link Layer provides node-to-node delivery and may implement flow control and error control mechanisms.",
+    "level": "medium"
+  },
+  {
+    "question": "Which flow control protocol allows the sender to transmit only one frame before waiting for an acknowledgment?",
+    "options": [
+      "Stop-and-Wait",
+      "Sliding Window",
+      "Go-Back-N",
+      "Selective Repeat"
+    ],
+    "answer": "Stop-and-Wait",
+    "hint": "The sender stops transmitting until confirmation is received.",
+    "description": "Stop-and-Wait is a flow control protocol in which the sender transmits one frame and waits for an acknowledgment before sending the next frame.",
+    "level": "easy"
+  },
+  {
+    "question": "Which protocol allows multiple frames to be transmitted before receiving acknowledgments?",
+    "options": [
+      "Sliding Window",
+      "Stop-and-Wait",
+      "Simplex",
+      "Circuit Switching"
+    ],
+    "answer": "Sliding Window",
+    "hint": "The sender can transmit several frames within a permitted range.",
+    "description": "Sliding Window Protocol allows the sender to transmit multiple frames before receiving acknowledgments, improving channel utilization.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the major disadvantage of the Stop-and-Wait protocol?",
+    "options": [
+      "Low channel utilization",
+      "High storage capacity",
+      "Complex routing",
+      "No acknowledgment mechanism"
+    ],
+    "answer": "Low channel utilization",
+    "hint": "The sender remains idle while waiting for an acknowledgment.",
+    "description": "Stop-and-Wait has low channel utilization, particularly when propagation delay is high, because the sender waits after every frame.",
+    "level": "medium"
+  },
+  {
+    "question": "Which protocol is generally more efficient on long-distance communication links with high propagation delay?",
+    "options": [
+      "Sliding Window",
+      "Stop-and-Wait",
+      "Simplex",
+      "Circuit Switching"
+    ],
+    "answer": "Sliding Window",
+    "hint": "It allows several frames to remain unacknowledged during transmission.",
+    "description": "Sliding Window improves link utilization by allowing multiple outstanding frames, making it more suitable for links with high propagation delay.",
+    "level": "medium"
+  },
+  {
+    "question": "In Stop-and-Wait ARQ, what does the receiver send after successfully receiving a frame?",
+    "options": [
+      "ACK",
+      "NACK only",
+      "SYN",
+      "FIN"
+    ],
+    "answer": "ACK",
+    "hint": "It confirms successful frame reception.",
+    "description": "An acknowledgment (ACK) informs the sender that a frame has been successfully received.",
+    "level": "easy"
+  },
+  {
+    "question": "What happens in Stop-and-Wait ARQ if an acknowledgment is not received within the specified time?",
+    "options": [
+      "The frame is retransmitted",
+      "The connection is permanently closed",
+      "The frame is encrypted",
+      "The receiver changes its IP address"
+    ],
+    "answer": "The frame is retransmitted",
+    "hint": "The sender uses a timer to identify a possible transmission failure.",
+    "description": "If the acknowledgment does not arrive before the timeout, the sender retransmits the frame to ensure reliable delivery.",
+    "level": "medium"
+  },
+  {
+    "question": "Which ARQ protocol retransmits only the specific frames that are lost or corrupted?",
+    "options": [
+      "Selective Repeat",
+      "Go-Back-N",
+      "Stop-and-Wait",
+      "Simplex"
+    ],
+    "answer": "Selective Repeat",
+    "hint": "It avoids retransmitting correctly received frames.",
+    "description": "Selective Repeat ARQ retransmits only damaged or missing frames instead of retransmitting all subsequent frames.",
+    "level": "medium"
+  },
+  {
+    "question": "Which ARQ protocol retransmits the erroneous frame and all subsequent frames in the transmission window?",
+    "options": [
+      "Go-Back-N",
+      "Selective Repeat",
+      "Stop-and-Wait",
+      "PPP"
+    ],
+    "answer": "Go-Back-N",
+    "hint": "It goes back to the frame where the transmission error occurred.",
+    "description": "Go-Back-N ARQ retransmits the erroneous or missing frame and all subsequent outstanding frames.",
+    "level": "medium"
+  },
+  {
+    "question": "In a Go-Back-N protocol using an n-bit sequence number, what is the maximum sender window size?",
+    "options": [
+      "2^n - 1",
+      "2^n",
+      "2^(n-1)",
+      "2^n + 1"
+    ],
+    "answer": "2^n - 1",
+    "hint": "One sequence number must remain unused to avoid ambiguity after wraparound.",
+    "description": "For an n-bit sequence number, Go-Back-N supports a maximum sender window size of 2^n - 1.",
+    "level": "hard"
+  },
+  {
+    "question": "In Selective Repeat ARQ, what is the maximum window size for an n-bit sequence number?",
+    "options": [
+      "2^(n-1)",
+      "2^n",
+      "2^n - 1",
+      "2^(n+1)"
+    ],
+    "answer": "2^(n-1)",
+    "hint": "The window size must be limited to half the sequence number space.",
+    "description": "Selective Repeat limits its window size to 2^(n-1) to prevent ambiguity between old and new frames.",
+    "level": "hard"
+  },
+  {
+    "question": "A Sliding Window protocol uses a 3-bit sequence number. What is the maximum sender window size in Go-Back-N ARQ?",
+    "options": [
+      "7",
+      "8",
+      "4",
+      "3"
+    ],
+    "answer": "7",
+    "hint": "Use the formula 2^n - 1.",
+    "description": "Maximum Go-Back-N window size = 2^3 - 1 = 7 frames.",
+    "level": "medium"
+  },
+  {
+    "question": "A Selective Repeat protocol uses a 4-bit sequence number. What is its maximum window size?",
+    "options": [
+      "8",
+      "16",
+      "15",
+      "4"
+    ],
+    "answer": "8",
+    "hint": "Use the formula 2^(n-1).",
+    "description": "Maximum Selective Repeat window size = 2^(4-1) = 8 frames.",
+    "level": "medium"
+  },
+  {
+    "question": "A Stop-and-Wait system has a frame transmission time of 10 ms and a round-trip propagation and acknowledgment time of 90 ms. Ignoring acknowledgment transmission time, what is the approximate channel utilization?",
+    "options": [
+      "10%",
+      "50%",
+      "90%",
+      "100%"
+    ],
+    "answer": "10%",
+    "hint": "Utilization = Frame transmission time / Total cycle time.",
+    "description": "Utilization = 10 / (10 + 90) = 0.10 = 10%, assuming no errors and negligible processing delay.",
+    "level": "hard"
+  },
+  {
+    "question": "What is the full form of HDLC?",
+    "options": [
+      "High-Level Data Link Control",
+      "High Data Link Communication",
+      "Host Data Line Control",
+      "High-Level Digital Communication"
+    ],
+    "answer": "High-Level Data Link Control",
+    "hint": "It is a bit-oriented data link layer protocol.",
+    "description": "HDLC stands for High-Level Data Link Control. It is a bit-oriented protocol used for reliable communication over data links.",
+    "level": "easy"
+  },
+  {
+    "question": "HDLC is classified as which type of protocol?",
+    "options": [
+      "Bit-oriented",
+      "Character-oriented",
+      "Application-oriented",
+      "Connectionless network"
+    ],
+    "answer": "Bit-oriented",
+    "hint": "It uses bit patterns and bit stuffing for frame delimitation.",
+    "description": "HDLC is a bit-oriented protocol that uses a special flag sequence to identify frame boundaries.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the standard HDLC flag sequence used to mark the beginning and end of a frame?",
+    "options": [
+      "01111110",
+      "11111111",
+      "10101010",
+      "00000000"
+    ],
+    "answer": "01111110",
+    "hint": "It is an 8-bit pattern beginning and ending with zero.",
+    "description": "HDLC uses the bit sequence 01111110 as a flag to identify frame boundaries.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the purpose of bit stuffing in HDLC?",
+    "options": [
+      "To prevent accidental flag patterns",
+      "To encrypt the frame",
+      "To compress the data",
+      "To increase the frame size permanently"
+    ],
+    "answer": "To prevent accidental flag patterns",
+    "hint": "A zero is inserted after five consecutive 1s in the data.",
+    "description": "HDLC inserts a zero after five consecutive 1s in the transmitted data to prevent the data from being mistaken for the flag sequence.",
+    "level": "medium"
+  },
+  {
+    "question": "Which field in an HDLC frame identifies the type of frame?",
+    "options": [
+      "Control Field",
+      "Address Field",
+      "Flag Field",
+      "FCS Field"
+    ],
+    "answer": "Control Field",
+    "hint": "It distinguishes information, supervisory and unnumbered frames.",
+    "description": "The HDLC Control Field identifies the frame type and carries control information such as sequence numbers and acknowledgment-related details.",
+    "level": "medium"
+  },
+  {
+    "question": "Which HDLC frame type is primarily used to carry user data?",
+    "options": [
+      "Information Frame",
+      "Supervisory Frame",
+      "Unnumbered Frame",
+      "Flag Frame"
+    ],
+    "answer": "Information Frame",
+    "hint": "It is commonly abbreviated as I-frame.",
+    "description": "HDLC Information Frames (I-frames) carry user data and can also include sequence and acknowledgment information.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the full form of PPP in computer networking?",
+    "options": [
+      "Point-to-Point Protocol",
+      "Packet Processing Protocol",
+      "Private Packet Protocol",
+      "Primary Port Protocol"
+    ],
+    "answer": "Point-to-Point Protocol",
+    "hint": "It is commonly used for direct communication between two network nodes.",
+    "description": "PPP is a data link layer protocol used to establish direct communication between two network nodes over point-to-point links.",
+    "level": "easy"
+  },
+  {
+    "question": "Which protocol is commonly used to establish a direct connection between two routers over a point-to-point link?",
+    "options": [
+      "PPP",
+      "HTTP",
+      "FTP",
+      "DNS"
+    ],
+    "answer": "PPP",
+    "hint": "Its name describes communication between two endpoints.",
+    "description": "Point-to-Point Protocol provides a method for transmitting network-layer datagrams over point-to-point links.",
+    "level": "easy"
+  },
+  {
+    "question": "Which protocol provides authentication mechanisms such as PAP and CHAP?",
+    "options": [
+      "PPP",
+      "Ethernet",
+      "HTTP",
+      "ARP"
+    ],
+    "answer": "PPP",
+    "hint": "These authentication protocols are associated with point-to-point connections.",
+    "description": "PPP supports authentication using protocols such as Password Authentication Protocol (PAP) and Challenge Handshake Authentication Protocol (CHAP).",
+    "level": "medium"
+  },
+  {
+    "question": "Which protocol is widely used in Local Area Networks (LANs)?",
+    "options": [
+      "Ethernet",
+      "FTP",
+      "SMTP",
+      "POP3"
+    ],
+    "answer": "Ethernet",
+    "hint": "It is standardized under IEEE 802.3.",
+    "description": "Ethernet is a widely used wired LAN technology standardized by IEEE 802.3.",
+    "level": "easy"
+  },
+  {
+    "question": "Which IEEE standard is associated with Ethernet?",
+    "options": [
+      "IEEE 802.3",
+      "IEEE 802.11",
+      "IEEE 802.15",
+      "IEEE 802.16"
+    ],
+    "answer": "IEEE 802.3",
+    "hint": "IEEE 802.11 is associated with wireless LANs.",
+    "description": "IEEE 802.3 defines Ethernet standards, while IEEE 802.11 defines wireless LAN (Wi-Fi) standards.",
+    "level": "easy"
+  },
+  {
+    "question": "Which IEEE standard is primarily associated with Wi-Fi?",
+    "options": [
+      "IEEE 802.11",
+      "IEEE 802.3",
+      "IEEE 802.5",
+      "IEEE 802.1"
+    ],
+    "answer": "IEEE 802.11",
+    "hint": "It defines wireless local area networking.",
+    "description": "IEEE 802.11 is the family of standards used for wireless local area networks, commonly known as Wi-Fi.",
+    "level": "easy"
+  },
+  {
+    "question": "Which Ethernet addressing mechanism is used to identify devices on a local network?",
+    "options": [
+      "MAC Address",
+      "IP Address",
+      "Port Number",
+      "Domain Name"
+    ],
+    "answer": "MAC Address",
+    "hint": "It is a data link layer address associated with a network interface.",
+    "description": "Ethernet uses MAC addresses to identify network interfaces for frame delivery within a local network.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the standard length of a traditional Ethernet MAC address?",
+    "options": [
+      "48 bits",
+      "32 bits",
+      "64 bits",
+      "128 bits"
+    ],
+    "answer": "48 bits",
+    "hint": "It is commonly written as six hexadecimal pairs.",
+    "description": "A standard Ethernet MAC address is 48 bits long, equivalent to 6 bytes, and is commonly represented in hexadecimal notation.",
+    "level": "easy"
+  },
+  {
+    "question": "Which device commonly operates at the Data Link Layer and forwards Ethernet frames based on MAC addresses?",
+    "options": [
+      "Switch",
+      "Hub",
+      "Repeater",
+      "Modem"
+    ],
+    "answer": "Switch",
+    "hint": "It maintains a MAC address table to make forwarding decisions.",
+    "description": "A Layer 2 Ethernet switch learns MAC addresses and forwards frames to the appropriate ports using its MAC address table.",
+    "level": "medium"
+  },
+  {
+    "question": "Which Ethernet communication mode allows simultaneous transmission and reception?",
+    "options": [
+      "Full Duplex",
+      "Half Duplex",
+      "Simplex",
+      "Broadcast"
+    ],
+    "answer": "Full Duplex",
+    "hint": "Both devices can send and receive data at the same time.",
+    "description": "Full-duplex Ethernet allows simultaneous transmission and reception, eliminating collisions on a dedicated switched link.",
+    "level": "easy"
+  },
+  {
+    "question": "A digital communication system uses 2400 baud and 4 signal levels. What is its bit rate?",
+    "options": ["4800 bps", "2400 bps", "9600 bps", "1200 bps"],
+    "answer": "4800 bps",
+    "hint": "Bit Rate = Baud Rate × log2(Number of signal levels).",
+    "description": "Bit rate = 2400 × log2(4) = 2400 × 2 = 4800 bps.",
+    "level": "medium"
+  },
+  {
+    "question": "A modem operates at 1200 baud using 16 distinct signal levels. What is the bit rate?",
+    "options": ["4800 bps", "9600 bps", "19200 bps", "2400 bps"],
+    "answer": "4800 bps",
+    "hint": "16 signal levels represent how many bits per symbol?",
+    "description": "Bits per symbol = log2(16) = 4. Bit rate = 1200 × 4 = 4800 bps.",
+    "level": "medium"
+  },
+  {
+    "question": "A communication channel transmits 12,000 bits per second using 8 signal levels. What is the baud rate?",
+    "options": ["4000 baud", "6000 baud", "12000 baud", "24000 baud"],
+    "answer": "4000 baud",
+    "hint": "Baud Rate = Bit Rate / log2(Number of signal levels).",
+    "description": "Bits per symbol = log2(8) = 3. Baud rate = 12000 / 3 = 4000 baud.",
+    "level": "medium"
+  },
+  {
+    "question": "If a digital signal uses 2 bits per symbol and has a baud rate of 5000, what is its bit rate?",
+    "options": ["10000 bps", "5000 bps", "2500 bps", "20000 bps"],
+    "answer": "10000 bps",
+    "hint": "Multiply baud rate by bits per symbol.",
+    "description": "Bit rate = 5000 × 2 = 10000 bps.",
+    "level": "easy"
+  },
+  {
+    "question": "According to the Nyquist theorem, what is the maximum bit rate of a noiseless channel with a bandwidth of 3000 Hz and 4 signal levels?",
+    "options": ["12000 bps", "6000 bps", "24000 bps", "3000 bps"],
+    "answer": "12000 bps",
+    "hint": "Nyquist Bit Rate = 2B log2(L).",
+    "description": "C = 2 × 3000 × log2(4) = 6000 × 2 = 12000 bps.",
+    "level": "medium"
+  },
+  {
+    "question": "A noiseless channel has a bandwidth of 4000 Hz and uses 8 signal levels. What is its maximum Nyquist bit rate?",
+    "options": ["24000 bps", "8000 bps", "16000 bps", "32000 bps"],
+    "answer": "24000 bps",
+    "hint": "Use C = 2B log2(L).",
+    "description": "C = 2 × 4000 × log2(8) = 8000 × 3 = 24000 bps.",
+    "level": "medium"
+  },
+  {
+    "question": "A noiseless channel has a bandwidth of 5000 Hz. If its maximum bit rate is 50000 bps, how many signal levels are required according to Nyquist?",
+    "options": ["32", "16", "8", "64"],
+    "answer": "32",
+    "hint": "First calculate log2(L) using the Nyquist formula.",
+    "description": "50000 = 2 × 5000 × log2(L). Therefore, log2(L) = 5 and L = 2^5 = 32.",
+    "level": "hard"
+  },
+  {
+    "question": "Which theorem determines the maximum theoretical data rate of a noisy communication channel?",
+    "options": ["Shannon Capacity Theorem", "Nyquist Theorem", "Bayes' Theorem", "Ohm's Law"],
+    "answer": "Shannon Capacity Theorem",
+    "hint": "It considers both bandwidth and signal-to-noise ratio.",
+    "description": "The Shannon Capacity Theorem calculates the theoretical maximum channel capacity of a noisy channel.",
+    "level": "easy"
+  },
+  {
+    "question": "A channel has a bandwidth of 3000 Hz and an SNR of 30 dB. What is its approximate Shannon capacity?",
+    "options": ["30 kbps", "3 kbps", "15 kbps", "60 kbps"],
+    "answer": "30 kbps",
+    "hint": "Convert 30 dB into a linear SNR before applying the formula.",
+    "description": "SNR = 10^(30/10) = 1000. C = 3000 × log2(1 + 1000) ≈ 29900 bps ≈ 30 kbps.",
+    "level": "hard"
+  },
+  {
+    "question": "If the bandwidth of a noisy channel is doubled while its SNR remains constant, what happens to its Shannon capacity?",
+    "options": ["It doubles", "It becomes half", "It remains unchanged", "It becomes four times"],
+    "answer": "It doubles",
+    "hint": "Observe the role of bandwidth in Shannon's formula.",
+    "description": "Shannon capacity C = B log2(1 + SNR). At constant SNR, capacity is directly proportional to bandwidth.",
+    "level": "medium"
+  },
+  {
+    "question": "A signal contains frequencies ranging from 300 Hz to 3400 Hz. What is its bandwidth?",
+    "options": ["3100 Hz", "3700 Hz", "3400 Hz", "300 Hz"],
+    "answer": "3100 Hz",
+    "hint": "Bandwidth = Highest frequency - Lowest frequency.",
+    "description": "Bandwidth = 3400 - 300 = 3100 Hz.",
+    "level": "easy"
+  },
+  {
+    "question": "A communication channel has a bandwidth of 5 MHz. What is its bandwidth in Hz?",
+    "options": ["5,000,000 Hz", "500,000 Hz", "50,000 Hz", "5000 Hz"],
+    "answer": "5,000,000 Hz",
+    "hint": "1 MHz = 10^6 Hz.",
+    "description": "5 MHz = 5 × 1,000,000 = 5,000,000 Hz.",
+    "level": "easy"
+  },
+  {
+    "question": "A channel has a bandwidth of 20 kHz and an SNR of 15 (linear). What is its approximate Shannon capacity?",
+    "options": ["80 kbps", "40 kbps", "20 kbps", "60 kbps"],
+    "answer": "80 kbps",
+    "hint": "C = B log2(1 + SNR), and log2(16) = 4.",
+    "description": "C = 20000 × log2(1 + 15) = 20000 × 4 = 80000 bps = 80 kbps.",
+    "level": "medium"
+  },
+  {
+    "question": "How much time is required to transmit 12,000 bits over a link with a data rate of 2 Mbps?",
+    "options": ["6 ms", "12 ms", "3 ms", "24 ms"],
+    "answer": "6 ms",
+    "hint": "Transmission Delay = Data Size / Data Rate.",
+    "description": "Delay = 12000 / 2000000 = 0.006 seconds = 6 ms.",
+    "level": "easy"
+  },
+  {
+    "question": "A file of 2 MB is transmitted over a 4 Mbps link. Assuming 1 MB = 10^6 bytes, what is the transmission delay?",
+    "options": ["4 seconds", "2 seconds", "8 seconds", "1 second"],
+    "answer": "4 seconds",
+    "hint": "Convert bytes into bits before dividing by the data rate.",
+    "description": "Data size = 2 × 10^6 × 8 = 16 × 10^6 bits. Delay = 16 × 10^6 / 4 × 10^6 = 4 seconds.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the propagation delay for a signal travelling 2000 km through a medium at 2 × 10^8 m/s?",
+    "options": ["10 ms", "1 ms", "20 ms", "100 ms"],
+    "answer": "10 ms",
+    "hint": "Propagation Delay = Distance / Propagation Speed.",
+    "description": "Distance = 2,000,000 m. Delay = 2,000,000 / (2 × 10^8) = 0.01 seconds = 10 ms.",
+    "level": "medium"
+  },
+  {
+    "question": "Which factor primarily determines propagation delay?",
+    "options": ["Distance and signal speed", "Packet size and bit rate", "File size and bandwidth", "Number of users only"],
+    "answer": "Distance and signal speed",
+    "hint": "It measures the time taken by a signal to travel through a medium.",
+    "description": "Propagation delay depends on the physical distance and the speed at which the signal travels through the transmission medium.",
+    "level": "easy"
+  },
+  {
+    "question": "A 1500-byte packet is transmitted over a 10 Mbps link. What is its transmission delay?",
+    "options": ["1.2 ms", "12 ms", "0.12 ms", "15 ms"],
+    "answer": "1.2 ms",
+    "hint": "Convert 1500 bytes into bits, then divide by 10 Mbps.",
+    "description": "Packet size = 1500 × 8 = 12000 bits. Delay = 12000 / 10,000,000 = 0.0012 seconds = 1.2 ms.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the Hamming distance between the binary strings 1011101 and 1001001?",
+    "options": ["2", "1", "3", "4"],
+    "answer": "2",
+    "hint": "Count the positions where corresponding bits differ.",
+    "description": "The strings differ at two positions. Therefore, their Hamming distance is 2.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the minimum Hamming distance required to detect up to 3 bit errors?",
+    "options": ["4", "3", "5", "6"],
+    "answer": "4",
+    "hint": "Minimum distance required for detecting d errors is d + 1.",
+    "description": "To detect up to 3 errors, minimum Hamming distance must be at least 3 + 1 = 4.",
+    "level": "medium"
+  },
+  {
+    "question": "A code has a minimum Hamming distance of 5. How many bit errors can it reliably correct?",
+    "options": ["2", "3", "4", "5"],
+    "answer": "2",
+    "hint": "Correctable errors = floor((d - 1) / 2).",
+    "description": "Correctable errors = floor((5 - 1) / 2) = 2.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the CRC remainder when data 1101 is divided by generator 1011 using modulo-2 division?",
+    "options": ["001", "010", "011", "100"],
+    "answer": "001",
+    "hint": "Append three zeros to the data before modulo-2 division.",
+    "description": "Append 000 to 1101, giving 1101000. Dividing by 1011 using XOR-based modulo-2 division produces remainder 001.",
+    "level": "hard"
+  },
+  {
+    "question": "Which mathematical operation is primarily used in CRC calculation?",
+    "options": ["Modulo-2 division", "Decimal division", "Binary addition with carry", "Multiplication"],
+    "answer": "Modulo-2 division",
+    "hint": "The operation uses XOR instead of ordinary subtraction.",
+    "description": "CRC uses modulo-2 polynomial division, where subtraction and addition are performed using XOR without carry or borrow.",
+    "level": "easy"
+  },
+  {
+    "question": "A CRC generator polynomial has degree 4. How many CRC bits are appended to the data?",
+    "options": ["4", "3", "5", "8"],
+    "answer": "4",
+    "hint": "The CRC remainder length is one less than the generator's number of bits.",
+    "description": "A generator polynomial of degree 4 produces a remainder of at most 4 bits. Therefore, 4 CRC bits are appended.",
+    "level": "medium"
+  },
+  {
+    "question": "How many parity bits are required to encode 4 data bits using a standard Hamming code?",
+    "options": ["3", "2", "4", "5"],
+    "answer": "3",
+    "hint": "Find the smallest r satisfying 2^r >= m + r + 1.",
+    "description": "For m = 4, r = 3 satisfies 2^3 >= 4 + 3 + 1. Therefore, 3 parity bits are required.",
+    "level": "medium"
+  },
+  {
+    "question": "How many parity bits are required for 8 data bits using a standard Hamming code?",
+    "options": ["4", "3", "5", "8"],
+    "answer": "4",
+    "hint": "Use 2^r >= m + r + 1.",
+    "description": "For m = 8, r = 4 satisfies 16 >= 8 + 4 + 1. Therefore, 4 parity bits are required.",
+    "level": "medium"
+  },
+  {
+    "question": "In a standard Hamming (7,4) code, how many total bits are transmitted?",
+    "options": ["7", "4", "8", "11"],
+    "answer": "7",
+    "hint": "The notation represents total codeword bits and data bits.",
+    "description": "Hamming (7,4) contains 7 total bits: 4 data bits and 3 parity bits.",
+    "level": "easy"
+  },
+  {
+    "question": "A standard Hamming (7,4) code uses even parity. If the received word has a nonzero syndrome identifying bit position 3, what should the receiver do?",
+    "options": ["Flip bit 3", "Flip bit 1", "Discard all data", "Flip bit 7"],
+    "answer": "Flip bit 3",
+    "hint": "The syndrome identifies the position of a single-bit error.",
+    "description": "In standard Hamming single-error correction, a syndrome value of 3 identifies bit position 3. The receiver corrects the error by flipping that bit.",
+    "level": "hard"
+  },
+  {
+    "question": "What is the primary error-correction capability of a standard Hamming code with minimum distance 3?",
+    "options": ["Correct 1-bit error", "Correct 2-bit errors", "Correct 3-bit errors", "Correct 4-bit errors"],
+    "answer": "Correct 1-bit error",
+    "hint": "Correctable errors = floor((d - 1) / 2).",
+    "description": "A minimum Hamming distance of 3 allows correction of floor((3 - 1) / 2) = 1 bit error.",
+    "level": "medium"
+  }
+]

@@ -1,0 +1,337 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url('images/bg.png') no-repeat center center fixed;
+    background-size: cover;
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    overflow-x: hidden;
+    gap: 20px;
+    padding: 20px;
+    color: #0f172a;
+}
+
+/* -------------------------------------------------------------
+   ১. ন্যাভবার (Navigation Bar)
+------------------------------------------------------------- */
+.nav-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    width: 100%;
+    max-width: 750px;
+    margin: 0 auto;
+    padding: 14px 24px;
+    background: rgba(255, 255, 255, 0.82); /* Frosted Light Glass */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+}
+
+.nav-home-btn {
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    color: #4f46e5; /* Crisp Indigo */
+    flex-shrink: 0;
+    user-select: none;
+    transition: color 0.2s ease;
+}
+
+.nav-home-btn:hover {
+    color: #3730a3;
+}
+
+.nav-breadcrumbs {
+    font-size: 15px;
+    color: #475569; /* Slate Gray */
+    font-style: italic;
+    text-align: right;
+    flex-grow: 1;
+}
+
+/* -------------------------------------------------------------
+   ২. গ্লাস-মরফিজম (স্বচ্ছ কাঁচের মতো কার্ড ইন্টারফেস)
+------------------------------------------------------------- */
+.quiz-container {
+    background: rgba(255, 255, 255, 0.86); /* Crisp Frosted White */
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(255, 255, 255, 0.75);
+    border-radius: 20px;
+    width: 100%;
+    max-width: 750px;
+    padding: 40px;
+    box-shadow: 0 20px 45px rgba(15, 23, 42, 0.12);
+    color: #0f172a;
+    transition: all 0.3s ease;
+}
+
+/* টপ অ্যাকসেন্ট বার */
+.accent-bar {
+    width: 100%;
+    height: 4px;
+    background: linear-gradient(90deg, #4f46e5, #0284c7); /* Indigo to Sky Blue */
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+/* Error Subtitle */
+.error-subtitle {
+    color: #e11d48; /* Rose Red */
+    font-style: italic;
+    margin: 15px 0;
+    text-align: center;
+}
+
+#quiz-card h1 {
+    margin-bottom: 10px;
+}
+
+/* -------------------------------------------------------------
+   ৩. টেক্সট ও কম্পোনেন্ট স্টাইল
+------------------------------------------------------------- */
+h1 {
+    font-size: 26px;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 12px;
+    color: #0f172a;
+    letter-spacing: -0.5px;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 15px;
+    margin-bottom: 24px;
+    color: #475569;
+}
+
+.breadcrumb {
+    font-size: 13px;
+    color: #64748b;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+/* বাটন ও অপশন লিস্ট */
+.btn-list, .options-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+.btn {
+    background: rgba(241, 245, 249, 0.9);
+    color: #1e293b;
+    border: 1px solid #cbd5e1;
+    padding: 14px 20px;
+    font-size: 15px;
+    font-weight: 600;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    text-align: left;
+}
+
+.btn:hover {
+    background: #eef2ff; /* Soft Indigo Wash */
+    border-color: #4f46e5;
+    color: #312e81;
+    transform: translateY(-2px);
+}
+
+/* Primary Submit Button */
+.btn-submit {
+    background: #059669; /* Rich Emerald */
+    border-color: #059669;
+    color: #ffffff;
+    text-align: center;
+}
+.btn-submit:hover {
+    background: #047857;
+    border-color: #047857;
+    color: #ffffff;
+}
+
+/* Hint Button */
+.btn-hint {
+    background: #fef3c7; /* Soft Warm Amber */
+    border: 1px solid #f59e0b;
+    color: #92400e;
+    text-align: center;
+}
+.btn-hint:hover {
+    background: #fde68a;
+    border-color: #d97706;
+    color: #78350f;
+}
+
+/* Skip Button */
+.btn-skip {
+    background: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    color: #475569;
+    text-align: center;
+}
+.btn-skip:hover {
+    background: #e2e8f0;
+    border-color: #94a3b8;
+    color: #0f172a;
+}
+
+/* Button Row Layout */
+.btn-row {
+    display: flex;
+    flex-direction: row;
+    margin-top: 25px;
+    gap: 12px;
+}
+
+.flex-small { flex: 1; }
+.flex-large { flex: 1.5; }
+
+/* Quit/Abort Button */
+.btn-quit {
+    margin-top: 20px;
+    width: 100%;
+    text-align: center;
+    background: #fff1f2;
+    border: 1px solid #fda4af;
+    color: #be123c;
+}
+
+.btn-quit:hover {
+    background: #ffe4e6;
+    border-color: #fb7185;
+    color: #9f1239;
+}
+
+/* অপশন রেডিও বাটন কাস্টমাইজেশন */
+.option-label {
+    background: #ffffff;
+    color: #1e293b;
+    padding: 15px 20px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    cursor: pointer;
+    border: 1px solid #cbd5e1;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.03);
+    transition: all 0.2s ease;
+}
+
+.option-label:hover {
+    background: #eef2ff;
+    border-color: #6366f1;
+    color: #1e1b4b;
+}
+
+.option-label input[type="radio"] {
+    accent-color: #4f46e5; /* Indigo Accent */
+    transform: scale(1.25);
+    cursor: pointer;
+}
+
+/* -------------------------------------------------------------
+   ৪. গেমপ্লে এলিমেন্টস
+------------------------------------------------------------- */
+.hud-panel {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #e2e8f0;
+    color: #0284c7; /* Sky Blue */
+}
+
+.question-title {
+    color: #0f172a;
+    font-size: 19px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 18px;
+}
+
+.hint-text {
+    margin: 15px 0;
+    padding: 14px 16px;
+    background: #fffbeb;
+    border-left: 4px solid #f59e0b;
+    border-radius: 6px;
+    color: #78350f;
+    font-style: italic;
+    font-size: 14px;
+    display: none;
+}
+
+/* স্ক্রলিং রিভিউ কার্ড */
+.review-box {
+    max-height: 400px;
+    overflow-y: auto;
+    margin: 20px 0;
+    padding-right: 8px;
+}
+
+.review-card {
+    background: rgba(248, 250, 252, 0.9);
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 16px;
+    text-align: left;
+    margin-bottom: 14px;
+}
+
+.review-card h3 {
+    color: #0f172a;
+    font-size: 16px;
+    margin-bottom: 8px;
+}
+
+.review-card p {
+    font-size: 14px;
+    color: #334155;
+    margin-bottom: 6px;
+}
+
+.review-ans {
+    color: #059669; /* Emerald Green */
+    font-weight: 600;
+}
+
+.review-desc {
+    color: #475569;
+    font-size: 13px;
+    border-top: 1px dashed #cbd5e1;
+    padding-top: 8px;
+    margin-top: 8px;
+    line-height: 1.5;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb {
+    background: rgba(100, 116, 139, 0.35);
+    border-radius: 10px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: rgba(100, 116, 139, 0.55);
+}

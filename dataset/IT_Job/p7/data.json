@@ -1,0 +1,392 @@
+[
+  {
+    "question": "Which OOP principle bundles data and methods that operate on that data into a single unit while restricting direct external access?",
+    "options": [
+      "Inheritance",
+      "Encapsulation",
+      "Polymorphism",
+      "Delegation"
+    ],
+    "answer": "Encapsulation",
+    "hint": "It hides internal object state behind controlled public interfaces.",
+    "description": "Encapsulation binds data and methods together within a class and controls access using access modifiers such as private, protected, and public.",
+    "level": "easy"
+  },
+  {
+    "question": "Which OOP feature allows a child class to acquire properties and behaviors from a parent class?",
+    "options": [
+      "Abstraction",
+      "Encapsulation",
+      "Inheritance",
+      "Overloading"
+    ],
+    "answer": "Inheritance",
+    "hint": "It models an 'is-a' relationship and promotes code reuse.",
+    "description": "Inheritance allows a derived (child) class to reuse and extend fields and methods defined in a base (parent) class.",
+    "level": "easy"
+  },
+  {
+    "question": "Which concept focuses on exposing only essential details while hiding complex implementation logic?",
+    "options": [
+      "Abstraction",
+      "Serialization",
+      "Composition",
+      "Casting"
+    ],
+    "answer": "Abstraction",
+    "hint": "Abstract classes and interfaces are common tools for achieving this.",
+    "description": "Abstraction exposes what an object does while hiding how it is implemented internally.",
+    "level": "easy"
+  },
+  {
+    "question": "What does polymorphism enable in object-oriented programming?",
+    "options": [
+      "One interface, many forms",
+      "Multiple heap allocations",
+      "Private data exposure",
+      "Static file compilation"
+    ],
+    "answer": "One interface, many forms",
+    "hint": "The same method call can behave differently depending on the object or arguments.",
+    "description": "Polymorphism allows a single interface or method name to represent different underlying behaviors across types or signatures.",
+    "level": "easy"
+  },
+  {
+    "question": "Defining multiple methods in the same class with the same name but different parameter lists is called what?",
+    "options": [
+      "Method overriding",
+      "Method overloading",
+      "Dynamic binding",
+      "Upcasting"
+    ],
+    "answer": "Method overloading",
+    "hint": "It is resolved at compile time and is an example of static polymorphism.",
+    "description": "Method overloading provides multiple methods with identical names but distinct parameter lists within the same scope.",
+    "level": "easy"
+  },
+  {
+    "question": "Providing a new implementation of an inherited method in a subclass with the same signature is known as what?",
+    "options": [
+      "Overloading",
+      "Overriding",
+      "Shadowing",
+      "Instantiation"
+    ],
+    "answer": "Overriding",
+    "hint": "It supports runtime polymorphism when invoked through a base-type reference.",
+    "description": "Method overriding occurs when a subclass redefines a method from its superclass using the same name, return type, and parameters.",
+    "level": "easy"
+  },
+  {
+    "question": "Which special method is automatically called when an object of a class is instantiated?",
+    "options": [
+      "Destructor",
+      "Constructor",
+      "Mutator",
+      "Iterator"
+    ],
+    "answer": "Constructor",
+    "hint": "It initializes object attributes when a new instance is created.",
+    "description": "A constructor runs automatically upon object creation to initialize instance state.",
+    "level": "easy"
+  },
+  {
+    "question": "Which access modifier generally restricts member access strictly to code inside the same class?",
+    "options": [
+      "public",
+      "protected",
+      "private",
+      "default"
+    ],
+    "answer": "private",
+    "hint": "External classes usually read or update private fields via getters and setters.",
+    "description": "The private access modifier prevents direct access from outside the declaring class, supporting data hiding.",
+    "level": "easy"
+  },
+  {
+    "question": "How does composition differ from inheritance in object-oriented design?",
+    "options": [
+      "Models 'has-a' ownership",
+      "Requires global variables",
+      "Disallows object references",
+      "Removes method calls"
+    ],
+    "answer": "Models 'has-a' ownership",
+    "hint": "A Car object containing an Engine object illustrates this relationship.",
+    "description": "Composition represents a strong 'has-a' relationship where a composite object contains and manages the lifecycle of part objects.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the key difference between composition and aggregation?",
+    "options": [
+      "Lifecycle ownership strength",
+      "Use of private variables",
+      "Support for constructors",
+      "Compile-time type checking"
+    ],
+    "answer": "Lifecycle ownership strength",
+    "hint": "In aggregation, child objects can exist independently even if the container is destroyed.",
+    "description": "Both model 'has-a' associations, but composition implies tighter lifecycle dependency than loose aggregation.",
+    "level": "medium"
+  },
+  {
+    "question": "Which statement accurately describes an interface in languages like Java or C#?",
+    "options": [
+      "Holds raw memory offsets",
+      "Defines a contract of methods",
+      "Replaces all constructors",
+      "Prevents class extension"
+    ],
+    "answer": "Defines a contract of methods",
+    "hint": "Implementing classes agree to fulfill the specified method signatures.",
+    "description": "An interface defines a contract of behaviors that implementing classes must provide.",
+    "level": "medium"
+  },
+  {
+    "question": "Why do many single-inheritance OOP languages use interfaces to achieve multiple inheritance of type?",
+    "options": [
+      "Avoids diamond state ambiguity",
+      "Doubles CPU clock speed",
+      "Eliminates garbage collection",
+      "Skips bytecode verification"
+    ],
+    "answer": "Avoids diamond state ambiguity",
+    "hint": "Interfaces traditionally avoid conflicting mutable instance fields from multiple parents.",
+    "description": "Interfaces let a class implement multiple contracts without the conflicting instance-field ambiguity of multiple class inheritance.",
+    "level": "medium"
+  },
+  {
+    "question": "What does a `static` member of a class belong to?",
+    "options": [
+      "Each object copy",
+      "The class itself",
+      "Only local stack frames",
+      "Only heap strings"
+    ],
+    "answer": "The class itself",
+    "hint": "All instances of the class share a single copy of a static field.",
+    "description": "A static field or method belongs to the class rather than any individual object instance.",
+    "level": "easy"
+  },
+  {
+    "question": "Which OOP mechanism resolves overridden method calls at runtime based on the actual object type?",
+    "options": [
+      "Early binding",
+      "Dynamic dispatch",
+      "Constant folding",
+      "Name mangling"
+    ],
+    "answer": "Dynamic dispatch",
+    "hint": "It is also known as late binding or runtime polymorphism.",
+    "description": "Dynamic dispatch selects the overridden method implementation at runtime based on the actual runtime type of the target object.",
+    "level": "medium"
+  },
+  {
+    "question": "In OOP, what is a blueprint or template used to create objects called?",
+    "options": [
+      "Object",
+      "Class",
+      "Package",
+      "Pointer"
+    ],
+    "answer": "Class",
+    "hint": "An object is an instance created from this blueprint.",
+    "description": "A class defines the structure (attributes) and behavior (methods) from which individual objects are instantiated.",
+    "level": "easy"
+  },
+  {
+    "question": "What does a getter method typically do in an encapsulated class?",
+    "options": [
+      "Deletes class metadata",
+      "Returns a private field",
+      "Compiles source code",
+      "Terminates a thread"
+    ],
+    "answer": "Returns a private field",
+    "hint": "It provides controlled read access to internal state.",
+    "description": "A getter (accessor) method returns the value of a private or protected attribute in a controlled manner.",
+    "level": "easy"
+  },
+  {
+    "question": "Which keyword in object-oriented languages typically refers to the current invoking object instance?",
+    "options": [
+      "this",
+      "void",
+      "goto",
+      "enum"
+    ],
+    "answer": "this",
+    "hint": "It is often used to distinguish instance fields from constructor or method parameters with the same name.",
+    "description": "The `this` reference points to the current object instance on which a method or constructor is executing.",
+    "level": "easy"
+  },
+  {
+    "question": "Which keyword is commonly used in a subclass to refer to its immediate parent class?",
+    "options": [
+      "super",
+      "break",
+      "final",
+      "catch"
+    ],
+    "answer": "super",
+    "hint": "It can invoke a parent constructor or call an overridden parent method.",
+    "description": "The `super` keyword (or `base` in C#) accesses members or constructors of the immediate superclass.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the 'diamond problem' associated with in object-oriented programming?",
+    "options": [
+      "Multiple inheritance",
+      "Circular imports",
+      "Stack underflow",
+      "Null dereferencing"
+    ],
+    "answer": "Multiple inheritance",
+    "hint": "It arises when a class inherits from two classes that share a common ancestor.",
+    "description": "The diamond problem is an ambiguity in multiple inheritance when two parent classes inherit from the same base class and a child inherits from both.",
+    "level": "medium"
+  },
+  {
+    "question": "What happens when a subclass constructor runs without an explicit call to a parent constructor?",
+    "options": [
+      "Parent no-arg runs first",
+      "Program skips parent",
+      "Heap memory is wiped",
+      "Static block is deleted"
+    ],
+    "answer": "Parent no-arg runs first",
+    "hint": "A base object must be initialized before subclass fields can safely build on it.",
+    "description": "In standard class inheritance, the superclass's no-argument (default) constructor is invoked before the subclass constructor body executes.",
+    "level": "medium"
+  },
+  {
+    "question": "Which design principle states that classes should be open for extension but closed for modification?",
+    "options": [
+      "Open-Closed Principle",
+      "Liskov Substitution",
+      "Dependency Inversion",
+      "Interface Segregation"
+    ],
+    "answer": "Open-Closed Principle",
+    "hint": "It is the 'O' in SOLID and encourages adding behavior via new classes or polymorphism.",
+    "description": "The Open-Closed Principle (OCP) advises designing modules so new behavior can be added by extension without altering existing tested code.",
+    "level": "medium"
+  },
+  {
+    "question": "Which SOLID principle requires that subtypes be substitutable for their base types without breaking correctness?",
+    "options": [
+      "Single Responsibility",
+      "Liskov Substitution",
+      "Interface Segregation",
+      "Dependency Inversion"
+    ],
+    "answer": "Liskov Substitution",
+    "hint": "If `Bird` has `fly()`, an `Ostrich` subtype that throws an error on `fly()` violates this rule.",
+    "description": "The Liskov Substitution Principle (LSP) ensures derived classes honor the behavioral expectations of their base classes.",
+    "level": "hard"
+  },
+  {
+    "question": "What is upcasting in object-oriented type hierarchies?",
+    "options": [
+      "Subclass to superclass",
+      "Int to boolean cast",
+      "Object to primitive",
+      "Array to pointer"
+    ],
+    "answer": "Subclass to superclass",
+    "hint": "Because every `Dog` is an `Animal`, this conversion is generally implicit and safe.",
+    "description": "Upcasting converts a reference of a subclass type to a superclass (or interface) type and is performed implicitly in OOP.",
+    "level": "easy"
+  },
+  {
+    "question": "Why is downcasting from a base class reference to a subclass reference risky at runtime?",
+    "options": [
+      "Object may not match",
+      "Increases cache misses",
+      "Deletes static fields",
+      "Disables constructors"
+    ],
+    "answer": "Object may not match",
+    "hint": "If the actual object is not an instance of the target subclass, a runtime cast exception occurs.",
+    "description": "Downcasting requires verifying the runtime object type; casting an incompatible object triggers a runtime error (such as `ClassCastException`).",
+    "level": "medium"
+  },
+  {
+    "question": "Which role does an abstract class serve when it contains both implemented methods and abstract methods?",
+    "options": [
+      "Partial base blueprint",
+      "Standalone executable",
+      "Database schema table",
+      "Network socket wrapper"
+    ],
+    "answer": "Partial base blueprint",
+    "hint": "It cannot be instantiated directly, but subclasses can share common code and implement abstract parts.",
+    "description": "An abstract class cannot be instantiated on its own and provides shared code alongside abstract methods that subclasses must implement.",
+    "level": "medium"
+  },
+  {
+    "question": "In object-oriented terminology, what is the relationship between a class and an object?",
+    "options": [
+      "Object instantiates class",
+      "Class instantiates object",
+      "Both are identical files",
+      "Neither has state"
+    ],
+    "answer": "Class instantiates object",
+    "hint": "A class is the definition; an object is a concrete runtime instance.",
+    "description": "A class serves as the template or definition, and an object is an instantiated occurrence of that class in memory.",
+    "level": "easy"
+  },
+  {
+    "question": "A `BankAccount` class has a 64-bit balance field, and 1,500 account objects are created. How much memory do the balance fields alone occupy?",
+    "options": [
+      "12,000 bytes",
+      "1,500 bytes",
+      "96,000 bytes",
+      "6,000 bytes"
+    ],
+    "answer": "12,000 bytes",
+    "hint": "64 bits equals 8 bytes per object; multiply 8 bytes by 1,500 objects.",
+    "description": "64 bits = 8 bytes per balance field. Across 1,500 objects, 1,500 × 8 bytes = 12,000 bytes.",
+    "level": "medium"
+  },
+  {
+    "question": "Suppose `Shape` has 1 virtual method and `Circle` overrides it, with each object holding an 8-byte vptr. How much vptr memory do 400 `Circle` objects use?",
+    "options": [
+      "1,600 bytes",
+      "3,200 bytes",
+      "6,400 bytes",
+      "800 bytes"
+    ],
+    "answer": "3,200 bytes",
+    "hint": "Each instance has one 8-byte vtable pointer; multiply 8 bytes by 400 instances.",
+    "description": "Each `Circle` object carries one 8-byte vptr pointing to the virtual method table. 400 × 8 bytes = 3,200 bytes.",
+    "level": "medium"
+  },
+  {
+    "question": "An `Employee` class has a `static int count` shared by 250 objects, plus a 4-byte `id` per object. How many total bytes do `count` and all `id` fields take?",
+    "options": [
+      "1,004 bytes",
+      "1,000 bytes",
+      "1,250 bytes",
+      "254 bytes"
+    ],
+    "answer": "1,004 bytes",
+    "hint": "There is only 1 copy of `count` (4 bytes) plus 250 copies of `id` (250 × 4 bytes).",
+    "description": "The static `count` takes 4 bytes once, and 250 `id` fields take 250 × 4 = 1,000 bytes. Total = 1,004 bytes.",
+    "level": "medium"
+  },
+  {
+    "question": "A class hierarchy has 3 levels: `Vehicle` (1 method), `Car` (2 methods), and `Sedan` (3 methods, overriding 1). How many distinct methods can a `Sedan` invoke?",
+    "options": [
+      "5 methods",
+      "6 methods",
+      "3 methods",
+      "4 methods"
+    ],
+    "answer": "5 methods",
+    "hint": "1 + 2 + 3 is 6, but 1 overridden method is shared rather than counted twice as a distinct operation.",
+    "description": "Total declared methods across the 3 levels is 1 + 2 + 3 = 6, minus 1 overridden method = 5 distinct methods available on `Sedan`.",
+    "level": "hard"
+  }
+]

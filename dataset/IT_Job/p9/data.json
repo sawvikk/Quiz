@@ -1,0 +1,1302 @@
+[
+  {
+    "question": "In a 1-tier architecture, where do the presentation, business logic, and data layers reside?",
+    "options": [
+      "Across three cloud nodes",
+      "Inside a reverse proxy",
+      "On a single machine",
+      "Across client and server"
+    ],
+    "answer": "On a single machine",
+    "hint": "1-tier systems combine every application layer into one local environment without network separation.",
+    "description": "In a 1-tier (single-tier) architecture, the user interface, business logic, and database all run on the same physical or virtual machine.",
+    "level": "easy"
+  },
+  {
+    "question": "Which application setup is the clearest example of a 1-tier architecture?",
+    "options": [
+      "Three-node ERP cluster",
+      "Distributed microservice mesh",
+      "Online banking web portal",
+      "Local SQLite desktop app"
+    ],
+    "answer": "Local SQLite desktop app",
+    "hint": "Look for a standalone program that reads and writes its database locally without calling a remote server.",
+    "description": "A standalone desktop application storing data in a local SQLite file keeps UI, logic, and storage on one machine, making it 1-tier.",
+    "level": "easy"
+  },
+  {
+    "question": "In a traditional 2-tier client-server architecture, which two components communicate directly?",
+    "options": [
+      "Cache node and DNS server",
+      "Message queue and firewall",
+      "Client and database server",
+      "Browser and reverse proxy"
+    ],
+    "answer": "Client and database server",
+    "hint": "There is no middle application server layer separating the user interface from data storage.",
+    "description": "In a 2-tier architecture, the client application sends queries directly to the database server and receives results without an intermediate app tier.",
+    "level": "easy"
+  },
+  {
+    "question": "Where is the business logic typically placed in a 2-tier fat-client architecture?",
+    "options": [
+      "Inside the CDN edge node",
+      "Inside the network switch",
+      "On the client machine",
+      "Inside the DNS resolver"
+    ],
+    "answer": "On the client machine",
+    "hint": "With only two tiers—client and database—the client handles both UI rendering and application rules.",
+    "description": "In a fat-client 2-tier setup, presentation and business logic run on the client workstation while the database server manages data persistence.",
+    "level": "medium"
+  },
+  {
+    "question": "What sits between the presentation tier and the data tier in a 3-tier architecture?",
+    "options": [
+      "Hardware BIOS tier",
+      "Application tier",
+      "Domain registry tier",
+      "Physical cabling tier"
+    ],
+    "answer": "Application tier",
+    "hint": "The middle layer processes rules, validations, and workflows before querying the database.",
+    "description": "A 3-tier architecture separates software into three logical and physical layers: presentation tier, application (business logic) tier, and data tier.",
+    "level": "easy"
+  },
+  {
+    "question": "Why does a 3-tier architecture improve database security compared to a 2-tier architecture?",
+    "options": [
+      "Passwords stay in plain text",
+      "Databases run inside browsers",
+      "Firewalls are disabled inside",
+      "No direct client DB access"
+    ],
+    "answer": "No direct client DB access",
+    "hint": "An intermediate server mediates and validates every request before reaching the data layer.",
+    "description": "In 3-tier systems, clients interact only with the application/web tier, preventing direct external connections and raw SQL exposure to the database tier.",
+    "level": "medium"
+  },
+  {
+    "question": "Which architectural advantage is most closely associated with 3-tier over 2-tier systems?",
+    "options": [
+      "No server hardware cost",
+      "Zero network latency",
+      "Independent tier scaling",
+      "Offline single-file storage"
+    ],
+    "answer": "Independent tier scaling",
+    "hint": "Each layer can be upgraded or scaled out separately based on workload bottlenecks.",
+    "description": "Because presentation, logic, and data layers are decoupled in 3-tier architecture, each tier can be scaled, updated, or maintained independently.",
+    "level": "medium"
+  },
+  {
+    "question": "What is a major maintenance drawback of a 2-tier thick-client architecture across 500 branch PCs?",
+    "options": [
+      "Inability to run queries",
+      "Client-wide app updates",
+      "Mandatory cloud hosting",
+      "Lack of local CPU cores"
+    ],
+    "answer": "Client-wide app updates",
+    "hint": "When business rules live on every workstation, changing a rule requires redistributing software to all machines.",
+    "description": "In a 2-tier thick-client system, updating business rules requires deploying patches across all 500 client machines rather than updating one central server.",
+    "level": "medium"
+  },
+  {
+    "question": "In a 3-tier banking web application, what is the primary responsibility of the data tier?",
+    "options": [
+      "Client keyboard event capture",
+      "Browser cookie rendering",
+      "CSS layout and animations",
+      "Data storage and retrieval"
+    ],
+    "answer": "Data storage and retrieval",
+    "hint": "This bottom layer consists of database servers managing persistence, indexing, and transactions.",
+    "description": "The data tier manages persistent storage, ACID transactions, indexing, and retrieval of records via a DBMS.",
+    "level": "easy"
+  },
+  {
+    "question": "Which limitation makes 1-tier architecture unsuitable for multi-branch core banking operations?",
+    "options": [
+      "No shared multi-user access",
+      "Complex API gateway routing",
+      "High load-balancer overhead",
+      "Excessive microservice hops"
+    ],
+    "answer": "No shared multi-user access",
+    "hint": "Everything runs locally on one machine, preventing shared real-time access across branches.",
+    "description": "1-tier applications isolate data and logic on a single machine, making concurrent multi-user access across remote branches impractical.",
+    "level": "easy"
+  },
+  {
+    "question": "In a 3-tier system, if a user submits a fund transfer form, which tier validates overdraft rules?",
+    "options": [
+      "Presentation tier",
+      "Browser cache tier",
+      "Physical link tier",
+      "Application tier"
+    ],
+    "answer": "Application tier",
+    "hint": "Authoritative business rules and transaction checks are enforced in the middle tier.",
+    "description": "The application (business logic) tier enforces core banking rules such as balance sufficiency and transfer limits before committing changes to the data tier.",
+    "level": "medium"
+  },
+  {
+    "question": "How does a 2-tier architecture handle database connections when 200 clients connect simultaneously?",
+    "options": [
+      "0 database sockets are used",
+      "200 edge caches serve SQL",
+      "200 direct DB sessions open",
+      "1 shared browser socket opens"
+    ],
+    "answer": "200 direct DB sessions open",
+    "hint": "Without an application server pooling requests, each client establishes its own connection to the database.",
+    "description": "In a 2-tier design, each active client holds a direct connection to the database server, which consumes significant database memory and connection overhead.",
+    "level": "hard"
+  },
+  {
+    "question": "Which scenario best justifies choosing a 1-tier architecture over a 3-tier architecture?",
+    "options": [
+      "Multi-vendor e-commerce site",
+      "Nationwide mobile wallet app",
+      "Real-time stock exchange feed",
+      "Single-user offline utility"
+    ],
+    "answer": "Single-user offline utility",
+    "hint": "Choose 1-tier when one person uses the tool locally without network sharing or remote servers.",
+    "description": "A single-user offline tool requires zero network latency or server administration, making 1-tier architecture the simplest and fastest choice.",
+    "level": "easy"
+  },
+  {
+    "question": "In a 3-tier web architecture, how does the presentation tier obtain account balances?",
+    "options": [
+      "Reads raw disk sectors",
+      "Queries application tier",
+      "Bypasses the middle tier",
+      "Edits database redo logs"
+    ],
+    "answer": "Queries application tier",
+    "hint": "Strict layered architecture requires requests to pass through the middle tier rather than jumping straight to storage.",
+    "description": "In a properly structured 3-tier system, the presentation tier sends a request to the application tier, which then queries the data tier and formats the response.",
+    "level": "easy"
+  },
+  {
+    "question": "A 2-tier system processes 40 requests per second per client across 15 active clients. What is the total request rate hitting the database server?",
+    "options": [
+      "55 requests per second",
+      "400 requests per second",
+      "600 requests per second",
+      "25 requests per second"
+    ],
+    "answer": "600 requests per second",
+    "hint": "Multiply the number of active clients (15) by each client's request rate (40 req/s).",
+    "description": "Total database load = 15 clients × 40 requests/second = 600 requests per second sent directly to the database server.",
+    "level": "easy"
+  },
+  {
+    "question": "In a 3-tier system, a single user request takes 4 ms in the presentation tier, 18 ms in the application tier, and 28 ms in the data tier. Ignoring network delay, what is the total processing time?",
+    "options": [
+      "28 ms",
+      "50 ms",
+      "32 ms",
+      "46 ms"
+    ],
+    "answer": "50 ms",
+    "hint": "Sum the sequential processing times across all three tiers: 4 + 18 + 28.",
+    "description": "Total sequential tier processing time = 4 ms + 18 ms + 28 ms = 50 ms.",
+    "level": "easy"
+  },
+  {
+    "question": "In a 3-tier architecture, each application server handles up to 250 concurrent users. How many application servers are needed for 1,750 concurrent users?",
+    "options": [
+      "5 servers",
+      "6 servers",
+      "8 servers",
+      "7 servers"
+    ],
+    "answer": "7 servers",
+    "hint": "Divide total concurrent users (1,750) by single-server capacity (250).",
+    "description": "Required application servers = 1,750 / 250 = 7 servers.",
+    "level": "medium"
+  },
+  {
+    "question": "A 2-tier setup opens 1 database connection per client, consuming 4 MB of DB RAM each. Moving to a 3-tier app server pools 300 clients into 30 DB connections. How much DB RAM is saved?",
+    "options": [
+      "120 MB",
+      "1,200 MB",
+      "960 MB",
+      "1,080 MB"
+    ],
+    "answer": "1,080 MB",
+    "hint": "Compare (300 × 4 MB) against (30 × 4 MB), then take the difference.",
+    "description": "2-tier DB RAM = 300 × 4 MB = 1,200 MB. 3-tier pooled DB RAM = 30 × 4 MB = 120 MB. RAM saved = 1,200 - 120 = 1,080 MB.",
+    "level": "hard"
+  },
+  {
+    "question": "In a 3-tier deployment, 1 user action triggers 1 call from presentation to application tier, and 3 sequential queries from application to data tier. How many internal tier-to-tier calls occur for 50 user actions?",
+    "options": [
+      "200 calls",
+      "100 calls",
+      "250 calls",
+      "150 calls"
+    ],
+    "answer": "200 calls",
+    "hint": "Each user action generates 1 + 3 = 4 tier-to-tier calls; multiply by 50.",
+    "description": "Calls per action = 1 (presentation to app) + 3 (app to data) = 4 calls. For 50 actions: 50 × 4 = 200 calls.",
+    "level": "medium"
+  },
+  {
+    "question": "Which distinction accurately contrasts 2-tier and 3-tier architectures in enterprise systems?",
+    "options": [
+      "1-tier uses load-balanced APIs",
+      "3-tier isolates business logic",
+      "3-tier forbids relational tables",
+      "2-tier requires three DB engines"
+    ],
+    "answer": "3-tier isolates business logic",
+    "hint": "Focus on where application rules reside and how layers are separated.",
+    "description": "The defining architectural difference is that 3-tier extracts business logic into a dedicated middle tier instead of embedding it inside the client or database.",
+    "level": "medium"
+  },
+  {
+    "question": "In a client-server network, how do client devices typically obtain resources or data?",
+    "options": [
+      "From sibling peers",
+      "From central servers",
+      "Via broadcast loops",
+      "From local ROM chips"
+    ],
+    "answer": "From central servers",
+    "hint": "Dedicated server nodes listen for requests and serve centralized data or services.",
+    "description": "In client-server architecture, clients send requests to dedicated central servers that manage resources, security, and responses.",
+    "level": "easy"
+  },
+  {
+    "question": "What defines a pure peer-to-peer (P2P) network compared to client-server architecture?",
+    "options": [
+      "Single master node",
+      "Central auth gate",
+      "Dedicated DB tier",
+      "Equal peer roles"
+    ],
+    "answer": "Equal peer roles",
+    "hint": "Each participating node can act as both consumer and provider without a dedicated central server.",
+    "description": "In a peer-to-peer network, participating nodes (peers) share resources directly with one another and can act as both client and server.",
+    "level": "easy"
+  },
+  {
+    "question": "Which architecture generally makes centralized access control and auditing easier to enforce?",
+    "options": [
+      "Ad-hoc node ring",
+      "Client-server",
+      "Offline local bus",
+      "Pure P2P mesh"
+    ],
+    "answer": "Client-server",
+    "hint": "Traffic and permissions pass through controlled server endpoints rather than arbitrary peer links.",
+    "description": "Client-server systems centralize authentication, authorization, and logging on servers, simplifying policy enforcement and audit trails.",
+    "level": "easy"
+  },
+  {
+    "question": "What is a major single-point vulnerability in a basic un-replicated client-server setup?",
+    "options": [
+      "No node has a network ID",
+      "Packets skip routing tables",
+      "Server downtime halts service",
+      "Peers cannot store local files"
+    ],
+    "answer": "Server downtime halts service",
+    "hint": "When clients depend on one central server, an outage on that server blocks access.",
+    "description": "If a standalone central server goes down without redundancy or failover, clients depending on it lose access to the service.",
+    "level": "easy"
+  },
+  {
+    "question": "Why can peer-to-peer file sharing scale bandwidth across many downloaders?",
+    "options": [
+      "Servers compress RAM",
+      "Peers upload pieces too",
+      "Clients skip checksums",
+      "Routers cache full files"
+    ],
+    "answer": "Peers upload pieces too",
+    "hint": "Every peer that receives chunks can also distribute them to other peers.",
+    "description": "In P2P networks, each peer contributes upload capacity as it downloads chunks, distributing bandwidth load instead of relying solely on one server.",
+    "level": "medium"
+  },
+  {
+    "question": "Which statement accurately compares client-server and peer-to-peer data consistency?",
+    "options": [
+      "P2P removes sync lag",
+      "Servers ease sync",
+      "P2P needs no naming",
+      "Servers lack storage"
+    ],
+    "answer": "Servers ease sync",
+    "hint": "A single authoritative source simplifies keeping records consistent across users.",
+    "description": "Client-server architectures maintain a single authoritative state on the server, making consistency and concurrency control more straightforward than in decentralized P2P.",
+    "level": "medium"
+  },
+  {
+    "question": "Which environment is most typical for a small peer-to-peer workgroup?",
+    "options": [
+      "National payment switch",
+      "Cloud DNS root cluster",
+      "Small office LAN",
+      "Core banking ledger"
+    ],
+    "answer": "Small office LAN",
+    "hint": "P2P fits small, trusted groups sharing printers or folders without dedicated server infrastructure.",
+    "description": "Small home or small-office local networks often use peer-to-peer sharing for files and printers where dedicated server hardware is unnecessary.",
+    "level": "easy"
+  },
+  {
+    "question": "In client-server vs. P2P systems, how does resource discovery usually work in a classic client-server app?",
+    "options": [
+      "Known server address",
+      "Flooded LAN arp only",
+      "Peer hash ring only",
+      "Random peer gossip"
+    ],
+    "answer": "Known server address",
+    "hint": "Clients connect to well-known server hostnames, IP addresses, or endpoints.",
+    "description": "Clients locate services via well-known server addresses or DNS names, whereas P2P nodes often discover peers via trackers, DHTs, or gossip protocols.",
+    "level": "medium"
+  },
+  {
+    "question": "Where does most application processing occur in a thin client architecture?",
+    "options": [
+      "On local flash drives",
+      "On the remote server",
+      "Inside NIC firmware",
+      "In the client GPU"
+    ],
+    "answer": "On the remote server",
+    "hint": "Thin clients stay lightweight by offloading heavy computation and storage to servers.",
+    "description": "Thin clients delegate most application execution, business logic, and data storage to central or remote servers, handling mainly display and input.",
+    "level": "easy"
+  },
+  {
+    "question": "Which device characteristic is typical of a thick (fat) client?",
+    "options": [
+      "No operating system",
+      "Local compute power",
+      "Display-only hardware",
+      "Zero local memory"
+    ],
+    "answer": "Local compute power",
+    "hint": "Thick clients run substantial application code and store state locally on the user machine.",
+    "description": "Thick clients have capable local CPU, memory, and storage to execute application logic and maintain local state independently.",
+    "level": "easy"
+  },
+  {
+    "question": "Why is centralized software deployment generally simpler with thin clients than thick clients?",
+    "options": [
+      "Apps live on servers",
+      "Clients never reboot",
+      "UI skips rendering",
+      "No network is needed"
+    ],
+    "answer": "Apps live on servers",
+    "hint": "Updating code on the server immediately serves updated behavior without patching every workstation.",
+    "description": "Because applications reside on servers in a thin-client model, administrators can update software centrally rather than rolling out patches to every endpoint.",
+    "level": "medium"
+  },
+  {
+    "question": "What is a common trade-off of relying heavily on thin clients over a network?",
+    "options": [
+      "Complex client patches",
+      "Offline full compute",
+      "High local disk wear",
+      "Network dependence"
+    ],
+    "answer": "Network dependence",
+    "hint": "If the network link degrades or drops, remote server-hosted sessions suffer or disconnect.",
+    "description": "Thin clients depend heavily on reliable network connectivity and server availability because core execution happens remotely.",
+    "level": "medium"
+  },
+  {
+    "question": "Which scenario benefits most from a thick client design?",
+    "options": [
+      "Dumb terminal display",
+      "Heavy offline CAD work",
+      "Stateless ping check",
+      "Simple browser form"
+    ],
+    "answer": "Heavy offline CAD work",
+    "hint": "Look for high local compute/graphics demand and tolerance for offline or low-latency local work.",
+    "description": "Thick clients suit compute- or graphics-intensive tasks like CAD or local media editing that benefit from local hardware power and offline capability.",
+    "level": "medium"
+  },
+  {
+    "question": "How does physical security of sensitive data compare between thin clients and thick clients?",
+    "options": [
+      "Thick hides data in RAM",
+      "Thick needs no login",
+      "Thin copies all DBs",
+      "Thin keeps data central"
+    ],
+    "answer": "Thin keeps data central",
+    "hint": "Storing minimal data locally reduces exposure if a physical workstation is lost or stolen.",
+    "description": "Thin clients keep sensitive data centralized on managed servers rather than on local client drives, lowering risk if a client device is stolen.",
+    "level": "medium"
+  },
+  {
+    "question": "Which statement best contrasts a thin client with a thick client?",
+    "options": [
+      "IPv4 vs IPv6 headers",
+      "HTTP vs FTP transfer",
+      "UDP vs TCP transport",
+      "Server vs local logic"
+    ],
+    "answer": "Server vs local logic",
+    "hint": "The thin-versus-thick distinction centers on where application logic and processing live.",
+    "description": "Thin clients shift processing and state toward servers, whereas thick clients execute substantial application logic locally on the client device.",
+    "level": "easy"
+  },
+  {
+    "question": "What happens to server CPU and network load when moving many thick clients to thin clients?",
+    "options": [
+      "Server load drops",
+      "Server load rises",
+      "Packets vanish",
+      "CPU clocks stop"
+    ],
+    "answer": "Server load rises",
+    "hint": "Work previously done on client machines moves onto centralized servers.",
+    "description": "Moving from thick to thin clients shifts computation and session state onto central servers, increasing server CPU, memory, and often display/session traffic.",
+    "level": "hard"
+  },
+  {
+    "question": "Why are modern web browsers often described as closer to thin clients in web apps?",
+    "options": [
+      "Browsers own the DB",
+      "Server runs core logic",
+      "No cache exists",
+      "No code runs in JS"
+    ],
+    "answer": "Server runs core logic",
+    "hint": "In classic server-rendered or server-backed web apps, authoritative business logic and data stay on the server.",
+    "description": "In typical web applications, the browser acts primarily as a lightweight presentation client while servers run core business logic and manage databases.",
+    "level": "medium"
+  },
+  {
+    "question": "In a peer-to-peer network of 6 equal peers where each peer connects directly to every other peer in a full mesh, how many bidirectional peer-to-peer links exist?",
+    "options": [
+      "12 links",
+      "15 links",
+      "30 links",
+      "6 links"
+    ],
+    "answer": "15 links",
+    "hint": "Use the combination formula n(n - 1) / 2 for n = 6 peers.",
+    "description": "For n = 6 nodes in a full undirected mesh, number of links = 6 × (6 - 1) / 2 = 15 links.",
+    "level": "easy"
+  },
+  {
+    "question": "A client-server system has 1 central server that can handle up to 1,200 requests/minute, and 80 clients each generating 12 requests/minute. What percentage of the server's request capacity is used?",
+    "options": [
+      "60%",
+      "90%",
+      "80%",
+      "75%"
+    ],
+    "answer": "80%",
+    "hint": "Compute total requests (80 × 12), divide by 1,200, and convert to a percentage.",
+    "description": "Total requests = 80 × 12 = 960 requests/minute. Capacity utilization = (960 / 1,200) × 100% = 80%.",
+    "level": "medium"
+  },
+  {
+    "question": "A thick client downloads a 240 MB application installer once and runs locally, while a thin-client session streams 1.5 MB/minute of display/session data. After how many minutes of active use does cumulative thin-client traffic equal the 240 MB installer?",
+    "options": [
+      "120 minutes",
+      "180 minutes",
+      "160 minutes",
+      "200 minutes"
+    ],
+    "answer": "160 minutes",
+    "hint": "Divide 240 MB by 1.5 MB per minute.",
+    "description": "Time = 240 MB / 1.5 MB/minute = 160 minutes.",
+    "level": "easy"
+  },
+  {
+    "question": "What type of content is a web server primarily optimized to deliver over HTTP or HTTPS?",
+    "options": [
+      "Background cron jobs",
+      "Raw disk partitions",
+      "Relational tables",
+      "Static web assets"
+    ],
+    "answer": "Static web assets",
+    "hint": "Think of files like HTML documents, CSS stylesheets, images, and client-side scripts.",
+    "description": "A web server handles HTTP/HTTPS connections and primarily serves static resources such as HTML, CSS, JavaScript files, and images.",
+    "level": "easy"
+  },
+  {
+    "question": "Where does dynamic business logic and transactional processing mainly execute in a multi-tier web system?",
+    "options": [
+      "Browser history",
+      "Network patch panel",
+      "Application server",
+      "Static file cache"
+    ],
+    "answer": "Application server",
+    "hint": "This server tier runs backend code, enforces rules, and coordinates workflows.",
+    "description": "An application server executes dynamic business logic, session workflows, authentication checks, and server-side application code.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the primary role of a database server in a backend architecture?",
+    "options": [
+      "Client cookie storage",
+      "CSS layout rendering",
+      "TLS certificate pin",
+      "Data storage engine"
+    ],
+    "answer": "Data storage engine",
+    "hint": "It manages structured records, indexing, querying, and durable transactions.",
+    "description": "A database server runs a DBMS to store, index, query, and maintain durable, transactional data for applications.",
+    "level": "easy"
+  },
+  {
+    "question": "When a browser requests a static image over HTTPS, which server typically fulfills it directly?",
+    "options": [
+      "Schema store",
+      "SQL engine",
+      "Undo log",
+      "Web server"
+    ],
+    "answer": "Web server",
+    "hint": "Static files do not require business-rule computation or database joins.",
+    "description": "Web servers efficiently serve static files such as images, stylesheets, and scripts directly over HTTP/HTTPS.",
+    "level": "easy"
+  },
+  {
+    "question": "Which service is most commonly provided by an application server rather than a plain web server?",
+    "options": [
+      "Directory listing",
+      "Static file serving",
+      "Raw image hosting",
+      "Transaction pooling"
+    ],
+    "answer": "Transaction pooling",
+    "hint": "Look for stateful backend execution, business workflows, or connection/transaction management.",
+    "description": "Application servers commonly provide business logic execution, connection pooling, transaction management, and service integration.",
+    "level": "medium"
+  },
+  {
+    "question": "How does a database server typically receive data manipulation commands from an application server?",
+    "options": [
+      "DOM click events",
+      "CSS media rules",
+      "HTML form tags",
+      "SQL statements"
+    ],
+    "answer": "SQL statements",
+    "hint": "Application backends send SQL or database-specific queries over a DB protocol.",
+    "description": "Application servers communicate with database servers using structured query languages such as SQL or native database drivers.",
+    "level": "easy"
+  },
+  {
+    "question": "Why are web servers often placed in front of application servers in enterprise deployments?",
+    "options": [
+      "Compile native BIOS",
+      "Encrypt local disks",
+      "Replace database ACID",
+      "Serve static assets"
+    ],
+    "answer": "Serve static assets",
+    "hint": "Offloading HTTP termination and static assets lets application servers focus on dynamic logic.",
+    "description": "Placing a web server in front offloads HTTP connection handling, TLS termination, routing, and static content delivery from the application server.",
+    "level": "medium"
+  },
+  {
+    "question": "Which property is critical for a database server handling banking account balances?",
+    "options": [
+      "DOM event bubble",
+      "CSS grid support",
+      "ACID compliance",
+      "Browser caching"
+    ],
+    "answer": "ACID compliance",
+    "hint": "Financial ledgers require atomicity, consistency, isolation, and durability.",
+    "description": "Database servers rely on ACID properties so financial transfers either complete reliably or roll back cleanly without partial updates.",
+    "level": "medium"
+  },
+  {
+    "question": "What does database indexing primarily improve on a database server?",
+    "options": [
+      "Client screen DPI",
+      "Browser tab count",
+      "Faster row lookup",
+      "HTML font weight"
+    ],
+    "answer": "Faster row lookup",
+    "hint": "Indexes let the database locate matching rows without scanning every record.",
+    "description": "Indexes speed up read queries and lookups on database servers at the cost of extra storage and write overhead.",
+    "level": "medium"
+  },
+  {
+    "question": "Which statement best contrasts a web server with an application server?",
+    "options": [
+      "DNS/IP vs MAC/ARP",
+      "Disk/RAID vs RAM/CPU",
+      "HTTP/static vs logic",
+      "SQL/rows vs HTML/CSS"
+    ],
+    "answer": "HTTP/static vs logic",
+    "hint": "Focus on static web delivery versus dynamic application processing.",
+    "description": "Web servers focus on HTTP protocol handling and static resources, whereas application servers focus on dynamic business logic and backend services.",
+    "level": "easy"
+  },
+  {
+    "question": "Why should a database server rarely be directly exposed to public internet traffic?",
+    "options": [
+      "Cannot store bytes",
+      "Ignores IP packets",
+      "Attack surface risk",
+      "No network socket"
+    ],
+    "answer": "Attack surface risk",
+    "hint": "Exposing raw database ports publicly increases vulnerability to brute-force and exploit attempts.",
+    "description": "Keeping the database server on a private network behind application tiers reduces direct external attack exposure and unauthorized access.",
+    "level": "medium"
+  },
+  {
+    "question": "When an application server delegates heavy dynamic rendering to a backend runtime, what does the web server often act as?",
+    "options": [
+      "Backup tape drive",
+      "Local browser tab",
+      "Reverse proxy front",
+      "Primary SQL engine"
+    ],
+    "answer": "Reverse proxy front",
+    "hint": "It accepts incoming client HTTP requests and forwards dynamic ones to upstream app servers.",
+    "description": "Web servers like Nginx or Apache frequently act as reverse proxies that forward dynamic requests to application servers.",
+    "level": "medium"
+  },
+  {
+    "question": "Which workload typically stresses a database server more than a web server?",
+    "options": [
+      "Redirecting HTTP 301",
+      "Serving CSS files",
+      "Complex join queries",
+      "Serving PNG icons"
+    ],
+    "answer": "Complex join queries",
+    "hint": "Relational joins, sorting, and locking occur inside the database engine.",
+    "description": "Multi-table joins, aggregations, and transactional locks heavily exercise database server CPU, memory, and disk I/O.",
+    "level": "medium"
+  },
+  {
+    "question": "What happens if an application server crashes while a database server stays healthy?",
+    "options": [
+      "All RAM powers off",
+      "SQL schemas vanish",
+      "Dynamic APIs fail",
+      "Disk sectors erase"
+    ],
+    "answer": "Dynamic APIs fail",
+    "hint": "The stored data remains safe in the database, but dynamic application endpoints cannot process requests.",
+    "description": "If the application tier goes down, dynamic endpoints and business workflows fail, while persistent data remains intact on the healthy database server.",
+    "level": "hard"
+  },
+  {
+    "question": "Which pair correctly matches a typical tool with its primary server role?",
+    "options": [
+      "Redis - HTML editor",
+      "Nginx - SQL database",
+      "MySQL - CSS renderer",
+      "PostgreSQL - DB server"
+    ],
+    "answer": "PostgreSQL - DB server",
+    "hint": "Identify the relational database management system in the list.",
+    "description": "PostgreSQL is a relational database server, whereas Nginx is commonly a web server and reverse proxy.",
+    "level": "easy"
+  },
+  {
+    "question": "A web server serves 180 static requests/sec and 20 dynamic requests/sec forwarded to an application server. What percentage of total requests is dynamic?",
+    "options": [
+      "25%",
+      "18%",
+      "10%",
+      "20%"
+    ],
+    "answer": "10%",
+    "hint": "Total requests = 180 + 20 = 200; divide 20 by 200 and convert to percent.",
+    "description": "Total requests = 180 + 20 = 200/sec. Dynamic share = (20 / 200) × 100% = 10%.",
+    "level": "easy"
+  },
+  {
+    "question": "Each dynamic request on an application server executes 4 SQL queries on a database server. How many SQL queries reach the database server during 350 dynamic requests?",
+    "options": [
+      "1,050 queries",
+      "1,400 queries",
+      "354 queries",
+      "87 queries"
+    ],
+    "answer": "1,400 queries",
+    "hint": "Multiply 350 dynamic requests by 4 SQL queries per request.",
+    "description": "Total SQL queries = 350 × 4 = 1,400 queries.",
+    "level": "easy"
+  },
+  {
+    "question": "A database server sustains 600 read queries/sec and 150 write queries/sec. If read traffic grows by 50% while write traffic stays constant, what is the new total query rate?",
+    "options": [
+      "1,125 queries/sec",
+      "1,050 queries/sec",
+      "750 queries/sec",
+      "900 queries/sec"
+    ],
+    "answer": "1,050 queries/sec",
+    "hint": "New reads = 600 × 1.5 = 900/sec; add 150 write queries/sec.",
+    "description": "New reads = 600 + 300 = 900/sec. Total = 900 + 150 = 1,050 queries/sec.",
+    "level": "medium"
+  },
+  {
+    "question": "A request takes 5 ms at the web server, 25 ms at the application server, and 40 ms at the database server. What share of total processing time is spent on the database server?",
+    "options": [
+      "65%",
+      "57%",
+      "40%",
+      "50%"
+    ],
+    "answer": "57%",
+    "hint": "Total time = 5 + 25 + 40 = 70 ms; compute (40 / 70) × 100%.",
+    "description": "Total time = 5 + 25 + 40 = 70 ms. Database share = (40 / 70) × 100% ≈ 57.14% (57%).",
+    "level": "hard"
+  },
+  {
+    "question": "One database server can support up to 12 application servers, and each application server requires 2 web servers in front of it. How many web servers can sit in front of 3 database servers at full app-tier capacity?",
+    "options": [
+      "48 web servers",
+      "24 web servers",
+      "72 web servers",
+      "36 web servers"
+    ],
+    "answer": "72 web servers",
+    "hint": "First find max application servers for 3 DB servers (3 × 12), then multiply by 2 web servers each.",
+    "description": "Max application servers = 3 × 12 = 36. Web servers = 36 × 2 = 72 web servers.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the primary purpose of a forward proxy?",
+    "options": [
+      "To manage database queries",
+      "To represent clients to servers",
+      "To distribute server traffic",
+      "To encrypt stored files"
+    ],
+    "answer": "To represent clients to servers",
+    "hint": "It acts as an intermediary between users and external servers.",
+    "description": "A forward proxy receives requests from clients and forwards them to external servers. It can provide filtering, privacy, access control, and caching.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the primary purpose of a reverse proxy?",
+    "options": [
+      "To hide client IP addresses",
+      "To assign IP addresses",
+      "To manage local files",
+      "To represent servers to clients"
+    ],
+    "answer": "To represent servers to clients",
+    "hint": "It sits in front of backend servers.",
+    "description": "A reverse proxy receives client requests and forwards them to appropriate backend servers. It can provide security, caching, and SSL termination.",
+    "level": "easy"
+  },
+  {
+    "question": "Which proxy is commonly used to control employees' access to external websites?",
+    "options": [
+      "Reverse proxy",
+      "Forward proxy",
+      "Load balancer",
+      "DNS resolver"
+    ],
+    "answer": "Forward proxy",
+    "hint": "It handles outgoing requests from users.",
+    "description": "A forward proxy can enforce browsing policies, block restricted websites, and monitor outgoing internet traffic.",
+    "level": "easy"
+  },
+  {
+    "question": "Which component distributes incoming requests across multiple backend servers?",
+    "options": [
+      "Forward proxy",
+      "DNS cache",
+      "Load balancer",
+      "File server"
+    ],
+    "answer": "Load balancer",
+    "hint": "Its main responsibility is distributing workloads.",
+    "description": "A load balancer distributes incoming network traffic among multiple servers to improve performance, scalability, and availability.",
+    "level": "easy"
+  },
+  {
+    "question": "Which proxy helps hide backend server details from external clients?",
+    "options": [
+      "Reverse proxy",
+      "Forward proxy",
+      "FTP proxy",
+      "Transparent proxy"
+    ],
+    "answer": "Reverse proxy",
+    "hint": "It acts as the public-facing entry point for backend servers.",
+    "description": "A reverse proxy hides the internal structure and addresses of backend servers by presenting a single interface to clients.",
+    "level": "medium"
+  },
+  {
+    "question": "Which proxy is positioned between a client and the internet?",
+    "options": [
+      "Reverse proxy",
+      "Application server",
+      "Load balancer",
+      "Forward proxy"
+    ],
+    "answer": "Forward proxy",
+    "hint": "It forwards requests on behalf of users.",
+    "description": "A forward proxy is placed between client devices and external servers, forwarding client requests to the internet.",
+    "level": "easy"
+  },
+  {
+    "question": "What happens when a load balancer detects that a backend server is unhealthy?",
+    "options": [
+      "It deletes the server files",
+      "It stops all network traffic",
+      "It avoids sending requests to that server",
+      "It disables every backend server"
+    ],
+    "answer": "It avoids sending requests to that server",
+    "hint": "Consider the purpose of health checks.",
+    "description": "Load balancers perform health checks on backend servers. If a server becomes unhealthy, traffic can be redirected to healthy servers.",
+    "level": "medium"
+  },
+  {
+    "question": "Which feature allows a reverse proxy to handle HTTPS encryption and decryption?",
+    "options": [
+      "IP forwarding",
+      "SSL termination",
+      "DNS tunneling",
+      "Packet fragmentation"
+    ],
+    "answer": "SSL termination",
+    "hint": "It handles the TLS connection at the proxy.",
+    "description": "SSL termination allows a reverse proxy to handle HTTPS encryption and decryption, reducing the TLS processing burden on backend servers.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following is a common use of a forward proxy?",
+    "options": [
+      "Distributing database replicas",
+      "Balancing incoming API requests",
+      "Managing backend server health",
+      "Filtering outgoing web requests"
+    ],
+    "answer": "Filtering outgoing web requests",
+    "hint": "Think about organizational internet access policies.",
+    "description": "Organizations use forward proxies to filter websites, enforce browsing policies, and control users' access to external resources.",
+    "level": "easy"
+  },
+  {
+    "question": "Which load balancing algorithm sends requests to servers in sequential order?",
+    "options": [
+      "Round Robin",
+      "Least Connections",
+      "IP Hash",
+      "Random Selection"
+    ],
+    "answer": "Round Robin",
+    "hint": "The algorithm cycles through available servers.",
+    "description": "Round Robin distributes incoming requests sequentially among available backend servers. For example, requests may go to Server A, then B, then C, and repeat.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the main difference between a forward proxy and a reverse proxy?",
+    "options": [
+      "Both manage database storage",
+      "One handles clients and the other handles servers",
+      "Both assign dynamic IP addresses",
+      "One encrypts files and the other compresses them"
+    ],
+    "answer": "One handles clients and the other handles servers",
+    "hint": "Consider which side each proxy represents.",
+    "description": "A forward proxy represents clients when communicating with external servers, whereas a reverse proxy represents backend servers when communicating with clients.",
+    "level": "medium"
+  },
+  {
+    "question": "Which load balancing algorithm selects the server with the fewest active connections?",
+    "options": [
+      "Round Robin",
+      "IP Hash",
+      "Least Connections",
+      "Weighted Rotation"
+    ],
+    "answer": "Least Connections",
+    "hint": "It considers the current number of active connections.",
+    "description": "The Least Connections algorithm directs new requests to the server with the smallest number of active connections, helping distribute workloads.",
+    "level": "medium"
+  },
+  {
+    "question": "Which technology can improve website performance by caching frequently requested content?",
+    "options": [
+      "Reverse proxy",
+      "Forward proxy only",
+      "DHCP server",
+      "Database trigger"
+    ],
+    "answer": "Reverse proxy",
+    "hint": "It can store responses from backend servers and serve them again.",
+    "description": "A reverse proxy can cache frequently requested website content. This reduces backend server workload and improves response times.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the purpose of a health check in load balancing?",
+    "options": [
+      "To measure website popularity",
+      "To encrypt server storage",
+      "To change client IP addresses",
+      "To verify backend server availability"
+    ],
+    "answer": "To verify backend server availability",
+    "hint": "It checks whether a server is ready to handle requests.",
+    "description": "Health checks periodically test backend servers to determine whether they are operational and capable of processing incoming requests.",
+    "level": "easy"
+  },
+  {
+    "question": "Which component is most suitable for hiding internal application servers behind a single public endpoint?",
+    "options": [
+      "Forward proxy",
+      "Reverse proxy",
+      "DHCP server",
+      "Mail client"
+    ],
+    "answer": "Reverse proxy",
+    "hint": "It provides a single entry point for incoming requests.",
+    "description": "A reverse proxy exposes a public-facing endpoint while forwarding requests to internal application servers without revealing their individual addresses.",
+    "level": "medium"
+  },
+  {
+    "question": "Which load balancing method uses the client's IP address to select a backend server?",
+    "options": [
+      "Round Robin",
+      "Least Connections",
+      "IP Hash",
+      "Random Rotation"
+    ],
+    "answer": "IP Hash",
+    "hint": "It calculates a hash using the client's network address.",
+    "description": "IP Hash uses a hash of the client's IP address to select a backend server. This can help direct requests from the same client to the same server, depending on the configuration.",
+    "level": "medium"
+  },
+  {
+    "question": "What is a major benefit of using a load balancer?",
+    "options": [
+      "Improved traffic distribution and availability",
+      "Automatic database normalization",
+      "Permanent storage encryption",
+      "Reduced source code complexity"
+    ],
+    "answer": "Improved traffic distribution and availability",
+    "hint": "It prevents a single backend server from handling all incoming requests.",
+    "description": "A load balancer distributes workloads across multiple servers, helping prevent overload and improving application availability and scalability.",
+    "level": "easy"
+  },
+  {
+    "question": "Which type of proxy is generally used to enforce internet access policies for users within an organization?",
+    "options": [
+      "Reverse proxy",
+      "Forward proxy",
+      "Load balancer",
+      "Web server"
+    ],
+    "answer": "Forward proxy",
+    "hint": "It controls requests going from internal users to external websites.",
+    "description": "A forward proxy can enforce organizational internet access policies by filtering outgoing requests and restricting access to selected websites.",
+    "level": "medium"
+  },
+  {
+    "question": "Can a reverse proxy and a load balancer be implemented together?",
+    "options": [
+      "No, they perform identical tasks",
+      "Only with FTP servers",
+      "Only in private networks",
+      "Yes, they can work together"
+    ],
+    "answer": "Yes, they can work together",
+    "hint": "One can provide an entry point while distributing requests.",
+    "description": "A reverse proxy can receive incoming client requests and distribute them among backend servers using load balancing. Many reverse proxy solutions support both functions.",
+    "level": "medium"
+  },
+  {
+    "question": "What may happen if a web application relies on only one backend server without redundancy?",
+    "options": [
+      "Traffic is automatically encrypted",
+      "The server becomes a forward proxy",
+      "The application may become unavailable if it fails",
+      "All requests are distributed automatically"
+    ],
+    "answer": "The application may become unavailable if it fails",
+    "hint": "Consider the effect of having a single point of failure.",
+    "description": "A single backend server creates a potential single point of failure. If it becomes unavailable, the application may stop responding. Multiple backend servers with load balancing can improve availability.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the primary purpose of a forward proxy?",
+    "options": [
+      "To manage database queries",
+      "To represent clients to servers",
+      "To distribute server traffic",
+      "To encrypt stored files"
+    ],
+    "answer": "To represent clients to servers",
+    "hint": "It acts as an intermediary between users and external servers.",
+    "description": "A forward proxy receives requests from clients and forwards them to external servers. It can provide filtering, privacy, access control, and caching.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the primary purpose of a reverse proxy?",
+    "options": [
+      "To hide client IP addresses",
+      "To assign IP addresses",
+      "To manage local files",
+      "To represent servers to clients"
+    ],
+    "answer": "To represent servers to clients",
+    "hint": "It sits in front of backend servers.",
+    "description": "A reverse proxy receives client requests and forwards them to appropriate backend servers. It can provide security, caching, and SSL termination.",
+    "level": "easy"
+  },
+  {
+    "question": "Which proxy is commonly used to control employees' access to external websites?",
+    "options": [
+      "Reverse proxy",
+      "Forward proxy",
+      "Load balancer",
+      "DNS resolver"
+    ],
+    "answer": "Forward proxy",
+    "hint": "It handles outgoing requests from users.",
+    "description": "A forward proxy can enforce browsing policies, block restricted websites, and monitor outgoing internet traffic.",
+    "level": "easy"
+  },
+  {
+    "question": "Which component distributes incoming requests across multiple backend servers?",
+    "options": [
+      "Forward proxy",
+      "DNS cache",
+      "Load balancer",
+      "File server"
+    ],
+    "answer": "Load balancer",
+    "hint": "Its main responsibility is distributing workloads.",
+    "description": "A load balancer distributes incoming network traffic among multiple servers to improve performance, scalability, and availability.",
+    "level": "easy"
+  },
+  {
+    "question": "Which proxy helps hide backend server details from external clients?",
+    "options": [
+      "Reverse proxy",
+      "Forward proxy",
+      "FTP proxy",
+      "Transparent proxy"
+    ],
+    "answer": "Reverse proxy",
+    "hint": "It acts as the public-facing entry point for backend servers.",
+    "description": "A reverse proxy hides the internal structure and addresses of backend servers by presenting a single interface to clients.",
+    "level": "medium"
+  },
+  {
+    "question": "Which proxy is positioned between a client and the internet?",
+    "options": [
+      "Reverse proxy",
+      "Application server",
+      "Load balancer",
+      "Forward proxy"
+    ],
+    "answer": "Forward proxy",
+    "hint": "It forwards requests on behalf of users.",
+    "description": "A forward proxy is placed between client devices and external servers, forwarding client requests to the internet.",
+    "level": "easy"
+  },
+  {
+    "question": "What happens when a load balancer detects that a backend server is unhealthy?",
+    "options": [
+      "It deletes the server files",
+      "It stops all network traffic",
+      "It avoids sending requests to that server",
+      "It disables every backend server"
+    ],
+    "answer": "It avoids sending requests to that server",
+    "hint": "Consider the purpose of health checks.",
+    "description": "Load balancers perform health checks on backend servers. If a server becomes unhealthy, traffic can be redirected to healthy servers.",
+    "level": "medium"
+  },
+  {
+    "question": "Which feature allows a reverse proxy to handle HTTPS encryption and decryption?",
+    "options": [
+      "IP forwarding",
+      "SSL termination",
+      "DNS tunneling",
+      "Packet fragmentation"
+    ],
+    "answer": "SSL termination",
+    "hint": "It handles the TLS connection at the proxy.",
+    "description": "SSL termination allows a reverse proxy to handle HTTPS encryption and decryption, reducing the TLS processing burden on backend servers.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following is a common use of a forward proxy?",
+    "options": [
+      "Distributing database replicas",
+      "Balancing incoming API requests",
+      "Managing backend server health",
+      "Filtering outgoing web requests"
+    ],
+    "answer": "Filtering outgoing web requests",
+    "hint": "Think about organizational internet access policies.",
+    "description": "Organizations use forward proxies to filter websites, enforce browsing policies, and control users' access to external resources.",
+    "level": "easy"
+  },
+  {
+    "question": "Which load balancing algorithm sends requests to servers in sequential order?",
+    "options": [
+      "Round Robin",
+      "Least Connections",
+      "IP Hash",
+      "Random Selection"
+    ],
+    "answer": "Round Robin",
+    "hint": "The algorithm cycles through available servers.",
+    "description": "Round Robin distributes incoming requests sequentially among available backend servers. For example, requests may go to Server A, then B, then C, and repeat.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the main difference between a forward proxy and a reverse proxy?",
+    "options": [
+      "Both manage database storage",
+      "One handles clients and the other handles servers",
+      "Both assign dynamic IP addresses",
+      "One encrypts files and the other compresses them"
+    ],
+    "answer": "One handles clients and the other handles servers",
+    "hint": "Consider which side each proxy represents.",
+    "description": "A forward proxy represents clients when communicating with external servers, whereas a reverse proxy represents backend servers when communicating with clients.",
+    "level": "medium"
+  },
+  {
+    "question": "Which load balancing algorithm selects the server with the fewest active connections?",
+    "options": [
+      "Round Robin",
+      "IP Hash",
+      "Least Connections",
+      "Weighted Rotation"
+    ],
+    "answer": "Least Connections",
+    "hint": "It considers the current number of active connections.",
+    "description": "The Least Connections algorithm directs new requests to the server with the smallest number of active connections, helping distribute workloads.",
+    "level": "medium"
+  },
+  {
+    "question": "Which technology can improve website performance by caching frequently requested content?",
+    "options": [
+      "Reverse proxy",
+      "Forward proxy only",
+      "DHCP server",
+      "Database trigger"
+    ],
+    "answer": "Reverse proxy",
+    "hint": "It can store responses from backend servers and serve them again.",
+    "description": "A reverse proxy can cache frequently requested website content. This reduces backend server workload and improves response times.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the purpose of a health check in load balancing?",
+    "options": [
+      "To measure website popularity",
+      "To encrypt server storage",
+      "To change client IP addresses",
+      "To verify backend server availability"
+    ],
+    "answer": "To verify backend server availability",
+    "hint": "It checks whether a server is ready to handle requests.",
+    "description": "Health checks periodically test backend servers to determine whether they are operational and capable of processing incoming requests.",
+    "level": "easy"
+  },
+  {
+    "question": "Which component is most suitable for hiding internal application servers behind a single public endpoint?",
+    "options": [
+      "Forward proxy",
+      "Reverse proxy",
+      "DHCP server",
+      "Mail client"
+    ],
+    "answer": "Reverse proxy",
+    "hint": "It provides a single entry point for incoming requests.",
+    "description": "A reverse proxy exposes a public-facing endpoint while forwarding requests to internal application servers without revealing their individual addresses.",
+    "level": "medium"
+  },
+  {
+    "question": "Which load balancing method uses the client's IP address to select a backend server?",
+    "options": [
+      "Round Robin",
+      "Least Connections",
+      "IP Hash",
+      "Random Rotation"
+    ],
+    "answer": "IP Hash",
+    "hint": "It calculates a hash using the client's network address.",
+    "description": "IP Hash uses a hash of the client's IP address to select a backend server. This can help direct requests from the same client to the same server, depending on the configuration.",
+    "level": "medium"
+  },
+  {
+    "question": "What is a major benefit of using a load balancer?",
+    "options": [
+      "Improved traffic distribution and availability",
+      "Automatic database normalization",
+      "Permanent storage encryption",
+      "Reduced source code complexity"
+    ],
+    "answer": "Improved traffic distribution and availability",
+    "hint": "It prevents a single backend server from handling all incoming requests.",
+    "description": "A load balancer distributes workloads across multiple servers, helping prevent overload and improving application availability and scalability.",
+    "level": "easy"
+  },
+  {
+    "question": "Which type of proxy is generally used to enforce internet access policies for users within an organization?",
+    "options": [
+      "Reverse proxy",
+      "Forward proxy",
+      "Load balancer",
+      "Web server"
+    ],
+    "answer": "Forward proxy",
+    "hint": "It controls requests going from internal users to external websites.",
+    "description": "A forward proxy can enforce organizational internet access policies by filtering outgoing requests and restricting access to selected websites.",
+    "level": "medium"
+  },
+  {
+    "question": "Can a reverse proxy and a load balancer be implemented together?",
+    "options": [
+      "No, they perform identical tasks",
+      "Only with FTP servers",
+      "Only in private networks",
+      "Yes, they can work together"
+    ],
+    "answer": "Yes, they can work together",
+    "hint": "One can provide an entry point while distributing requests.",
+    "description": "A reverse proxy can receive incoming client requests and distribute them among backend servers using load balancing. Many reverse proxy solutions support both functions.",
+    "level": "medium"
+  },
+  {
+    "question": "What may happen if a web application relies on only one backend server without redundancy?",
+    "options": [
+      "Traffic is automatically encrypted",
+      "The server becomes a forward proxy",
+      "The application may become unavailable if it fails",
+      "All requests are distributed automatically"
+    ],
+    "answer": "The application may become unavailable if it fails",
+    "hint": "Consider the effect of having a single point of failure.",
+    "description": "A single backend server creates a potential single point of failure. If it becomes unavailable, the application may stop responding. Multiple backend servers with load balancing can improve availability.",
+    "level": "medium"
+  }
+]

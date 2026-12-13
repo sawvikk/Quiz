@@ -1,0 +1,507 @@
+
+[
+  {
+    "question": "What is the 8-bit 2's complement representation of -13?",
+    "options": ["11110011", "11110010", "11101101", "10001101"],
+    "answer": "11110011",
+    "hint": "Find the binary representation of 13, invert the bits, and add 1.",
+    "description": "13 = 00001101; its 2's complement is 11110011.",
+    "level": "hard"
+  },
+  {
+    "question": "What is the result of adding the binary numbers 1011 and 0110?",
+    "options": ["10001", "11111", "11001", "10101"],
+    "answer": "10001",
+    "hint": "Perform binary addition from right to left, carrying when necessary.",
+    "description": "1011₂ = 11 and 0110₂ = 6; their sum is 17 = 10001₂.",
+    "level": "medium"
+  },
+  {
+    "question": "Which number system uses the base 16?",
+    "options": ["Hexadecimal", "Octal", "Binary", "Decimal"],
+    "answer": "Hexadecimal",
+    "hint": "Its digits include 0–9 and A–F.",
+    "description": "The hexadecimal number system uses 16 distinct symbols.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the largest decimal number that can be represented using 8 unsigned binary bits?",
+    "options": ["255", "256", "127", "128"],
+    "answer": "255",
+    "hint": "For n unsigned bits, the maximum value is 2ⁿ − 1.",
+    "description": "For 8 bits, the maximum value is 2⁸ − 1 = 255.",
+    "level": "medium"
+  },
+  {
+    "question": "Which Boolean algebra law states that A + 0 = A?",
+    "options": ["Identity law", "Idempotent law", "Complement law", "Absorption law"],
+    "answer": "Identity law",
+    "hint": "The law describes how an element behaves with the identity element 0.",
+    "description": "The identity law states that A + 0 = A and A · 1 = A.",
+    "level": "easy"
+  },
+  {
+    "question": "According to De Morgan's first theorem, what is the complement of A + B?",
+    "options": ["A'B'", "A' + B'", "AB", "A + B'"],
+    "answer": "A'B'",
+    "hint": "The complement of an OR operation becomes an AND operation.",
+    "description": "(A + B)' = A'B'. This is De Morgan's first theorem.",
+    "level": "medium"
+  },
+  {
+    "question": "Which Boolean expression represents the XOR operation?",
+    "options": ["A'B + AB'", "AB + A'B'", "A + B", "AB"],
+    "answer": "A'B + AB'",
+    "hint": "XOR produces 1 when the two inputs are different.",
+    "description": "XOR is true when exactly one of the two binary inputs is 1.",
+    "level": "medium"
+  },
+  {
+    "question": "Which logic gate produces an output of 1 only when all its inputs are 1?",
+    "options": ["AND", "OR", "XOR", "NOR"],
+    "answer": "AND",
+    "hint": "Its output is 1 only when every input is HIGH.",
+    "description": "An AND gate produces 1 only when all inputs are 1.",
+    "level": "easy"
+  },
+  {
+    "question": "Which logic gate produces an output of 1 only when all its inputs are 0?",
+    "options": ["NOR", "NAND", "AND", "XOR"],
+    "answer": "NOR",
+    "hint": "It is the complement of the OR gate.",
+    "description": "NOR produces 1 only when every input is 0.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following gates is known as a universal gate?",
+    "options": ["NAND", "XOR", "AND", "NOT"],
+    "answer": "NAND",
+    "hint": "It can be used independently to implement all basic logic gates.",
+    "description": "NAND is a universal gate; NOR is also universal.",
+    "level": "easy"
+  },
+  {
+    "question": "Which pair of logic gates is considered universal?",
+    "options": ["NAND and NOR", "AND and OR", "XOR and XNOR", "AND and NOT"],
+    "answer": "NAND and NOR",
+    "hint": "Each gate in this pair can implement any Boolean function.",
+    "description": "Both NAND and NOR can independently implement NOT, AND, and OR.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the output of an XNOR gate when both inputs are different?",
+    "options": ["0", "1", "Undefined", "High impedance"],
+    "answer": "0",
+    "hint": "XNOR produces 1 when its inputs are equal.",
+    "description": "XNOR is the complement of XOR and produces 0 for unequal inputs.",
+    "level": "medium"
+  },
+  {
+    "question": "Which Boolean expression represents the absorption law?",
+    "options": ["A + AB = A", "A + 0 = A", "A + A = 2A", "A · 0 = A"],
+    "answer": "A + AB = A",
+    "hint": "The law eliminates a redundant term containing an existing variable.",
+    "description": "The absorption law simplifies A + AB to A.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the simplified form of the Boolean expression A + A'B?",
+    "options": ["A + B", "AB", "A' + B", "A'B"],
+    "answer": "A + B",
+    "hint": "Apply the distributive and complement laws.",
+    "description": "A + A'B = (A + A')(A + B) = A + B.",
+    "level": "hard"
+  },
+  {
+    "question": "What is the primary purpose of a Karnaugh Map (K-Map)?",
+    "options": ["Boolean simplification", "Data storage", "Signal amplification", "Code conversion"],
+    "answer": "Boolean simplification",
+    "hint": "It reduces the number of terms and literals in Boolean expressions.",
+    "description": "A K-Map simplifies Boolean functions by grouping adjacent 1s or 0s.",
+    "level": "easy"
+  },
+  {
+    "question": "How many cells are present in a 4-variable Karnaugh Map?",
+    "options": ["16", "8", "32", "4"],
+    "answer": "16",
+    "hint": "The number of cells in an n-variable K-Map is 2ⁿ.",
+    "description": "A 4-variable K-Map contains 2⁴ = 16 cells.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following group sizes is valid in a standard Karnaugh Map?",
+    "options": ["1, 2, 4, 8", "3, 6, 9, 12", "5, 10, 15, 20", "2, 3, 5, 7"],
+    "answer": "1, 2, 4, 8",
+    "hint": "Valid groups contain powers of two.",
+    "description": "K-Map groups must contain 1, 2, 4, 8, or 16 adjacent cells.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the minimum number of select lines required for a 16-to-1 multiplexer?",
+    "options": ["4", "2", "8", "16"],
+    "answer": "4",
+    "hint": "A multiplexer with n select lines can select among 2ⁿ inputs.",
+    "description": "Since 2⁴ = 16, four select lines are required.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the primary function of a multiplexer (MUX)?",
+    "options": ["Select one input", "Store multiple bits", "Generate clock pulses", "Convert analog signals"],
+    "answer": "Select one input",
+    "hint": "It is commonly called a data selector.",
+    "description": "A MUX selects one of several input signals and forwards it to one output.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the primary function of a demultiplexer (DEMUX)?",
+    "options": ["Distribute one input", "Combine multiple inputs", "Store binary data", "Invert input signals"],
+    "answer": "Distribute one input",
+    "hint": "It performs the opposite function of a multiplexer.",
+    "description": "A DEMUX routes one input signal to one of several output lines.",
+    "level": "easy"
+  },
+  {
+    "question": "How many output lines does a 3-to-8 decoder have?",
+    "options": ["8", "3", "6", "16"],
+    "answer": "8",
+    "hint": "An n-to-2ⁿ decoder has 2ⁿ output lines.",
+    "description": "A 3-to-8 decoder uses 3 input bits to select one of 8 outputs.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the primary function of an encoder in digital electronics?",
+    "options": ["Convert inputs to code", "Decode binary data", "Store binary data", "Amplify signals"],
+    "answer": "Convert inputs to code",
+    "hint": "It converts an active input line into a coded binary output.",
+    "description": "An encoder converts one of its active input lines into a binary code.",
+    "level": "easy"
+  },
+  {
+    "question": "How many input lines are required for a standard 4-to-2 encoder?",
+    "options": ["4", "2", "8", "16"],
+    "answer": "4",
+    "hint": "The first number indicates the number of input lines.",
+    "description": "A 4-to-2 encoder has four inputs and two binary output bits.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the main difference between a combinational and a sequential circuit?",
+    "options": ["Memory dependency", "Power consumption", "Operating voltage", "Number of gates"],
+    "answer": "Memory dependency",
+    "hint": "Consider whether the circuit depends on previous input states.",
+    "description": "Combinational circuits depend on current inputs, while sequential circuits also depend on stored states.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following is an example of a combinational circuit?",
+    "options": ["Full adder", "Counter", "Register", "Flip-flop"],
+    "answer": "Full adder",
+    "hint": "It produces outputs based only on current input values.",
+    "description": "A full adder performs binary addition without storing previous states.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the main function of a half adder?",
+    "options": ["Add two bits", "Add three bits", "Subtract two bits", "Store two bits"],
+    "answer": "Add two bits",
+    "hint": "It has two inputs and produces Sum and Carry outputs.",
+    "description": "A half adder adds two binary bits and generates Sum and Carry.",
+    "level": "easy"
+  },
+  {
+    "question": "Which logic gates are used to construct a half adder?",
+    "options": ["XOR and AND", "OR and NOT", "NAND and NOR", "XOR and NOR"],
+    "answer": "XOR and AND",
+    "hint": "One gate generates Sum, while the other generates Carry.",
+    "description": "Sum = A XOR B and Carry = A AND B.",
+    "level": "medium"
+  },
+  {
+    "question": "How many input bits does a full adder have?",
+    "options": ["3", "2", "4", "1"],
+    "answer": "3",
+    "hint": "It adds two data bits and one carry-in bit.",
+    "description": "A full adder has A, B, and Carry-in as its three inputs.",
+    "level": "easy"
+  },
+  {
+    "question": "How many half adders are required to construct a full adder?",
+    "options": ["2", "1", "3", "4"],
+    "answer": "2",
+    "hint": "The conventional construction combines two half adders and an OR gate.",
+    "description": "Two half adders and one OR gate can implement a full adder.",
+    "level": "medium"
+  },
+  {
+    "question": "Which circuit is used to perform binary subtraction?",
+    "options": ["Subtractor", "Multiplexer", "Encoder", "Decoder"],
+    "answer": "Subtractor",
+    "hint": "It performs subtraction operations on binary numbers.",
+    "description": "A half subtractor or full subtractor performs binary subtraction.",
+    "level": "easy"
+  },
+  {
+    "question": "Which flip-flop is known as a delay flip-flop?",
+    "options": ["D flip-flop", "SR flip-flop", "JK flip-flop", "T flip-flop"],
+    "answer": "D flip-flop",
+    "hint": "Its output follows the data input at the active clock edge.",
+    "description": "A D flip-flop transfers its input data to the output at the triggering clock edge.",
+    "level": "medium"
+  },
+  {
+    "question": "Which flip-flop eliminates the invalid state of the basic SR flip-flop?",
+    "options": ["JK flip-flop", "D flip-flop", "T flip-flop", "SR flip-flop"],
+    "answer": "JK flip-flop",
+    "hint": "When both inputs are 1, it changes its output state.",
+    "description": "The JK flip-flop resolves the invalid SR condition through its toggle operation.",
+    "level": "medium"
+  },
+  {
+    "question": "What happens in a JK flip-flop when both J and K inputs are 1?",
+    "options": ["Toggle", "Reset", "Set", "No change"],
+    "answer": "Toggle",
+    "hint": "The output changes to its opposite state.",
+    "description": "When J = K = 1, the JK flip-flop complements its previous output.",
+    "level": "medium"
+  },
+  {
+    "question": "Which flip-flop is primarily used for toggle operations?",
+    "options": ["T flip-flop", "D flip-flop", "SR flip-flop", "JK flip-flop"],
+    "answer": "T flip-flop",
+    "hint": "Its name refers to its characteristic operation.",
+    "description": "A T flip-flop changes its state when T = 1 at the active clock edge.",
+    "level": "medium"
+  },
+  {
+    "question": "Which type of circuit is primarily used to store binary information?",
+    "options": ["Register", "Multiplexer", "Decoder", "Encoder"],
+    "answer": "Register",
+    "hint": "It consists of a group of flip-flops.",
+    "description": "A register stores a group of binary bits using multiple flip-flops.",
+    "level": "easy"
+  },
+  {
+    "question": "What does SISO stand for in shift registers?",
+    "options": ["Serial-In Serial-Out", "Serial-In Parallel-Out", "Parallel-In Serial-Out", "Parallel-In Parallel-Out"],
+    "answer": "Serial-In Serial-Out",
+    "hint": "Both data entry and data output occur one bit at a time.",
+    "description": "SISO accepts serial data and produces serial output.",
+    "level": "easy"
+  },
+  {
+    "question": "Which shift register converts serial data into parallel data?",
+    "options": ["SIPO", "SISO", "PISO", "PIPO"],
+    "answer": "SIPO",
+    "hint": "Its full form describes serial input and parallel output.",
+    "description": "SIPO receives data serially and makes the stored bits available in parallel.",
+    "level": "medium"
+  },
+  {
+    "question": "Which shift register is used to convert parallel data into serial data?",
+    "options": ["PISO", "SIPO", "SISO", "PIPO"],
+    "answer": "PISO",
+    "hint": "It accepts multiple bits simultaneously and shifts them out individually.",
+    "description": "PISO stands for Parallel-In Serial-Out.",
+    "level": "medium"
+  },
+  {
+    "question": "How many flip-flops are required to construct a 4-bit register?",
+    "options": ["4", "2", "8", "16"],
+    "answer": "4",
+    "hint": "Each flip-flop stores one binary bit.",
+    "description": "A 4-bit register requires four flip-flops, one for each bit.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the main function of a counter in digital electronics?",
+    "options": ["Count clock pulses", "Store analog signals", "Amplify voltage", "Convert decimal to binary"],
+    "answer": "Count clock pulses",
+    "hint": "It changes its state in response to triggering events.",
+    "description": "A counter is a sequential circuit that counts clock pulses.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the maximum number of distinct states in a 4-bit binary counter?",
+    "options": ["16", "8", "4", "32"],
+    "answer": "16",
+    "hint": "An n-bit counter can represent 2ⁿ distinct states.",
+    "description": "A 4-bit counter has 2⁴ = 16 possible states, from 0 to 15.",
+    "level": "medium"
+  },
+  {
+    "question": "Which counter changes its flip-flops simultaneously using a common clock signal?",
+    "options": ["Synchronous counter", "Asynchronous counter", "Ring counter", "Ripple counter"],
+    "answer": "Synchronous counter",
+    "hint": "All flip-flops receive the same clock signal.",
+    "description": "In a synchronous counter, all flip-flops are triggered by a common clock.",
+    "level": "medium"
+  },
+  {
+    "question": "Which counter is also known as a ripple counter?",
+    "options": ["Asynchronous counter", "Synchronous counter", "Ring counter", "Johnson counter"],
+    "answer": "Asynchronous counter",
+    "hint": "The clock signal propagates from one flip-flop to the next.",
+    "description": "An asynchronous counter uses the output of one flip-flop to trigger the next.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the maximum number of states in a 5-bit binary counter?",
+    "options": ["32", "16", "25", "64"],
+    "answer": "32",
+    "hint": "Use the formula 2ⁿ, where n is the number of bits.",
+    "description": "A 5-bit binary counter has 2⁵ = 32 possible states.",
+    "level": "medium"
+  },
+  {
+    "question": "Which counter consists of a circular shift register with one flip-flop output fed back to its input?",
+    "options": ["Ring counter", "Johnson counter", "Ripple counter", "Binary counter"],
+    "answer": "Ring counter",
+    "hint": "A single 1 typically circulates through its flip-flops.",
+    "description": "A ring counter feeds the output of the last flip-flop back to the first.",
+    "level": "medium"
+  },
+  {
+    "question": "Which digital storage device is level-sensitive and responds to an input while its enable signal is active?",
+    "options": ["Flip-flop", "Latch", "Counter", "Register"],
+    "answer": "Latch",
+    "hint": "It is generally level-sensitive, unlike an edge-triggered flip-flop.",
+    "description": "A latch is a level-sensitive memory circuit that stores one bit of information and can change its output while the enable signal is active.",
+    "level": "easy"
+  },
+  {
+    "question": "How many distinct states can an n-bit Johnson counter have?",
+    "options": ["2n", "2ⁿ", "n²", "n + 2"],
+    "answer": "2n",
+    "hint": "Its number of states is twice the number of flip-flops.",
+    "description": "A standard n-bit Johnson counter has 2n distinct states.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the primary difference between an up counter and a down counter?",
+    "options": ["Counting direction", "Clock frequency", "Input voltage", "Number of flip-flops"],
+    "answer": "Counting direction",
+    "hint": "One increments while the other decrements.",
+    "description": "An up counter increases its count, whereas a down counter decreases it.",
+    "level": "easy"
+  },
+  {
+    "question": "What does ADC stand for in digital electronics?",
+    "options": ["Analog-to-Digital Converter", "Automatic Data Counter", "Analog Data Controller", "Advanced Digital Circuit"],
+    "answer": "Analog-to-Digital Converter",
+    "hint": "It converts continuous signals into digital representation.",
+    "description": "An ADC converts an analog input signal into a digital output.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the primary function of a DAC?",
+    "options": ["Digital-to-Analog Conversion", "Analog-to-Digital Conversion", "Digital Data Storage", "Binary Arithmetic"],
+    "answer": "Digital-to-Analog Conversion",
+    "hint": "It performs the reverse conversion of an ADC.",
+    "description": "A DAC converts digital input data into a corresponding analog signal.",
+    "level": "easy"
+  },
+  {
+    "question": "How many quantization levels are available in an ideal 8-bit ADC?",
+    "options": ["256", "128", "512", "64"],
+    "answer": "256",
+    "hint": "The number of levels in an n-bit converter is 2ⁿ.",
+    "description": "An 8-bit ADC provides 2⁸ = 256 quantization levels.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the resolution of an ideal 10-bit ADC in terms of its number of discrete output codes?",
+    "options": ["1024", "512", "256", "2048"],
+    "answer": "1024",
+    "hint": "Calculate 2 raised to the number of bits.",
+    "description": "A 10-bit ADC provides 2¹⁰ = 1024 distinct digital codes.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following best describes quantization in an ADC?",
+    "options": ["Mapping to discrete levels", "Amplifying analog signals", "Filtering digital noise", "Storing binary data"],
+    "answer": "Mapping to discrete levels",
+    "hint": "A continuous range of amplitudes is represented by finite levels.",
+    "description": "Quantization assigns sampled signal values to discrete amplitude levels.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following is a common application of a DAC?",
+    "options": ["Audio output", "Keyboard input", "Binary addition", "Data compression"],
+    "answer": "Audio output",
+    "hint": "Consider how digital music is converted into a continuous electrical signal.",
+    "description": "DACs convert digital audio data into analog signals for sound reproduction.",
+    "level": "easy"
+  },
+  {
+    "question": "A 4-bit binary number can represent how many distinct values?",
+    "options": ["16", "8", "4", "32"],
+    "answer": "16",
+    "hint": "Each bit has two possible states.",
+    "description": "Four bits provide 2⁴ = 16 distinct combinations.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the minimum number of bits required to represent 100 distinct states?",
+    "options": ["7", "6", "8", "5"],
+    "answer": "7",
+    "hint": "Find the smallest n for which 2ⁿ is at least 100.",
+    "description": "2⁶ = 64 and 2⁷ = 128; therefore, 7 bits are required.",
+    "level": "hard"
+  },
+  {
+    "question": "A 4-bit binary counter is initially at 0000. What will its state be after 11 clock pulses?",
+    "options": ["1011", "1100", "1010", "1111"],
+    "answer": "1011",
+    "hint": "A binary up counter increments once per clock pulse.",
+    "description": "Starting from zero, 11 pulses produce decimal 11, which is 1011 in binary.",
+    "level": "hard"
+  },
+  {
+    "question": "How many select lines are required for a 32-to-1 multiplexer?",
+    "options": ["5", "4", "6", "8"],
+    "answer": "5",
+    "hint": "Use the relationship 2ⁿ = number of inputs.",
+    "description": "Since 2⁵ = 32, a 32-to-1 MUX requires five select lines.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the main advantage of a synchronous counter over an asynchronous counter?",
+    "options": ["Reduced propagation delay", "No clock required", "Lower bit capacity", "No flip-flops required"],
+    "answer": "Reduced propagation delay",
+    "hint": "Consider how the clock reaches the flip-flops.",
+    "description": "A common clock reduces cumulative ripple propagation delay in synchronous counters.",
+    "level": "hard"
+  },
+  {
+    "question": "Which of the following is the correct relationship between XOR and XNOR gates?",
+    "options": ["Complementary operations", "Identical operations", "Both are universal", "Both are inverters"],
+    "answer": "Complementary operations",
+    "hint": "Their outputs are opposite for the same input combination.",
+    "description": "XNOR is the logical complement of XOR.",
+    "level": "medium"
+  },
+  {
+    "question": "In a binary system, what is the result of 1111 + 0001?",
+    "options": ["10000", "11110", "11111", "10100"],
+    "answer": "10000",
+    "hint": "Adding one to the largest 4-bit unsigned number generates a carry.",
+    "description": "15 + 1 = 16, represented as 10000 in binary.",
+    "level": "medium"
+  },
+  {
+    "question": "A digital circuit uses 3 input variables. How many possible input combinations are there?",
+    "options": ["8", "6", "4", "16"],
+    "answer": "8",
+    "hint": "For n binary variables, the total combinations are 2ⁿ.",
+    "description": "Three binary inputs produce 2³ = 8 possible combinations.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following circuits is commonly used to select one of several data sources for a processor?",
+    "options": ["Multiplexer", "Demultiplexer", "Full adder", "Counter"],
+    "answer": "Multiplexer",
+    "hint": "It acts as a controlled data selector.",
+    "description": "A multiplexer selects one of several input data sources for a common output.",
+    "level": "medium"
+  }
+]

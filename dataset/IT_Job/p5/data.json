@@ -1,0 +1,634 @@
+[
+  {
+    "question": "What does SDLC stand for?",
+    "options": ["Software Development Life Cycle", "System Design Life Cycle", "Software Design Logic Cycle", "System Development Logic Cycle"],
+    "answer": "Software Development Life Cycle",
+    "hint": "It describes the complete process of developing and maintaining software.",
+    "description": "SDLC is a structured process covering requirement analysis, design, development, testing, deployment and maintenance.",
+    "level": "easy"
+  },
+  {
+    "question": "Which phase of SDLC primarily determines what the software should do?",
+    "options": ["Requirement Analysis", "System Design", "Implementation", "Maintenance"],
+    "answer": "Requirement Analysis",
+    "hint": "This phase identifies the needs and expectations of stakeholders.",
+    "description": "Requirement analysis identifies, documents and validates the functional and non-functional requirements of a system.",
+    "level": "easy"
+  },
+  {
+    "question": "Which document formally describes the functional and non-functional requirements of a software system?",
+    "options": ["SRS", "UML", "DFD", "ERD"],
+    "answer": "SRS",
+    "hint": "Its full form is Software Requirements Specification.",
+    "description": "SRS specifies what a software system must do and the constraints under which it must operate.",
+    "level": "easy"
+  },
+  {
+    "question": "Which SDLC phase transforms software requirements into a system architecture and detailed design?",
+    "options": ["Design", "Testing", "Deployment", "Maintenance"],
+    "answer": "Design",
+    "hint": "It determines how the software will be constructed.",
+    "description": "The design phase defines system architecture, components, interfaces, data structures and algorithms.",
+    "level": "easy"
+  },
+  {
+    "question": "Which SDLC phase involves translating the software design into executable code?",
+    "options": ["Implementation", "Requirement Analysis", "Deployment", "Validation"],
+    "answer": "Implementation",
+    "hint": "It is commonly known as the coding phase.",
+    "description": "Implementation converts the approved software design into source code using programming languages.",
+    "level": "easy"
+  },
+  {
+    "question": "In which SDLC phase is software made available for actual users?",
+    "options": ["Deployment", "Design", "Requirement Analysis", "Unit Testing"],
+    "answer": "Deployment",
+    "hint": "The developed and tested application is released into its intended environment.",
+    "description": "Deployment involves installing, configuring and releasing software for operational use.",
+    "level": "easy"
+  },
+  {
+    "question": "Which SDLC phase focuses on correcting defects and adapting software after delivery?",
+    "options": ["Maintenance", "Development", "Design", "Requirement Analysis"],
+    "answer": "Maintenance",
+    "hint": "It takes place after software has been delivered.",
+    "description": "Maintenance includes correcting errors, adapting software to environmental changes and improving performance.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the primary purpose of a feasibility study in SDLC?",
+    "options": ["Assess project viability", "Write source code", "Execute test cases", "Deploy software"],
+    "answer": "Assess project viability",
+    "hint": "It evaluates whether a proposed project is practical and worthwhile.",
+    "description": "A feasibility study examines technical, economic, operational, legal and schedule feasibility.",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following is NOT a typical phase of SDLC?",
+    "options": ["Market Segmentation", "Requirement Analysis", "System Design", "Software Testing"],
+    "answer": "Market Segmentation",
+    "hint": "It is primarily a marketing activity.",
+    "description": "SDLC focuses on software development activities rather than market segmentation.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the primary objective of software prototyping?",
+    "options": ["Clarify requirements", "Eliminate all testing", "Replace documentation", "Guarantee zero defects"],
+    "answer": "Clarify requirements",
+    "hint": "A preliminary working model helps users express their expectations.",
+    "description": "Prototyping creates an early model of software to obtain feedback and better understand user requirements.",
+    "level": "moderate"
+  },
+    {
+    "question": "Which SDLC model follows a strictly sequential approach where each phase is completed before the next begins?",
+    "options": ["Waterfall", "Spiral", "Agile", "Incremental"],
+    "answer": "Waterfall",
+    "hint": "It resembles water flowing downward through successive stages.",
+    "description": "The Waterfall model follows a linear sequence of development phases, with limited flexibility for changing requirements.",
+    "level": "easy"
+  },
+  {
+    "question": "Which SDLC model is most suitable when requirements are clearly defined and unlikely to change?",
+    "options": ["Waterfall", "Agile", "Spiral", "Prototyping"],
+    "answer": "Waterfall",
+    "hint": "It works best when requirements are stable from the beginning.",
+    "description": "Waterfall is appropriate for projects with well-understood and relatively fixed requirements.",
+    "level": "moderate"
+  },
+  {
+    "question": "Which SDLC model places the greatest emphasis on risk analysis in every development cycle?",
+    "options": ["Spiral", "Waterfall", "V-Model", "Incremental"],
+    "answer": "Spiral",
+    "hint": "Risk assessment is a central activity in this model.",
+    "description": "The Spiral model combines iterative development with systematic risk identification and assessment.",
+    "level": "easy"
+  },
+  {
+    "question": "Which SDLC model is particularly suitable for large, complex and high-risk projects?",
+    "options": ["Spiral", "Waterfall", "Big Bang", "V-Model"],
+    "answer": "Spiral",
+    "hint": "It repeatedly evaluates and manages project risks.",
+    "description": "The Spiral model is useful for complex projects where identifying and managing risks is essential.",
+    "level": "moderate"
+  },
+  {
+    "question": "Which SDLC model is also known as the Verification and Validation model?",
+    "options": ["V-Model", "Spiral Model", "Waterfall Model", "Incremental Model"],
+    "answer": "V-Model",
+    "hint": "Its name represents the shape of its development and testing structure.",
+    "description": "The V-Model associates each development phase with a corresponding testing phase.",
+    "level": "easy"
+  },
+  {
+    "question": "In the V-Model, which testing level is generally associated with the system design phase?",
+    "options": ["System Testing", "Unit Testing", "Acceptance Testing", "Integration Testing"],
+    "answer": "System Testing",
+    "hint": "It checks the complete integrated system against its system-level requirements.",
+    "description": "In the traditional V-Model, system design corresponds to system testing.",
+    "level": "moderate"
+  },
+  {
+    "question": "Which development model delivers software in a series of functional parts or releases?",
+    "options": ["Incremental", "Waterfall", "Big Bang", "V-Model"],
+    "answer": "Incremental",
+    "hint": "The software is built and delivered in multiple portions.",
+    "description": "The Incremental model develops and delivers software through successive functional increments.",
+    "level": "easy"
+  },
+  {
+    "question": "Which SDLC model repeatedly refines and improves an existing version of the software?",
+    "options": ["Iterative", "Waterfall", "V-Model", "Big Bang"],
+    "answer": "Iterative",
+    "hint": "Development proceeds through repeated cycles of refinement.",
+    "description": "The Iterative model improves a system through repeated development cycles based on feedback and evaluation.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the major difference between Incremental and Iterative development?",
+    "options": ["Feature addition vs refinement", "Coding vs testing", "Design vs deployment", "Manual vs automated"],
+    "answer": "Feature addition vs refinement",
+    "hint": "One emphasizes adding functionality; the other emphasizes improving existing functionality.",
+    "description": "Incremental development adds new functional parts, whereas iterative development repeatedly refines existing versions.",
+    "level": "moderate"
+  },
+  {
+    "question": "Which development model is best suited for projects with frequently changing requirements?",
+    "options": ["Agile", "Waterfall", "V-Model", "Big Bang"],
+    "answer": "Agile",
+    "hint": "It emphasizes adaptability, collaboration and frequent feedback.",
+    "description": "Agile supports changing requirements through short development cycles and continuous customer feedback.",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following is a major limitation of the Waterfall model?",
+    "options": ["Limited flexibility", "No documentation", "No defined phases", "No testing activities"],
+    "answer": "Limited flexibility",
+    "hint": "Consider what happens when requirements change after a phase is completed.",
+    "description": "Waterfall makes late requirement changes difficult and potentially expensive.",
+    "level": "moderate"
+  },
+  {
+    "question": "Which SDLC model explicitly pairs development activities with corresponding testing activities?",
+    "options": ["V-Model", "Spiral", "Incremental", "Agile"],
+    "answer": "V-Model",
+    "hint": "Think about the relationship between verification and validation.",
+    "description": "The V-Model establishes corresponding development and testing stages.",
+    "level": "easy"
+  },
+    {
+    "question": "What is the fundamental principle of Agile software development?",
+    "options": ["Adaptability and collaboration", "Strict sequential development", "Complete upfront planning", "No customer involvement"],
+    "answer": "Adaptability and collaboration",
+    "hint": "Agile prioritizes responding to change and working closely with customers.",
+    "description": "Agile emphasizes individuals, collaboration, working software, customer involvement and responsiveness to change.",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following is an Agile framework?",
+    "options": ["Scrum", "Waterfall", "V-Model", "COCOMO"],
+    "answer": "Scrum",
+    "hint": "It uses Sprints and defined accountabilities.",
+    "description": "Scrum is an Agile framework used to develop and deliver products through iterative and incremental work.",
+    "level": "easy"
+  },
+  {
+    "question": "What is a Sprint in Scrum?",
+    "options": ["Fixed-length iteration", "Software testing technique", "Database operation", "Deployment method"],
+    "answer": "Fixed-length iteration",
+    "hint": "It is a short, time-boxed period of development.",
+    "description": "A Sprint is a fixed-length event of one month or less during which a usable product increment is created.",
+    "level": "easy"
+  },
+  {
+    "question": "Who is responsible for maximizing the value of the product in Scrum?",
+    "options": ["Product Owner", "Scrum Master", "Developer", "Project Sponsor"],
+    "answer": "Product Owner",
+    "hint": "This role is responsible for effective Product Backlog management.",
+    "description": "The Product Owner is accountable for maximizing product value and managing the Product Backlog.",
+    "level": "easy"
+  },
+  {
+    "question": "Who is responsible for establishing Scrum and helping the team understand Scrum practices?",
+    "options": ["Scrum Master", "Product Owner", "Customer", "Project Sponsor"],
+    "answer": "Scrum Master",
+    "hint": "This person serves the Scrum Team by promoting Scrum effectiveness.",
+    "description": "The Scrum Master is accountable for establishing Scrum and improving the team's effectiveness.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the Sprint Backlog?",
+    "options": ["Sprint Goal and selected work", "All project requirements", "Completed product releases", "Customer feedback records"],
+    "answer": "Sprint Goal and selected work",
+    "hint": "It represents the Developers' plan for achieving the Sprint Goal.",
+    "description": "The Sprint Backlog consists of the Sprint Goal, selected Product Backlog items and the actionable plan for delivering them.",
+    "level": "moderate"
+  },
+  {
+    "question": "What is the primary purpose of the Daily Scrum?",
+    "options": ["Inspect progress toward Sprint Goal", "Approve project budget", "Release final software", "Prepare user documentation"],
+    "answer": "Inspect progress toward Sprint Goal",
+    "hint": "It is a short daily event for the Developers.",
+    "description": "The Daily Scrum is a 15-minute event for inspecting progress toward the Sprint Goal and adapting the plan.",
+    "level": "moderate"
+  },
+  {
+    "question": "What is the maximum duration of a Sprint according to the Scrum Guide?",
+    "options": ["One month", "Two months", "Three months", "Six months"],
+    "answer": "One month",
+    "hint": "A Sprint is time-boxed to a maximum of four weeks.",
+    "description": "According to the Scrum Guide, Sprints are fixed-length events of one month or less.",
+    "level": "easy"
+  },
+  {
+    "question": "Which Scrum event is conducted to inspect the outcome of a Sprint and determine future adaptations?",
+    "options": ["Sprint Review", "Daily Scrum", "Sprint Planning", "Sprint Retrospective"],
+    "answer": "Sprint Review",
+    "hint": "Stakeholders and the Scrum Team inspect the product increment.",
+    "description": "Sprint Review is held to inspect the Sprint outcome and discuss future adaptations.",
+    "level": "moderate"
+  },
+    {
+    "question": "What is the fundamental principle of Agile software development?",
+    "options": ["Adaptability and collaboration", "Strict sequential development", "Complete upfront planning", "No customer involvement"],
+    "answer": "Adaptability and collaboration",
+    "hint": "Agile prioritizes responding to change and working closely with customers.",
+    "description": "Agile emphasizes individuals, collaboration, working software, customer involvement and responsiveness to change.",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following is an Agile framework?",
+    "options": ["Scrum", "Waterfall", "V-Model", "COCOMO"],
+    "answer": "Scrum",
+    "hint": "It uses Sprints and defined accountabilities.",
+    "description": "Scrum is an Agile framework used to develop and deliver products through iterative and incremental work.",
+    "level": "easy"
+  },
+  {
+    "question": "What is a Sprint in Scrum?",
+    "options": ["Fixed-length iteration", "Software testing technique", "Database operation", "Deployment method"],
+    "answer": "Fixed-length iteration",
+    "hint": "It is a short, time-boxed period of development.",
+    "description": "A Sprint is a fixed-length event of one month or less during which a usable product increment is created.",
+    "level": "easy"
+  },
+  {
+    "question": "Who is responsible for maximizing the value of the product in Scrum?",
+    "options": ["Product Owner", "Scrum Master", "Developer", "Project Sponsor"],
+    "answer": "Product Owner",
+    "hint": "This role is responsible for effective Product Backlog management.",
+    "description": "The Product Owner is accountable for maximizing product value and managing the Product Backlog.",
+    "level": "easy"
+  },
+  {
+    "question": "Who is responsible for establishing Scrum and helping the team understand Scrum practices?",
+    "options": ["Scrum Master", "Product Owner", "Customer", "Project Sponsor"],
+    "answer": "Scrum Master",
+    "hint": "This person serves the Scrum Team by promoting Scrum effectiveness.",
+    "description": "The Scrum Master is accountable for establishing Scrum and improving the team's effectiveness.",
+    "level": "easy"
+  },
+  {
+    "question": "What does the Product Backlog contain?",
+    "options": ["Ordered product work", "Completed source code", "Test execution logs", "Deployment reports"],
+    "answer": "Ordered product work",
+    "hint": "It is the single source of work undertaken by the Scrum Team for the product.",
+    "description": "The Product Backlog is an emergent, ordered list of what is needed to improve the product.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the Sprint Backlog?",
+    "options": ["Sprint Goal and selected work", "All project requirements", "Completed product releases", "Customer feedback records"],
+    "answer": "Sprint Goal and selected work",
+    "hint": "It represents the Developers' plan for achieving the Sprint Goal.",
+    "description": "The Sprint Backlog consists of the Sprint Goal, selected Product Backlog items and the actionable plan for delivering them.",
+    "level": "moderate"
+  },
+  {
+    "question": "What is the primary purpose of the Daily Scrum?",
+    "options": ["Inspect progress toward Sprint Goal", "Approve project budget", "Release final software", "Prepare user documentation"],
+    "answer": "Inspect progress toward Sprint Goal",
+    "hint": "It is a short daily event for the Developers.",
+    "description": "The Daily Scrum is a 15-minute event for inspecting progress toward the Sprint Goal and adapting the plan.",
+    "level": "moderate"
+  },
+  {
+    "question": "What is the maximum duration of a Sprint according to the Scrum Guide?",
+    "options": ["One month", "Two months", "Three months", "Six months"],
+    "answer": "One month",
+    "hint": "A Sprint is time-boxed to a maximum of four weeks.",
+    "description": "According to the Scrum Guide, Sprints are fixed-length events of one month or less.",
+    "level": "easy"
+  },
+  {
+    "question": "Which Scrum event is conducted to inspect the outcome of a Sprint and determine future adaptations?",
+    "options": ["Sprint Review", "Daily Scrum", "Sprint Planning", "Sprint Retrospective"],
+    "answer": "Sprint Review",
+    "hint": "Stakeholders and the Scrum Team inspect the product increment.",
+    "description": "Sprint Review is held to inspect the Sprint outcome and discuss future adaptations.",
+    "level": "moderate"
+  },
+    {
+    "question": "Which of the following is an example of a functional requirement?",
+    "options": ["User login functionality", "Response within 2 seconds", "99.9% availability", "Data encryption standard"],
+    "answer": "User login functionality",
+    "hint": "Functional requirements describe what a system must do.",
+    "description": "A functional requirement specifies a particular service or behavior of the software, such as user authentication.",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following is a non-functional requirement?",
+    "options": ["System response time", "User registration", "Password reset", "Account creation"],
+    "answer": "System response time",
+    "hint": "It describes a quality attribute rather than a specific system function.",
+    "description": "Non-functional requirements specify quality attributes and constraints, including performance, reliability and security.",
+    "level": "easy"
+  },
+  {
+    "question": "Which requirement engineering activity involves collecting requirements from stakeholders?",
+    "options": ["Elicitation", "Validation", "Implementation", "Deployment"],
+    "answer": "Elicitation",
+    "hint": "It involves interviews, questionnaires, observation and workshops.",
+    "description": "Requirement elicitation gathers information about stakeholder needs and expectations.",
+    "level": "easy"
+  },
+  {
+    "question": "Which requirement engineering activity checks whether documented requirements accurately represent stakeholder needs?",
+    "options": ["Validation", "Coding", "Deployment", "Maintenance"],
+    "answer": "Validation",
+    "hint": "It checks whether the correct requirements have been identified.",
+    "description": "Requirement validation ensures that requirements are correct, complete, consistent and aligned with stakeholder needs.",
+    "level": "moderate"
+  },
+  {
+    "question": "Which UML diagram represents the interactions between external actors and a system?",
+    "options": ["Use Case Diagram", "Class Diagram", "Sequence Diagram", "State Diagram"],
+    "answer": "Use Case Diagram",
+    "hint": "It illustrates what users can do with a system.",
+    "description": "A Use Case Diagram represents system functionality from the perspective of external actors.",
+    "level": "easy"
+  },
+  {
+    "question": "Which UML diagram represents the static structure of a system, including classes, attributes and relationships?",
+    "options": ["Class Diagram", "Sequence Diagram", "Activity Diagram", "State Diagram"],
+    "answer": "Class Diagram",
+    "hint": "It describes the structural organization of object-oriented software.",
+    "description": "A Class Diagram represents classes, their attributes, operations and relationships.",
+    "level": "easy"
+  },
+  {
+    "question": "Which UML diagram illustrates interactions between objects in chronological order?",
+    "options": ["Sequence Diagram", "Class Diagram", "Use Case Diagram", "Activity Diagram"],
+    "answer": "Sequence Diagram",
+    "hint": "The vertical direction represents the passage of time.",
+    "description": "A Sequence Diagram shows messages exchanged between objects in time order.",
+    "level": "easy"
+  },
+  {
+    "question": "Which UML diagram represents the workflow or sequence of activities in a process?",
+    "options": ["Activity Diagram", "Class Diagram", "Object Diagram", "Deployment Diagram"],
+    "answer": "Activity Diagram",
+    "hint": "It is commonly used to model business processes and workflows.",
+    "description": "An Activity Diagram represents workflows, control flow, decisions and parallel activities.",
+    "level": "easy"
+  },
+  {
+    "question": "Which UML diagram describes the different states of an object and transitions between them?",
+    "options": ["State Diagram", "Use Case Diagram", "Class Diagram", "Component Diagram"],
+    "answer": "State Diagram",
+    "hint": "It focuses on how an object's condition changes in response to events.",
+    "description": "A State Machine Diagram models states, events and transitions throughout an object's lifecycle.",
+    "level": "moderate"
+  },
+  {
+    "question": "In a UML Use Case Diagram, what does an actor represent?",
+    "options": ["External interacting entity", "Internal database table", "Software algorithm", "Class attribute"],
+    "answer": "External interacting entity",
+    "hint": "It may be a person, organization or another system.",
+    "description": "An actor represents an external role that interacts with the system being modeled.",
+    "level": "easy"
+  },
+  {
+    "question": "In UML, which relationship indicates that one use case must include the behavior of another use case?",
+    "options": ["Include", "Extend", "Generalization", "Association"],
+    "answer": "Include",
+    "hint": "It represents mandatory reused behavior.",
+    "description": "The Include relationship represents behavior that is inserted into another use case as a required part.",
+    "level": "hard"
+  },
+  {
+    "question": "Which UML relationship allows optional or conditional behavior to extend a base use case?",
+    "options": ["Extend", "Include", "Association", "Composition"],
+    "answer": "Extend",
+    "hint": "Unlike Include, this relationship represents additional conditional behavior.",
+    "description": "The Extend relationship adds optional or conditional behavior to a base use case.",
+    "level": "hard"
+  },
+    {
+    "question": "What is the primary objective of software testing?",
+    "options": ["Detect software defects", "Increase source code size", "Eliminate documentation", "Reduce development phases"],
+    "answer": "Detect software defects",
+    "hint": "Testing evaluates whether software behaves as expected.",
+    "description": "Software testing evaluates software to identify defects and assess whether it satisfies specified requirements.",
+    "level": "easy"
+  },
+  {
+    "question": "Which testing level focuses on testing individual functions, methods or modules?",
+    "options": ["Unit Testing", "System Testing", "Acceptance Testing", "Integration Testing"],
+    "answer": "Unit Testing",
+    "hint": "It tests the smallest independently testable components.",
+    "description": "Unit testing verifies individual software components, usually performed by developers.",
+    "level": "easy"
+  },
+  {
+    "question": "Which testing level checks whether different software modules work correctly together?",
+    "options": ["Integration Testing", "Unit Testing", "Acceptance Testing", "Regression Testing"],
+    "answer": "Integration Testing",
+    "hint": "It focuses on interfaces and interactions between modules.",
+    "description": "Integration testing detects defects in the interaction and communication between combined components.",
+    "level": "easy"
+  },
+  {
+    "question": "Which testing level evaluates the complete integrated software system?",
+    "options": ["System Testing", "Unit Testing", "Integration Testing", "Smoke Testing"],
+    "answer": "System Testing",
+    "hint": "The entire system is tested against its specified requirements.",
+    "description": "System testing evaluates the complete integrated system to verify compliance with specified requirements.",
+    "level": "easy"
+  },
+  {
+    "question": "Which testing level determines whether software satisfies business and user requirements before acceptance?",
+    "options": ["Acceptance Testing", "Unit Testing", "Integration Testing", "Load Testing"],
+    "answer": "Acceptance Testing",
+    "hint": "It is commonly associated with end users or customers.",
+    "description": "Acceptance testing determines whether the software is acceptable for delivery or operational use.",
+    "level": "easy"
+  },
+  {
+    "question": "Which software testing technique examines internal code structure, logic and execution paths?",
+    "options": ["White Box Testing", "Black Box Testing", "Acceptance Testing", "Beta Testing"],
+    "answer": "White Box Testing",
+    "hint": "The tester has knowledge of the internal implementation.",
+    "description": "White Box Testing examines internal program structures, control flows and code paths.",
+    "level": "easy"
+  },
+  {
+    "question": "Which testing technique evaluates software functionality without examining its internal source code?",
+    "options": ["Black Box Testing", "White Box Testing", "Static Testing", "Code Review"],
+    "answer": "Black Box Testing",
+    "hint": "The tester focuses on inputs and expected outputs.",
+    "description": "Black Box Testing checks software behavior against requirements without relying on internal code knowledge.",
+    "level": "easy"
+  },
+  {
+    "question": "Which testing technique combines elements of Black Box and White Box Testing?",
+    "options": ["Gray Box Testing", "Alpha Testing", "Unit Testing", "Smoke Testing"],
+    "answer": "Gray Box Testing",
+    "hint": "The tester has partial knowledge of internal system structure.",
+    "description": "Gray Box Testing combines external functional testing with limited knowledge of internal implementation.",
+    "level": "moderate"
+  },
+  {
+    "question": "Which testing technique divides input data into groups expected to behave similarly?",
+    "options": ["Equivalence Partitioning", "Boundary Value Analysis", "Code Coverage", "Path Testing"],
+    "answer": "Equivalence Partitioning",
+    "hint": "Instead of testing every input, representative values are selected from each group.",
+    "description": "Equivalence Partitioning divides input data into valid and invalid classes and selects representative test values.",
+    "level": "moderate"
+  },
+  {
+    "question": "Which testing technique focuses on values at the edges of valid input ranges?",
+    "options": ["Boundary Value Analysis", "Equivalence Partitioning", "Statement Coverage", "Mutation Testing"],
+    "answer": "Boundary Value Analysis",
+    "hint": "Errors frequently occur at minimum and maximum allowed values.",
+    "description": "Boundary Value Analysis tests values at and around the boundaries of input ranges.",
+    "level": "easy"
+  },
+  {
+    "question": "Which testing activity is performed by internal testers or developers before software is released to external users?",
+    "options": ["Alpha Testing", "Beta Testing", "Acceptance Testing", "Field Testing"],
+    "answer": "Alpha Testing",
+    "hint": "It is an early acceptance-related testing activity conducted in a controlled environment.",
+    "description": "Alpha Testing is performed at the developer's site or in a controlled environment before external beta testing.",
+    "level": "easy"
+  },
+  {
+    "question": "Which testing activity involves releasing software to a limited group of external users for real-world feedback?",
+    "options": ["Beta Testing", "Alpha Testing", "Unit Testing", "White Box Testing"],
+    "answer": "Beta Testing",
+    "hint": "It takes place before the final public release.",
+    "description": "Beta Testing involves external users evaluating software in real-world environments.",
+    "level": "easy"
+  },
+  {
+    "question": "Which type of testing checks whether previously working functionality has been affected by new code changes?",
+    "options": ["Regression Testing", "Unit Testing", "Alpha Testing", "Acceptance Testing"],
+    "answer": "Regression Testing",
+    "hint": "It is especially important after modifications or bug fixes.",
+    "description": "Regression testing ensures that changes have not adversely affected previously working software functionality.",
+    "level": "moderate"
+  },
+  {
+    "question": "Which testing activity checks basic critical functionalities to determine whether a build is stable enough for further testing?",
+    "options": ["Smoke Testing", "Stress Testing", "Mutation Testing", "Recovery Testing"],
+    "answer": "Smoke Testing",
+    "hint": "It is an initial check of a new software build.",
+    "description": "Smoke testing verifies essential functionalities of a build before more detailed testing begins.",
+    "level": "moderate"
+  },
+  {
+    "question": "Which testing technique measures the percentage of executable statements executed by test cases?",
+    "options": ["Statement Coverage", "Branch Coverage", "Path Coverage", "Condition Coverage"],
+    "answer": "Statement Coverage",
+    "hint": "It measures how many program statements have been executed.",
+    "description": "Statement coverage is the percentage of executable statements exercised by a test suite.",
+    "level": "moderate"
+  },
+    {
+    "question": "Which type of software maintenance fixes errors discovered after software delivery?",
+    "options": ["Corrective", "Adaptive", "Perfective", "Preventive"],
+    "answer": "Corrective",
+    "hint": "It corrects existing defects in software.",
+    "description": "Corrective maintenance modifies software to fix discovered faults and errors.",
+    "level": "easy"
+  },
+  {
+    "question": "Which type of software maintenance modifies software to accommodate changes in its operating environment?",
+    "options": ["Adaptive", "Corrective", "Perfective", "Preventive"],
+    "answer": "Adaptive",
+    "hint": "Think about changes in operating systems, hardware or regulations.",
+    "description": "Adaptive maintenance modifies software to keep it compatible with changes in its environment.",
+    "level": "easy"
+  },
+  {
+    "question": "Which type of software maintenance improves performance, usability or maintainability without correcting an existing fault?",
+    "options": ["Perfective", "Corrective", "Adaptive", "Preventive"],
+    "answer": "Perfective",
+    "hint": "It enhances existing software according to user needs.",
+    "description": "Perfective maintenance improves software functionality, performance and usability.",
+    "level": "easy"
+  },
+  {
+    "question": "Which type of software maintenance aims to reduce future failures by improving software structure?",
+    "options": ["Preventive", "Corrective", "Adaptive", "Perfective"],
+    "answer": "Preventive",
+    "hint": "It addresses potential future problems before they occur.",
+    "description": "Preventive maintenance improves software maintainability and reduces the likelihood of future defects.",
+    "level": "moderate"
+  },
+  {
+    "question": "What does SQA stand for in software engineering?",
+    "options": ["Software Quality Assurance", "System Quality Analysis", "Software Query Architecture", "System Qualification Assessment"],
+    "answer": "Software Quality Assurance",
+    "hint": "It focuses on ensuring software processes and products meet quality standards.",
+    "description": "SQA consists of planned activities designed to ensure that software development processes and products meet specified quality requirements.",
+    "level": "easy"
+  },
+  {
+    "question": "Which statement correctly distinguishes Verification from Validation?",
+    "options": ["Build right vs right product", "Testing vs coding", "Design vs deployment", "Input vs output"],
+    "answer": "Build right vs right product",
+    "hint": "Verification examines conformance to specifications; validation examines user needs.",
+    "description": "Verification asks whether the product is being built correctly, while validation asks whether the correct product is being built.",
+    "level": "moderate"
+  },
+    {
+    "question": "In the Basic COCOMO model, how is development effort estimated?",
+    "options": ["a × (KLOC)^b", "a + KLOC × b", "KLOC ÷ (a × b)", "a × KLOC + b²"],
+    "answer": "a × (KLOC)^b",
+    "hint": "Effort is expressed in person-months and depends on project size.",
+    "description": "Basic COCOMO estimates effort using E = a × (KLOC)^b, where a and b depend on the project mode.",
+    "level": "moderate"
+  },
+  {
+    "question": "Using Basic COCOMO, calculate the effort for a 10 KLOC organic project. Given a = 2.4 and b = 1.05.",
+    "options": ["26.9 person-months", "24.0 person-months", "30.5 person-months", "21.5 person-months"],
+    "answer": "26.9 person-months",
+    "hint": "Use E = 2.4 × (10)^1.05.",
+    "description": "E = 2.4 × 10^1.05 ≈ 26.9 person-months. KLOC means thousands of lines of code.",
+    "level": "hard"
+  },
+  {
+    "question": "In Function Point Analysis, what is the Unadjusted Function Point (UFP) when a system has 3 average External Inputs (weight 4 each) and 2 average External Outputs (weight 5 each)?",
+    "options": ["22", "17", "20", "25"],
+    "answer": "22",
+    "hint": "Multiply each function count by its corresponding weight and add the results.",
+    "description": "UFP = (3 × 4) + (2 × 5) = 12 + 10 = 22.",
+    "level": "hard"
+  },
+  {
+    "question": "Which software design principle indicates that a module should perform one well-defined task?",
+    "options": ["High Cohesion", "High Coupling", "Low Modularity", "Code Duplication"],
+    "answer": "High Cohesion",
+    "hint": "It measures how closely related the responsibilities within a module are.",
+    "description": "High cohesion means that the elements within a module are strongly related and contribute to a focused responsibility.",
+    "level": "moderate"
+  },
+  {
+    "question": "In Git, which command records changes to the local repository?",
+    "options": ["git commit", "git clone", "git pull", "git status"],
+    "answer": "git commit",
+    "hint": "It creates a snapshot of staged changes in the repository.",
+    "description": "git commit records staged changes in the local Git repository with a commit message.",
+    "level": "easy"
+  }
+]

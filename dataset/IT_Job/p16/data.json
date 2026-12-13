@@ -1,0 +1,15 @@
+[
+{
+  "question": "What is the primary benefit of using a high-speed circuit breaker in an electrical power system?",
+  "options": [
+    "Improves system stability",
+    "Increases power consumption",
+    "Reduces transmission voltage",
+    "Increases system frequency"
+  ],
+  "answer": "Improves system stability",
+  "hint": "It quickly isolates faults, minimizing their impact on the power system.",
+  "description": "A high-speed circuit breaker rapidly disconnects faulty sections, reducing fault duration and helping maintain overall system stability.",
+  "level": "medium"
+}
+]

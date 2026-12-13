@@ -1,0 +1,392 @@
+[
+  {
+    "question": "What does the acronym ICT stand for in modern computing and digital systems?",
+    "options": [
+      "Information and Communication Technology",
+      "Integrated Computer and Telecom",
+      "Internal Control Transmission",
+      "Internet and Cloud Topology"
+    ],
+    "answer": "Information and Communication Technology",
+    "hint": "It combines computing hardware/software with data transmission and networking.",
+    "description": "ICT stands for Information and Communication Technology, covering technologies used to create, store, process, transmit, and exchange information.",
+    "level": "easy"
+  },
+  {
+    "question": "How is raw 'data' fundamentally distinguished from 'information' in ICT?",
+    "options": [
+      "Data is processed meaning",
+      "Information is raw facts",
+      "Data is unprocessed facts",
+      "They are strictly identical"
+    ],
+    "answer": "Data is unprocessed facts",
+    "hint": "Information emerges after data is organized, structured, or given context.",
+    "description": "Data consists of raw, unprocessed facts, figures, or symbols, whereas information is processed, organized, and meaningful data.",
+    "level": "easy"
+  },
+  {
+    "question": "Which core stages form the standard information processing cycle in a computer system?",
+    "options": [
+      "Input, Process, Output, Storage",
+      "Fetch, Decode, Compile, Link",
+      "Scan, Print, Encrypt, Route",
+      "Boot, Login, Cache, Backup"
+    ],
+    "answer": "Input, Process, Output, Storage",
+    "hint": "Data enters, gets manipulated, produces results, and can be saved for later use.",
+    "description": "The basic information processing cycle follows Input, Process, Output, and Storage (often with communication added in networked ICT).",
+    "level": "easy"
+  },
+  {
+    "question": "Which communication mode allows simultaneous two-way data transmission between two endpoints?",
+    "options": [
+      "Simplex mode",
+      "Half-duplex mode",
+      "Full-duplex mode",
+      "Broadcast mode"
+    ],
+    "answer": "Full-duplex mode",
+    "hint": "A modern telephone call lets both parties speak and hear at the exact same time.",
+    "description": "Full-duplex transmission enables bi-directional communication simultaneously in both directions over a link.",
+    "level": "easy"
+  },
+  {
+    "question": "A walkie-talkie typically operates in which data transmission mode?",
+    "options": [
+      "Simplex mode",
+      "Half-duplex mode",
+      "Full-duplex mode",
+      "Multiplexed mode"
+    ],
+    "answer": "Half-duplex mode",
+    "hint": "Data can flow in both directions, but only one direction at a time.",
+    "description": "Half-duplex mode allows two-way communication one direction at a time, such as a walkie-talkie where users alternate speaking.",
+    "level": "easy"
+  },
+  {
+    "question": "Which transmission mode is best illustrated by a traditional television broadcast to home receivers?",
+    "options": [
+      "Simplex mode",
+      "Half-duplex mode",
+      "Full-duplex mode",
+      "Point-to-point duplex"
+    ],
+    "answer": "Simplex mode",
+    "hint": "Communication is strictly one-way from sender to receiver.",
+    "description": "Simplex mode is unidirectional—data travels only from transmitter to receiver, as in standard radio or TV broadcasting.",
+    "level": "easy"
+  },
+  {
+    "question": "Which guided transmission medium uses pulses of light to carry data with high immunity to electromagnetic interference?",
+    "options": [
+      "Twisted-pair cable",
+      "Coaxial cable",
+      "Optical fiber cable",
+      "Powerline cable"
+    ],
+    "answer": "Optical fiber cable",
+    "hint": "It relies on total internal reflection inside glass or plastic strands.",
+    "description": "Optical fiber transmits data as light signals, offering high bandwidth, long distance, and immunity to electromagnetic interference (EMI).",
+    "level": "easy"
+  },
+  {
+    "question": "Why are twisted pairs used in Ethernet cables such as Cat5e and Cat6?",
+    "options": [
+      "Reduce electromagnetic noise",
+      "Eliminate digital modulation",
+      "Store permanent firmware",
+      "Boost AC voltage levels"
+    ],
+    "answer": "Reduce electromagnetic noise",
+    "hint": "Twisting wires balances out external interference and crosstalk between pairs.",
+    "description": "Twisting insulated copper wire pairs cancels electromagnetic interference and reduces crosstalk between adjacent pairs.",
+    "level": "medium"
+  },
+  {
+    "question": "What does 'latency' measure in a communication network?",
+    "options": [
+      "Peak cable voltage",
+      "Data transfer delay",
+      "Total disk capacity",
+      "Packet header size"
+    ],
+    "answer": "Data transfer delay",
+    "hint": "It reflects how long it takes a signal or packet to travel from source to destination.",
+    "description": "Latency is the time delay experienced by data traveling across a network from sender to receiver.",
+    "level": "easy"
+  },
+  {
+    "question": "How does 'bandwidth' differ from 'throughput' in networking?",
+    "options": [
+      "Capacity vs actual rate",
+      "Voltage vs resistance",
+      "Latency vs packet loss",
+      "Encryption vs compression"
+    ],
+    "answer": "Capacity vs actual rate",
+    "hint": "One is the theoretical maximum channel capacity; the other is what is actually achieved.",
+    "description": "Bandwidth represents maximum channel capacity, whereas throughput is the actual rate of successful data delivery achieved under real conditions.",
+    "level": "medium"
+  },
+  {
+    "question": "Which technology combines multiple independent signals onto a single shared communication channel?",
+    "options": [
+      "Multiplexing",
+      "Fragmentation",
+      "Virtualization",
+      "Defragmentation"
+    ],
+    "answer": "Multiplexing",
+    "hint": "TDM and FDM are classic techniques built on this concept.",
+    "description": "Multiplexing allows multiple data streams to share a single physical transmission medium simultaneously.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the primary role of a 'modem' in data communications?",
+    "options": [
+      "Modulate and demodulate",
+      "Compile source code",
+      "Assign MAC addresses",
+      "Partition hard drives"
+    ],
+    "answer": "Modulate and demodulate",
+    "hint": "Its name comes from combining these two signal-conversion operations.",
+    "description": "A modem modulates digital signals into analog signals for transmission and demodulates incoming analog signals back into digital form.",
+    "level": "easy"
+  },
+  {
+    "question": "Which technology enables automated identification and tracking using radio waves and tags without line-of-sight?",
+    "options": [
+      "RFID",
+      "OCR",
+      "HDMI",
+      "VGA"
+    ],
+    "answer": "RFID",
+    "hint": "It is widely used in supply chains, access cards, and toll collection.",
+    "description": "RFID (Radio-Frequency Identification) uses electromagnetic fields and tags to identify and track objects automatically.",
+    "level": "easy"
+  },
+  {
+    "question": "What does 'cloud computing' primarily provide over the internet?",
+    "options": [
+      "On-demand IT resources",
+      "Offline magnetic tapes",
+      "Manual punch cards",
+      "Local BIOS firmware"
+    ],
+    "answer": "On-demand IT resources",
+    "hint": "Users access servers, storage, databases, and software as a service without owning physical hardware.",
+    "description": "Cloud computing delivers on-demand computing resources—such as servers, storage, networking, and software—over the internet with pay-as-you-go pricing.",
+    "level": "easy"
+  },
+  {
+    "question": "In cloud service models, which category gives users managed applications ready to use via browser or client?",
+    "options": [
+      "IaaS",
+      "PaaS",
+      "SaaS",
+      "BIOS"
+    ],
+    "answer": "SaaS",
+    "hint": "Webmail and cloud office suites are classic examples of this model.",
+    "description": "SaaS (Software as a Service) provides complete, ready-to-use applications hosted and maintained by the cloud provider.",
+    "level": "easy"
+  },
+  {
+    "question": "In cloud service models, which layer provides virtualized hardware such as VMs, storage, and networks?",
+    "options": [
+      "SaaS",
+      "PaaS",
+      "IaaS",
+      "HTTP"
+    ],
+    "answer": "IaaS",
+    "hint": "It is the foundational infrastructure layer where you manage OS and applications.",
+    "description": "IaaS (Infrastructure as a Service) supplies foundational compute, storage, and networking infrastructure on demand.",
+    "level": "medium"
+  },
+  {
+    "question": "What does the 'Internet of Things' (IoT) connect?",
+    "options": [
+      "Physical devices online",
+      "Only mainframe terminals",
+      "Only optical disks",
+      "Only local printers"
+    ],
+    "answer": "Physical devices online",
+    "hint": "Sensors, appliances, vehicles, and meters exchange data over networks.",
+    "description": "IoT connects everyday physical objects embedded with sensors, software, and connectivity so they can collect and exchange data.",
+    "level": "easy"
+  },
+  {
+    "question": "Which security practice verifies a user's claimed identity before granting system access?",
+    "options": [
+      "Authentication",
+      "Compression",
+      "Spooling",
+      "Pipelining"
+    ],
+    "answer": "Authentication",
+    "hint": "Passwords, OTPs, and biometrics are common factors used for this step.",
+    "description": "Authentication confirms who a user or system is, distinct from authorization which determines what resources they may access.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the main purpose of data encryption in information security?",
+    "options": [
+      "Obscure readable data",
+      "Speed up hard disks",
+      "Clean dust from fans",
+      "Replace IP routing"
+    ],
+    "answer": "Obscure readable data",
+    "hint": "Plaintext is transformed into ciphertext using a key so unauthorized readers cannot understand it.",
+    "description": "Encryption transforms readable plaintext into ciphertext using cryptographic algorithms and keys to protect confidentiality.",
+    "level": "easy"
+  },
+  {
+    "question": "Which attack tricks users via deceptive emails or websites into revealing sensitive credentials?",
+    "options": [
+      "Phishing",
+      "Overclocking",
+      "Defragmenting",
+      "Caching"
+    ],
+    "answer": "Phishing",
+    "hint": "It relies heavily on social engineering rather than exploiting hardware flaws.",
+    "description": "Phishing is a social-engineering cyberattack that impersonates trustworthy entities to steal credentials, financial data, or sensitive information.",
+    "level": "easy"
+  },
+  {
+    "question": "Which characteristic belongs to symmetric encryption compared to asymmetric encryption?",
+    "options": [
+      "Uses one shared key",
+      "Uses public/private pair",
+      "Never uses keys",
+      "Only hashes text"
+    ],
+    "answer": "Uses one shared key",
+    "hint": "Both sender and receiver use the same secret key for encryption and decryption.",
+    "description": "Symmetric encryption uses a single shared secret key for both encrypting and decrypting data, making it faster for bulk data.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the primary goal of e-Governance in public administration?",
+    "options": [
+      "Digital public services",
+      "Banning public portals",
+      "Replacing all laws",
+      "Isolating ministries"
+    ],
+    "answer": "Digital public services",
+    "hint": "It uses ICT to improve citizen access, transparency, and efficiency in government operations.",
+    "description": "e-Governance applies ICT tools to deliver government services, share information, and streamline interactions with citizens and businesses.",
+    "level": "easy"
+  },
+  {
+    "question": "Which digital representation is used internally by modern electronic computers?",
+    "options": [
+      "Decimal base-10",
+      "Binary base-2",
+      "Roman numerals",
+      "Unary tally marks"
+    ],
+    "answer": "Binary base-2",
+    "hint": "Electronic switches naturally distinguish two states such as on/off or high/low voltage.",
+    "description": "Modern digital computers represent data and instructions in binary (base-2) using bits (0 and 1).",
+    "level": "easy"
+  },
+  {
+    "question": "In digital systems and data communications, what does 'bps' stand for?",
+    "options": [
+      "Bytes per second",
+      "Bits per second",
+      "Blocks per sector",
+      "Bauds per signal"
+    ],
+    "answer": "Bits per second",
+    "hint": "Network link speeds are typically measured using lowercase 'b' for bits.",
+    "description": "In networking and telecommunications, bps stands for bits per second, measuring data transfer rate.",
+    "level": "easy"
+  },
+  {
+    "question": "What is 'digital divide' in the context of ICT and society?",
+    "options": [
+      "Unequal ICT access gap",
+      "Binary sign bit error",
+      "CPU clock division",
+      "Subnet mask splitting"
+    ],
+    "answer": "Unequal ICT access gap",
+    "hint": "It highlights disparities in connectivity, devices, and digital skills across regions or groups.",
+    "description": "The digital divide refers to the gap between individuals, households, or regions that have access to modern ICT and those that do not.",
+    "level": "medium"
+  },
+  {
+    "question": "Which technology enables virtual meetings, remote offices, and real-time collaboration across locations?",
+    "options": [
+      "Teleconferencing",
+      "Magnetic core",
+      "Punch tape",
+      "Cathode tube"
+    ],
+    "answer": "Teleconferencing",
+    "hint": "It combines audio, video, and network communication across distance.",
+    "description": "Teleconferencing and online collaboration platforms allow participants in different locations to communicate and work together in real time.",
+    "level": "easy"
+  },
+  {
+    "question": "A file of 60 megabytes (MB) is downloaded over a steady 12 megabytes-per-second (MB/s) link. How many seconds does the transfer take?",
+    "options": [
+      "5 seconds",
+      "6 seconds",
+      "48 seconds",
+      "72 seconds"
+    ],
+    "answer": "5 seconds",
+    "hint": "Divide total file size (60 MB) by transfer speed (12 MB/s).",
+    "description": "Transfer time = Size / Speed = 60 MB / 12 MB/s = 5 seconds.",
+    "level": "easy"
+  },
+  {
+    "question": "A digital sensor generates 250 kilobytes (KB) of data per minute. How many megabytes (MB) does it produce in 1 hour (assume 1 MB = 1,000 KB)?",
+    "options": [
+      "15 MB",
+      "25 MB",
+      "150 MB",
+      "1,500 MB"
+    ],
+    "answer": "15 MB",
+    "hint": "Multiply 250 KB/min by 60 minutes to get KB, then divide by 1,000.",
+    "description": "Data in 60 minutes = 250 KB × 60 = 15,000 KB. Converting to MB (1,000 KB = 1 MB): 15,000 / 1,000 = 15 MB.",
+    "level": "medium"
+  },
+  {
+    "question": "A network link has a bandwidth of 100 Mbps and achieves 80% efficiency. What is the effective throughput in Mbps?",
+    "options": [
+      "80 Mbps",
+      "20 Mbps",
+      "125 Mbps",
+      "180 Mbps"
+    ],
+    "answer": "80 Mbps",
+    "hint": "Multiply 100 Mbps by 0.80.",
+    "description": "Effective throughput = 100 Mbps × 80% = 80 Mbps.",
+    "level": "easy"
+  },
+  {
+    "question": "A server has a 2 TB storage pool and allocates 1.25 TB to user accounts. What percentage of the pool remains free?",
+    "options": [
+      "37.5%",
+      "62.5%",
+      "25.0%",
+      "75.0%"
+    ],
+    "answer": "37.5%",
+    "hint": "Free space is 2 - 1.25 = 0.75 TB; divide 0.75 TB by 2 TB and convert to percent.",
+    "description": "Free capacity = 2 TB - 1.25 TB = 0.75 TB. Free percentage = (0.75 / 2) × 100% = 37.5%.",
+    "level": "medium"
+  }
+]

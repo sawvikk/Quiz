@@ -1,0 +1,762 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Quiz</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700;800;900&family=JetBrains+Mono:wght@600;700;800&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg-page: #f4f4f0;
+      --bg-header: #fffbeb;
+      --bg-card: #ffffff;
+      --ink: #111111;
+      --muted: #52525b;
+      --green: #16a34a;
+      --red: #dc2626;
+      --amber: #f59e0b;
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    body {
+      margin: 0;
+      background-color: var(--bg-page);
+      color: var(--ink);
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow-x: hidden;
+    }
+
+    .mono {
+      font-family: 'JetBrains Mono', monospace;
+    }
+
+    /* Flat High-Contrast Neo-Brutalist Cards & Shadows */
+    .brutal-card {
+      background: var(--bg-card);
+      border: 2px solid var(--ink);
+      border-radius: 10px;
+      box-shadow: 3px 3px 0px var(--ink);
+    }
+
+    .brutal-card-sm {
+      background: var(--bg-card);
+      border: 2px solid var(--ink);
+      border-radius: 8px;
+      box-shadow: 2px 2px 0px var(--ink);
+    }
+
+    .brutal-btn {
+      border: 2px solid var(--ink);
+      border-radius: 8px;
+      box-shadow: 2px 2px 0px var(--ink);
+      font-weight: 800;
+      transition: transform 0.08s ease, box-shadow 0.08s ease, background-color 0.12s ease;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .brutal-btn:active:not(:disabled) {
+      transform: translate(2px, 2px);
+      box-shadow: 0px 0px 0px var(--ink);
+    }
+
+    .brutal-btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+      box-shadow: none;
+      transform: none;
+    }
+
+    /* Option Card States */
+    .option-card {
+      width: 100%;
+      text-align: left;
+      background-color: #ffffff;
+      color: #111111;
+      border: 2px solid #111111;
+      border-radius: 8px;
+      box-shadow: 2px 2px 0px #111111;
+      transition: transform 0.08s ease, box-shadow 0.08s ease, background-color 0.12s ease;
+      cursor: pointer;
+    }
+
+    .option-card:hover:not(.locked) {
+      background-color: #fef9c3;
+      transform: translate(-1px, -1px);
+      box-shadow: 3px 3px 0px #111111;
+    }
+
+    .option-card:active:not(.locked) {
+      transform: translate(1px, 1px);
+      box-shadow: 0px 0px 0px #111111;
+    }
+
+    /* Post-answer locked state: prevents any click bleed-through */
+    .option-card.locked {
+      pointer-events: none;
+      cursor: default;
+    }
+
+    /* Required Post-Answer Color Rules */
+    .option-card.opt-correct {
+      background-color: #16a34a !important;
+      color: #ffffff !important;
+      border-color: #111111 !important;
+    }
+
+    .option-card.opt-wrong {
+      background-color: #dc2626 !important;
+      color: #ffffff !important;
+      border-color: #111111 !important;
+    }
+
+    .option-card.opt-neutral {
+      background-color: #ffffff !important;
+      color: #111111 !important;
+      border-color: #111111 !important;
+    }
+
+    .option-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 30px;
+      height: 30px;
+      border-radius: 6px;
+      border: 2px solid #111111;
+      font-family: 'JetBrains Mono', monospace;
+      font-weight: 800;
+      font-size: 0.85rem;
+      background-color: #f4f4f0;
+      color: #111111;
+      flex-shrink: 0;
+    }
+
+    .opt-correct .option-badge {
+      background-color: #14532d;
+      color: #ffffff;
+      border-color: #ffffff;
+    }
+
+    .opt-wrong .option-badge {
+      background-color: #7f1d1d;
+      color: #ffffff;
+      border-color: #ffffff;
+    }
+
+    /* Hide scrollbar on jump bar while keeping scrollability */
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+  </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+  <!-- STICKY TOP HEADER -->
+  <header class="sticky top-0 z-30 bg-[#fffbeb] border-b-2 border-[#111111]">
+    <div class="max-w-3xl mx-auto px-3 sm:px-4 py-2.5">
+      <!-- Top Row: Mastery Info -->
+      <div class="flex items-center justify-between gap-2">
+        <div class="min-w-0 flex-1">
+          <h1 class="text-sm sm:text-base font-black tracking-tight text-[#111111] truncate">
+            Job Solution
+          </h1>
+          <p id="live-status-line" class="mono text-xs font-bold text-zinc-700 truncate mt-0.5">
+            Mastered 0 out of 15 questions
+          </p>
+        </div>
+      </div>
+
+      <!-- Jump Row & Reset -->
+      <div class="mt-2 pt-2 border-t border-zinc-300 flex items-center justify-between gap-2">
+        <div class="flex items-center gap-1.5 overflow-x-auto no-scrollbar py-0.5" id="jump-bar" aria-label="Question Range Jump Bar">
+          <span class="mono text-[10px] font-extrabold uppercase text-zinc-600 shrink-0 mr-0.5">Jump:</span>
+          <!-- Jump buttons rendered by JS -->
+        </div>
+
+        <button
+          id="btn-reset-open"
+          type="button"
+          class="brutal-btn bg-white hover:bg-red-50 text-[#dc2626] px-2.5 py-1 text-[11px] shrink-0"
+        >
+          Reset
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT -->
+  <main class="flex-1 max-w-2xl w-full mx-auto px-3 sm:px-4 py-2.5 sm:py-3.5 space-y-3">
+
+    <!-- QUESTION CARD AREA -->
+    <section id="quiz-card" class="brutal-card p-3 sm:p-4">
+      <!-- Top Question Number & Exam Frequency Tag -->
+      <div class="flex items-center justify-between gap-2 mb-2 pb-2 border-b border-zinc-200 flex-wrap">
+        <div class="flex items-center gap-1.5 flex-wrap">
+          <span id="q-number-badge" class="mono bg-[#111111] text-white text-xs font-black px-2 py-0.5 rounded">
+            Q1
+          </span>
+          <span id="q-exam-tag" class="mono bg-[#f4f4f0] text-[#111111] border border-[#111111] text-[11px] font-bold px-2 py-0.5 rounded">
+            ★★★ (15 Exams)
+          </span>
+        </div>
+      </div>
+
+      <!-- Question Prompt -->
+      <h2 id="q-prompt" class="text-base sm:text-lg font-extrabold text-[#111111] leading-snug mb-3">
+        Loading question...
+      </h2>
+
+      <!-- 4 Options Container -->
+      <div id="options-list" class="space-y-1.5" role="group" aria-label="Answer Options">
+        <!-- Options rendered dynamically -->
+      </div>
+    </section>
+
+    <!-- Action Buttons Outside Card: Skip +7 (Bottom-Left) & Next -> (Bottom-Right) -->
+    <div id="action-bar" class="flex items-center justify-between gap-2 pt-0.5">
+      <button
+        id="btn-skip"
+        type="button"
+        class="brutal-btn bg-[#fef08a] hover:bg-[#fde047] text-[#111111] px-3 py-1.5 text-xs sm:text-sm"
+        title="Skip & Re-queue +7 items later (Shortcut: S)"
+      >
+        Skip +7
+      </button>
+      <button
+        id="btn-next"
+        type="button"
+        disabled
+        class="brutal-btn bg-[#111111] text-white px-4 py-1.5 text-xs sm:text-sm"
+        title="Next Question (Shortcut: Enter)"
+      >
+        Next →
+      </button>
+    </div>
+
+    <!-- COMPLETION VIEW (Hidden until all questions in range are mastered) -->
+    <section id="complete-card" class="hidden brutal-card p-5 sm:p-6 text-center space-y-3">
+      <h2 class="text-xl font-black text-[#111111]">All Questions Mastered!</h2>
+      <p class="text-xs sm:text-sm font-semibold text-zinc-600">
+        You have completed every question in this block.
+      </p>
+      <div class="flex items-center justify-center gap-3 flex-wrap pt-2">
+        <button
+          id="btn-complete-restart-range"
+          type="button"
+          class="brutal-btn bg-[#fde047] hover:bg-[#facc15] text-[#111111] px-4 py-2.5 text-sm"
+        >
+          Practice Current Block Again
+        </button>
+        <button
+          id="btn-complete-all"
+          type="button"
+          class="brutal-btn bg-[#111111] text-white px-4 py-2.5 text-sm"
+        >
+          Restart From Q1
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- CUSTOM RESET CONFIRMATION MODAL (No window.confirm / window.alert) -->
+  <div
+    id="reset-modal"
+    class="hidden fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-4"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="reset-modal-title"
+  >
+    <div class="brutal-card bg-white max-w-sm w-full p-5 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 id="reset-modal-title" class="text-lg font-black text-[#111111]">
+          Reset Quiz Progress?
+        </h3>
+        <span class="mono text-xs font-extrabold bg-[#fef08a] border border-[#111111] px-2 py-0.5 rounded">
+          Q1–Q15
+        </span>
+      </div>
+      <p class="text-sm font-semibold text-zinc-700 leading-relaxed">
+        This will clear your mastery records, +7 repeat queue, accuracy stats, and streak, and restart from <strong>Q1</strong>.
+      </p>
+      <div class="flex items-center justify-end gap-2 pt-1">
+        <button
+          id="btn-reset-cancel"
+          type="button"
+          class="brutal-btn bg-white hover:bg-zinc-100 text-[#111111] px-3.5 py-2 text-xs sm:text-sm"
+        >
+          Cancel
+        </button>
+        <button
+          id="btn-reset-confirm"
+          type="button"
+          class="brutal-btn bg-[#dc2626] hover:bg-red-700 text-white px-4 py-2 text-xs sm:text-sm"
+        >
+          Yes, Reset All
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    /**
+     * Questions 1–15 from English Literature SQB (Job Hunter)
+     */
+    const QUESTIONS = [
+      { id: 1, prompt: "Who is the father of English Literature?", options: ["William Shakespeare", "Geoffrey Chaucer", "John Milton", "William Wordsworth"], correctIndex: 1, tag: "★★★ (15 Exams)" },
+      { id: 2, prompt: "Who is the father of modern English Literature?", options: ["G.B. Shaw", "William Shakespeare", "Geoffrey Chaucer", "T.S. Eliot"], correctIndex: 0, tag: "★★★ (12 Exams)" },
+      { id: 3, prompt: "Who is the father of English Poetry?", options: ["Geoffrey Chaucer", "John Milton", "William Wordsworth", "Edmund Spenser"], correctIndex: 0, tag: "★★★ (14 Exams)" },
+      { id: 4, prompt: "Who is the national poet of England?", options: ["William Wordsworth", "John Milton", "William Shakespeare", "Lord Byron"], correctIndex: 2, tag: "★★★ (11 Exams)" },
+      { id: 5, prompt: "Who is called the 'Bard of Avon'?", options: ["Christopher Marlowe", "William Shakespeare", "Ben Jonson", "John Donne"], correctIndex: 1, tag: "★★★ (16 Exams)" },
+      { id: 6, prompt: "Who is the 'Poet of Nature' in English Literature?", options: ["John Keats", "P.B. Shelley", "William Wordsworth", "S.T. Coleridge"], correctIndex: 2, tag: "★★★ (18 Exams)" },
+      { id: 7, prompt: "Who is called the 'Poet of Beauty'?", options: ["William Wordsworth", "John Keats", "P.B. Shelley", "Lord Byron"], correctIndex: 1, tag: "★★★ (15 Exams)" },
+      { id: 8, prompt: "Who is known as the 'Rebel Poet' in English Literature?", options: ["P.B. Shelley", "John Keats", "Lord Byron", "William Blake"], correctIndex: 2, tag: "★★★ (13 Exams)" },
+      { id: 9, prompt: "Who wrote 'The Canterbury Tales'?", options: ["John Gower", "Geoffrey Chaucer", "William Langland", "Thomas Malory"], correctIndex: 1, tag: "★★★ (14 Exams)" },
+      { id: 10, prompt: "Which is the oldest period in English Literature?", options: ["Middle English Period", "Renaissance Period", "Anglo-Saxon Period", "Romantic Period"], correctIndex: 2, tag: "★★ (9 Exams)" },
+      { id: 11, prompt: "What is the first epic in English Literature?", options: ["Paradise Lost", "Beowulf", "The Faerie Queene", "The Odyssey"], correctIndex: 1, tag: "★★★ (12 Exams)" },
+      { id: 12, prompt: "Who is the first English Christian poet?", options: ["Cynewulf", "Caedmon", "Venerable Bede", "King Alfred"], correctIndex: 1, tag: "★★ (7 Exams)" },
+      { id: 13, prompt: "Who is the father of English Prose?", options: ["Francis Bacon", "King Alfred the Great", "John Wycliffe", "Geoffrey Chaucer"], correctIndex: 1, tag: "★★★ (10 Exams)" },
+      { id: 14, prompt: "Who translated the Bible into English for the first time?", options: ["William Tyndale", "John Wycliffe", "Martin Luther", "Thomas More"], correctIndex: 1, tag: "★★ (8 Exams)" },
+      { id: 15, prompt: "Who is called the 'Morning Star of the Reformation'?", options: ["Martin Luther", "John Wycliffe", "Erasmus", "John Calvin"], correctIndex: 1, tag: "★★ (9 Exams)" }
+    ];
+
+    const STORAGE_KEY = "six_am_club_eng_lit_sqb_q1_q15_v1";
+    const JUMP_POINTS = [1, 6, 11];
+    const OPTION_LETTERS = ["A", "B", "C", "D"];
+
+    // Map question ID -> question object for O(1) lookup
+    const QUESTION_MAP = new Map(QUESTIONS.map((q) => [q.id, q]));
+
+    /**
+     * Application State
+     */
+    let state = {
+      startPoint: 1,
+      queue: QUESTIONS.map((q) => q.id),
+      records: {},
+      streak: 0,
+      bestStreak: 0
+    };
+
+    // Transient UI state for the currently displayed question
+    let currentTurn = {
+      answered: false,
+      outcome: null, // 'correct' | 'wrong' | 'skipped'
+      selectedIndex: null,
+      autoAdvanceTimer: null
+    };
+
+    // DOM References
+    const els = {
+      liveStatusLine: document.getElementById("live-status-line"),
+      btnSkip: document.getElementById("btn-skip"),
+      btnNext: document.getElementById("btn-next"),
+      jumpBar: document.getElementById("jump-bar"),
+      btnResetOpen: document.getElementById("btn-reset-open"),
+      quizCard: document.getElementById("quiz-card"),
+      actionBar: document.getElementById("action-bar"),
+      qNumberBadge: document.getElementById("q-number-badge"),
+      qExamTag: document.getElementById("q-exam-tag"),
+      qPrompt: document.getElementById("q-prompt"),
+      optionsList: document.getElementById("options-list"),
+      completeCard: document.getElementById("complete-card"),
+      btnCompleteRestartRange: document.getElementById("btn-complete-restart-range"),
+      btnCompleteAll: document.getElementById("btn-complete-all"),
+      resetModal: document.getElementById("reset-modal"),
+      btnResetCancel: document.getElementById("btn-reset-cancel"),
+      btnResetConfirm: document.getElementById("btn-reset-confirm")
+    };
+
+    function getActiveIds(startPoint = state.startPoint) {
+      return QUESTIONS.filter((q) => q.id >= startPoint).map((q) => q.id);
+    }
+
+    function getRecord(id) {
+      if (!state.records[id]) {
+        state.records[id] = {
+          mastered: false,
+          firstTryCorrect: null,
+          attempts: 0,
+          requeuedCount: 0
+        };
+      }
+      return state.records[id];
+    }
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (err) {
+        console.warn("Storage unavailable:", err);
+      }
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return false;
+        const parsed = JSON.parse(raw);
+        if (!parsed || typeof parsed !== "object") return false;
+
+        const validStart = JUMP_POINTS.includes(parsed.startPoint) ? parsed.startPoint : 1;
+        const validRecords = parsed.records && typeof parsed.records === "object" ? parsed.records : {};
+        const activeIds = getActiveIds(validStart);
+
+        let validQueue = Array.isArray(parsed.queue)
+          ? parsed.queue.filter((id) => activeIds.includes(id) && !(validRecords[id] && validRecords[id].mastered))
+          : [];
+
+        const unmasteredIds = activeIds.filter((id) => !(validRecords[id] && validRecords[id].mastered));
+        for (const id of unmasteredIds) {
+          if (!validQueue.includes(id)) {
+            validQueue.push(id);
+          }
+        }
+
+        state = {
+          startPoint: validStart,
+          queue: validQueue,
+          records: validRecords,
+          streak: Number.isFinite(parsed.streak) ? parsed.streak : 0,
+          bestStreak: Number.isFinite(parsed.bestStreak) ? parsed.bestStreak : 0
+        };
+        return true;
+      } catch (err) {
+        console.warn("Failed to parse saved state:", err);
+        return false;
+      }
+    }
+
+    function clearAutoAdvanceTimer() {
+      if (currentTurn.autoAdvanceTimer !== null) {
+        clearTimeout(currentTurn.autoAdvanceTimer);
+        currentTurn.autoAdvanceTimer = null;
+      }
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#039;");
+    }
+
+    function renderJumpBar() {
+      const labelHtml = `<span class="mono text-[10px] font-extrabold uppercase text-zinc-600 shrink-0 mr-0.5">Jump:</span>`;
+      const buttonsHtml = JUMP_POINTS.map((pt) => {
+        const isActive = state.startPoint === pt;
+        const activeClasses = isActive
+          ? "bg-[#111111] text-white"
+          : "bg-white hover:bg-[#fef9c3] text-[#111111]";
+        return `
+          <button
+            type="button"
+            data-jump="${pt}"
+            class="brutal-btn mono px-2 py-0.5 text-[11px] shrink-0 ${activeClasses}"
+            title="Start from Q${pt} and hide Q1–Q${pt - 1}"
+          >
+            ${pt}
+          </button>
+        `;
+      }).join("");
+
+      els.jumpBar.innerHTML = labelHtml + buttonsHtml;
+    }
+
+    function renderHUD() {
+      const activeIds = getActiveIds(state.startPoint);
+      const totalActive = activeIds.length;
+      const masteredCount = activeIds.filter((id) => getRecord(id).mastered).length;
+
+      els.liveStatusLine.textContent = `Mastered ${masteredCount} out of ${totalActive} questions`;
+    }
+
+    function renderQuestion() {
+      clearAutoAdvanceTimer();
+      currentTurn = {
+        answered: false,
+        outcome: null,
+        selectedIndex: null,
+        autoAdvanceTimer: null
+      };
+
+      renderJumpBar();
+      renderHUD();
+
+      els.btnNext.disabled = true;
+
+      if (state.queue.length === 0) {
+        els.btnSkip.disabled = true;
+        els.quizCard.classList.add("hidden");
+        els.actionBar.classList.add("hidden");
+        els.completeCard.classList.remove("hidden");
+        return;
+      }
+
+      els.btnSkip.disabled = false;
+      els.quizCard.classList.remove("hidden");
+      els.actionBar.classList.remove("hidden");
+      els.completeCard.classList.add("hidden");
+
+      const currentId = state.queue[0];
+      const question = QUESTION_MAP.get(currentId);
+
+      els.qNumberBadge.textContent = `Q${question.id}`;
+      els.qExamTag.textContent = question.tag ? question.tag.split("|")[0].trim() : "";
+      els.qPrompt.textContent = question.prompt;
+
+      renderOptions(question);
+    }
+
+    function renderOptions(question) {
+      els.optionsList.innerHTML = question.options
+        .map((optText, idx) => {
+          let stateClass = "";
+          let statusIcon = "";
+
+          if (currentTurn.answered) {
+            stateClass += " locked ";
+            if (idx === question.correctIndex) {
+              stateClass += " opt-correct ";
+              statusIcon = `<span class="mono text-[11px] font-black uppercase px-1.5 py-0.5 rounded bg-black/25 shrink-0">✓ Right</span>`;
+            } else if (idx === currentTurn.selectedIndex && currentTurn.outcome === "wrong") {
+              stateClass += " opt-wrong ";
+              statusIcon = `<span class="mono text-[11px] font-black uppercase px-1.5 py-0.5 rounded bg-black/25 shrink-0">✕ Wrong</span>`;
+            } else {
+              stateClass += " opt-neutral ";
+            }
+          }
+
+          return `
+            <button
+              type="button"
+              data-opt-index="${idx}"
+              ${currentTurn.answered ? "disabled" : ""}
+              class="option-card px-2.5 py-1.5 flex items-center justify-between gap-2 ${stateClass}"
+            >
+              <div class="flex items-center gap-2 min-w-0">
+                <span class="option-badge" style="min-width: 22px; height: 22px; font-size: 0.72rem; border-radius: 5px;">${OPTION_LETTERS[idx]}</span>
+                <span class="text-xs sm:text-[13px] font-bold leading-snug break-words">${escapeHtml(optText)}</span>
+              </div>
+              ${statusIcon}
+            </button>
+          `;
+        })
+        .join("");
+    }
+
+    function requeueCurrentQuestion(currentId) {
+      const rec = getRecord(currentId);
+      rec.requeuedCount += 1;
+
+      const remainingQueue = state.queue.slice(1);
+      const insertPos = Math.min(7, remainingQueue.length);
+      remainingQueue.splice(insertPos, 0, currentId);
+      state.queue = remainingQueue;
+    }
+
+    function handleOptionSelect(selectedIndex) {
+      if (currentTurn.answered || state.queue.length === 0) return;
+
+      const currentId = state.queue[0];
+      const question = QUESTION_MAP.get(currentId);
+      const rec = getRecord(currentId);
+      const isCorrect = selectedIndex === question.correctIndex;
+
+      if (rec.attempts === 0) {
+        rec.firstTryCorrect = isCorrect;
+      }
+      rec.attempts += 1;
+
+      currentTurn.answered = true;
+      currentTurn.selectedIndex = selectedIndex;
+      currentTurn.outcome = isCorrect ? "correct" : "wrong";
+
+      els.btnSkip.disabled = true;
+      els.btnNext.disabled = false;
+
+      if (isCorrect) {
+        rec.mastered = true;
+        state.streak += 1;
+        if (state.streak > state.bestStreak) {
+          state.bestStreak = state.streak;
+        }
+        state.queue.shift();
+        saveState();
+
+        renderOptions(question);
+        renderHUD();
+
+        currentTurn.autoAdvanceTimer = setTimeout(() => {
+          renderQuestion();
+        }, 1200);
+      } else {
+        state.streak = 0;
+        requeueCurrentQuestion(currentId);
+        saveState();
+
+        renderOptions(question);
+        renderHUD();
+      }
+    }
+
+    function handleSkip() {
+      if (currentTurn.answered || state.queue.length === 0) return;
+
+      const currentId = state.queue[0];
+      const question = QUESTION_MAP.get(currentId);
+      const rec = getRecord(currentId);
+
+      if (rec.attempts === 0) {
+        rec.firstTryCorrect = false;
+      }
+      rec.attempts += 1;
+      state.streak = 0;
+
+      currentTurn.answered = true;
+      currentTurn.selectedIndex = null;
+      currentTurn.outcome = "skipped";
+
+      els.btnSkip.disabled = true;
+      els.btnNext.disabled = false;
+
+      requeueCurrentQuestion(currentId);
+      saveState();
+
+      renderOptions(question);
+      renderHUD();
+    }
+
+    function handleNext() {
+      if (!currentTurn.answered) return;
+      clearAutoAdvanceTimer();
+      renderQuestion();
+    }
+
+    function handleJump(newStartPoint) {
+      clearAutoAdvanceTimer();
+      state.startPoint = newStartPoint;
+
+      const activeIds = getActiveIds(newStartPoint);
+      state.queue = activeIds.filter((id) => !getRecord(id).mastered);
+
+      saveState();
+      renderQuestion();
+    }
+
+    function resetRange(startPointToReset) {
+      clearAutoAdvanceTimer();
+      const idsToReset = getActiveIds(startPointToReset);
+      for (const id of idsToReset) {
+        delete state.records[id];
+      }
+      state.startPoint = startPointToReset;
+      state.queue = [...idsToReset];
+      state.streak = 0;
+      saveState();
+      renderQuestion();
+    }
+
+    function resetAllProgress() {
+      clearAutoAdvanceTimer();
+      state = {
+        startPoint: 1,
+        queue: QUESTIONS.map((q) => q.id),
+        records: {},
+        streak: 0,
+        bestStreak: 0
+      };
+      saveState();
+      renderQuestion();
+    }
+
+    els.optionsList.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-opt-index]");
+      if (!btn || currentTurn.answered) return;
+      const idx = Number(btn.getAttribute("data-opt-index"));
+      if (Number.isInteger(idx)) {
+        handleOptionSelect(idx);
+      }
+    });
+
+    els.jumpBar.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-jump]");
+      if (!btn) return;
+      const pt = Number(btn.getAttribute("data-jump"));
+      if (JUMP_POINTS.includes(pt)) {
+        handleJump(pt);
+      }
+    });
+
+    els.btnSkip.addEventListener("click", handleSkip);
+    els.btnNext.addEventListener("click", handleNext);
+
+    els.btnResetOpen.addEventListener("click", () => {
+      els.resetModal.classList.remove("hidden");
+    });
+
+    els.btnResetCancel.addEventListener("click", () => {
+      els.resetModal.classList.add("hidden");
+    });
+
+    els.resetModal.addEventListener("click", (e) => {
+      if (e.target === els.resetModal) {
+        els.resetModal.classList.add("hidden");
+      }
+    });
+
+    els.btnResetConfirm.addEventListener("click", () => {
+      els.resetModal.classList.add("hidden");
+      resetAllProgress();
+    });
+
+    els.btnCompleteRestartRange.addEventListener("click", () => {
+      resetRange(state.startPoint);
+    });
+
+    els.btnCompleteAll.addEventListener("click", () => {
+      resetAllProgress();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (!els.resetModal.classList.contains("hidden")) {
+        if (e.key === "Escape") els.resetModal.classList.add("hidden");
+        return;
+      }
+
+      if (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA") return;
+
+      const key = e.key.toLowerCase();
+      if (!currentTurn.answered) {
+        if (key === "1" || key === "a") handleOptionSelect(0);
+        else if (key === "2" || key === "b") handleOptionSelect(1);
+        else if (key === "3" || key === "c") handleOptionSelect(2);
+        else if (key === "4" || key === "d") handleOptionSelect(3);
+        else if (key === "s") handleSkip();
+      } else {
+        if (e.key === "Enter") {
+          e.preventDefault();
+          handleNext();
+        }
+      }
+    });
+
+    loadState();
+    renderQuestion();
+  </script>
+</body>
+</html>

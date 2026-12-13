@@ -1,0 +1,1302 @@
+[
+  {
+    "question": "Which of the following is NOT a component of the CIA Triad?",
+    "options": [
+      "Confidentiality",
+      "Integrity",
+      "Availability",
+      "Authentication"
+    ],
+    "answer": "Authentication",
+    "hint": "The three components focus on protecting information and ensuring access.",
+    "description": "The CIA Triad consists of Confidentiality, Integrity and Availability. Authentication verifies the identity of a user.",
+    "level": "easy"
+  },
+  {
+    "question": "Which security principle ensures that information is accessible to authorized users whenever required?",
+    "options": [
+      "Confidentiality",
+      "Integrity",
+      "Availability",
+      "Non-Repudiation"
+    ],
+    "answer": "Availability",
+    "hint": "Think about preventing service interruptions.",
+    "description": "Availability ensures that systems and information remain accessible to authorized users when needed.",
+    "level": "easy"
+  },
+  {
+    "question": "In the AAA security framework, what does the second A represent?",
+    "options": [
+      "Authentication",
+      "Authorization",
+      "Accounting",
+      "Availability"
+    ],
+    "answer": "Authorization",
+    "hint": "It determines what an authenticated user is allowed to access.",
+    "description": "AAA stands for Authentication, Authorization and Accounting. Authorization determines user permissions.",
+    "level": "medium"
+  },
+  {
+    "question": "Which security property prevents a sender from denying that they sent a digitally signed message?",
+    "options": [
+      "Confidentiality",
+      "Availability",
+      "Non-Repudiation",
+      "Authorization"
+    ],
+    "answer": "Non-Repudiation",
+    "hint": "It provides evidence of the origin of a message.",
+    "description": "Digital signatures can provide non-repudiation by allowing the sender's signature to be verified using their public key.",
+    "level": "medium"
+  },
+  {
+    "question": "Which type of malware can replicate itself and spread to other computers without attaching itself to a host file?",
+    "options": [
+      "Virus",
+      "Worm",
+      "Trojan Horse",
+      "Spyware"
+    ],
+    "answer": "Worm",
+    "hint": "It can spread independently across networks.",
+    "description": "A worm is self-replicating malware that can spread independently, often through computer networks.",
+    "level": "medium"
+  },
+  {
+    "question": "Which malware appears to be legitimate software but secretly performs malicious activities?",
+    "options": [
+      "Worm",
+      "Rootkit",
+      "Trojan Horse",
+      "Adware"
+    ],
+    "answer": "Trojan Horse",
+    "hint": "Its name comes from the famous Greek story.",
+    "description": "A Trojan Horse disguises itself as legitimate software to trick users into executing it. [Combined Bank Senior Officer (IT), 2026]",
+    "level": "medium"
+  },
+  {
+    "question": "Which type of malware is primarily designed to secretly monitor a user's activities and collect information?",
+    "options": [
+      "Spyware",
+      "Worm",
+      "Boot Sector Virus",
+      "Ransomware"
+    ],
+    "answer": "Spyware",
+    "hint": "It secretly watches user activities.",
+    "description": "Spyware collects information about users, such as browsing activity and sensitive data, without their knowledge.",
+    "level": "easy"
+  },
+  {
+    "question": "Which malware can hide its presence by modifying or intercepting normal operating system functions?",
+    "options": [
+      "Adware",
+      "Rootkit",
+      "Worm",
+      "Logic Bomb"
+    ],
+    "answer": "Rootkit",
+    "hint": "It is associated with stealth and privileged access.",
+    "description": "A rootkit is designed to conceal malicious activities and maintain unauthorized access to a system.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the primary characteristic of ransomware?",
+    "options": [
+      "Displays unwanted advertisements",
+      "Encrypts files for ransom",
+      "Replicates through networks",
+      "Records keyboard input"
+    ],
+    "answer": "Encrypts files for ransom",
+    "hint": "It makes data inaccessible and demands payment.",
+    "description": "Ransomware encrypts files or locks users out of systems and demands a ransom. [Bangladesh Bank AD, 2026]",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following is the most appropriate preventive measure against ransomware?",
+    "options": [
+      "Regular offline backups",
+      "Disabling system updates",
+      "Sharing administrator passwords",
+      "Ignoring security warnings"
+    ],
+    "answer": "Regular offline backups",
+    "hint": "Think about recovering data without paying attackers.",
+    "description": "Regular offline or otherwise isolated backups help organizations recover data after ransomware incidents.",
+    "level": "medium"
+  },
+  {
+    "question": "A symmetric encryption algorithm uses a key of 8 bits. How many possible keys are available?",
+    "options": [
+      "64",
+      "128",
+      "256",
+      "512"
+    ],
+    "answer": "256",
+    "hint": "The number of possible keys is 2 raised to the number of bits.",
+    "description": "Keyspace = 2^n = 2^8 = 256 possible keys.",
+    "level": "medium"
+  },
+  {
+    "question": "Using a Caesar cipher with a shift of 3, what is the encrypted form of CAT?",
+    "options": [
+      "FDW",
+      "DBU",
+      "GDX",
+      "EDV"
+    ],
+    "answer": "FDW",
+    "hint": "Move each letter three positions forward in the alphabet.",
+    "description": "C becomes F, A becomes D and T becomes W. Therefore, CAT becomes FDW.",
+    "level": "medium"
+  },
+  {
+    "question": "A system has an availability of 99.9%. Approximately how much downtime can it have in a 365-day year?",
+    "options": [
+      "8.76 hours",
+      "17.52 hours",
+      "24 hours",
+      "36.5 hours"
+    ],
+    "answer": "8.76 hours",
+    "hint": "Downtime = (1 - Availability) × Total time.",
+    "description": "Downtime = 0.001 × 365 × 24 = 8.76 hours per year.",
+    "level": "hard"
+  },
+  {
+    "question": "A numeric password contains exactly 8 digits. If each digit can be 0–9 and repetition is allowed, how many possible passwords exist?",
+    "options": [
+      "10,000",
+      "100,000",
+      "10,000,000",
+      "100,000,000"
+    ],
+    "answer": "100,000,000",
+    "hint": "Each of the 8 positions has 10 possible choices.",
+    "description": "Total combinations = 10^8 = 100,000,000. This assumes leading zeros are allowed.",
+    "level": "medium"
+  },
+  {
+    "question": "Which encryption technique uses the same secret key for both encryption and decryption?",
+    "options": [
+      "Symmetric Encryption",
+      "Asymmetric Encryption",
+      "Hashing",
+      "Digital Signature"
+    ],
+    "answer": "Symmetric Encryption",
+    "hint": "Both communicating parties share a common secret key.",
+    "description": "Symmetric encryption uses the same secret key for encryption and decryption. AES is a common example.",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following is an asymmetric encryption algorithm?",
+    "options": [
+      "AES",
+      "DES",
+      "RSA",
+      "3DES"
+    ],
+    "answer": "RSA",
+    "hint": "It uses a public key and a private key.",
+    "description": "RSA is an asymmetric cryptographic algorithm. AES, DES and 3DES are symmetric algorithms.",
+    "level": "medium"
+  },
+  {
+    "question": "Which attack attempts to discover an encryption key by systematically trying possible keys?",
+    "options": [
+      "Phishing Attack",
+      "Brute-Force Attack",
+      "Replay Attack",
+      "Spoofing Attack"
+    ],
+    "answer": "Brute-Force Attack",
+    "hint": "The attacker tries many possible combinations.",
+    "description": "A brute-force attack attempts possible keys or passwords until the correct one is found.",
+    "level": "medium"
+  },
+  {
+    "question": "Which attack involves an attacker secretly intercepting and potentially altering communication between two parties?",
+    "options": [
+      "Man-in-the-Middle",
+      "Denial-of-Service",
+      "Brute-Force",
+      "Dictionary Attack"
+    ],
+    "answer": "Man-in-the-Middle",
+    "hint": "The attacker positions themselves between two communicating parties.",
+    "description": "A Man-in-the-Middle (MITM) attack intercepts communication and may modify messages. Proper TLS certificate validation helps prevent it.",
+    "level": "medium"
+  },
+  {
+    "question": "Which technology is commonly used to secure data transmitted over the internet?",
+    "options": [
+      "TLS",
+      "FTP",
+      "Telnet",
+      "HTTP"
+    ],
+    "answer": "TLS",
+    "hint": "It provides encryption and authentication for secure communication.",
+    "description": "Transport Layer Security (TLS) protects data transmitted between communicating applications. A related previous-year question asked about securing emails in transit. [BB AD ICT, 2025]",
+    "level": "medium"
+  },
+  {
+    "question": "Which algorithm is commonly associated with generating digital signatures?",
+    "options": [
+      "AES",
+      "RSA",
+      "DES",
+      "MD5"
+    ],
+    "answer": "RSA",
+    "hint": "It is an asymmetric cryptographic algorithm.",
+    "description": "RSA can generate and verify digital signatures using a private-public key pair. This was asked in BB AD ICT 2025.",
+    "level": "medium"
+  },
+  {
+    "question": "Which password attack systematically tries every possible password combination until the correct one is found?",
+    "options": [
+      "Dictionary Attack",
+      "Brute Force Attack",
+      "Rainbow Table Attack",
+      "Phishing Attack"
+    ],
+    "answer": "Brute Force Attack",
+    "hint": "It attempts all possible combinations rather than relying on a predefined word list.",
+    "description": "A Brute Force Attack systematically tries possible password combinations until the correct password is discovered.",
+    "level": "easy"
+  },
+  {
+    "question": "Which password attack uses a predefined list of commonly used passwords and words?",
+    "options": [
+      "Brute Force Attack",
+      "Dictionary Attack",
+      "Rainbow Table Attack",
+      "SQL Injection"
+    ],
+    "answer": "Dictionary Attack",
+    "hint": "It relies on a collection of likely passwords.",
+    "description": "A Dictionary Attack attempts passwords from a predefined list of common words, phrases and password combinations.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the primary purpose of a Rainbow Table in password attacks?",
+    "options": [
+      "Store encrypted network traffic",
+      "Precompute password hash values",
+      "Generate digital signatures",
+      "Encrypt database connections"
+    ],
+    "answer": "Precompute password hash values",
+    "hint": "It is associated with password hashes and lookup tables.",
+    "description": "A Rainbow Table stores precomputed hash-chain information that can help recover passwords from certain unsalted password hashes.",
+    "level": "hard"
+  },
+  {
+    "question": "Which security technique makes Rainbow Table attacks significantly less effective?",
+    "options": [
+      "Using a unique salt",
+      "Using shorter passwords",
+      "Disabling encryption",
+      "Sharing passwords"
+    ],
+    "answer": "Using a unique salt",
+    "hint": "A random value is added to each password before hashing.",
+    "description": "A unique random salt for each password makes precomputed Rainbow Tables impractical to reuse against the resulting hashes.",
+    "level": "medium"
+  },
+  {
+    "question": "Which password attack attempts commonly used password combinations instead of every possible combination?",
+    "options": [
+      "Dictionary Attack",
+      "Brute Force Attack",
+      "SQL Injection",
+      "Cross-Site Scripting"
+    ],
+    "answer": "Dictionary Attack",
+    "hint": "It uses likely words and passwords.",
+    "description": "Dictionary attacks use a list of likely passwords, whereas brute-force attacks systematically try possible combinations.",
+    "level": "medium"
+  },
+  {
+    "question": "A password contains 4 digits, and each digit can be 0–9. If repetition is allowed, how many possible passwords exist?",
+    "options": [
+      "100",
+      "1,000",
+      "10,000",
+      "100,000"
+    ],
+    "answer": "10,000",
+    "hint": "Each position has 10 possible choices.",
+    "description": "Total combinations = 10 × 10 × 10 × 10 = 10^4 = 10,000.",
+    "level": "easy"
+  },
+  {
+    "question": "A password consists of 6 lowercase English letters. If repetition is allowed, how many possible combinations exist?",
+    "options": [
+      "26^4",
+      "26^5",
+      "26^6",
+      "6^26"
+    ],
+    "answer": "26^6",
+    "hint": "Each of the six positions has 26 possible letters.",
+    "description": "Total combinations = 26^6 = 308,915,776.",
+    "level": "medium"
+  },
+  {
+    "question": "A system allows 5 password attempts per minute. How many attempts can be made in 2 hours if there is no additional restriction?",
+    "options": [
+      "300",
+      "500",
+      "600",
+      "1,200"
+    ],
+    "answer": "600",
+    "hint": "Convert hours into minutes before multiplying.",
+    "description": "Total attempts = 5 × 2 × 60 = 600 attempts.",
+    "level": "medium"
+  },
+  {
+    "question": "Which web attack involves inserting malicious SQL statements into application input fields to manipulate a database?",
+    "options": [
+      "Cross-Site Scripting",
+      "SQL Injection",
+      "CSRF",
+      "Session Hijacking"
+    ],
+    "answer": "SQL Injection",
+    "hint": "It targets database queries.",
+    "description": "SQL Injection exploits improperly handled user input to manipulate SQL queries and potentially access or modify database information.",
+    "level": "easy"
+  },
+  {
+    "question": "Which technique is the most effective primary defense against SQL Injection?",
+    "options": [
+      "Parameterized Queries",
+      "Longer Session Time",
+      "Disabling HTTPS",
+      "Using Client-Side Validation Only"
+    ],
+    "answer": "Parameterized Queries",
+    "hint": "It separates SQL commands from user-supplied data.",
+    "description": "Parameterized queries, also called prepared statements, prevent user input from being interpreted as SQL commands.",
+    "level": "medium"
+  },
+  {
+    "question": "What does XSS stand for in web security?",
+    "options": [
+      "Cross-Site Scripting",
+      "Cross-System Security",
+      "External Server Spoofing",
+      "Extended Session Security"
+    ],
+    "answer": "Cross-Site Scripting",
+    "hint": "It involves injecting malicious scripts into web pages.",
+    "description": "XSS stands for Cross-Site Scripting. It allows malicious scripts to execute in another user's browser through a vulnerable website.",
+    "level": "easy"
+  },
+  {
+    "question": "Which type of XSS attack involves malicious scripts being permanently stored on a vulnerable website's server?",
+    "options": [
+      "Reflected XSS",
+      "Stored XSS",
+      "DOM-based XSS",
+      "CSRF"
+    ],
+    "answer": "Stored XSS",
+    "hint": "The malicious script remains stored and can affect multiple visitors.",
+    "description": "Stored XSS occurs when malicious input is saved by an application and later served to other users without proper handling.",
+    "level": "medium"
+  },
+  {
+    "question": "Which web attack tricks an authenticated user into unknowingly performing an unwanted action on a website?",
+    "options": [
+      "SQL Injection",
+      "CSRF",
+      "Brute Force",
+      "Rainbow Table"
+    ],
+    "answer": "CSRF",
+    "hint": "It exploits a user's existing authenticated session.",
+    "description": "Cross-Site Request Forgery (CSRF) tricks a browser into sending an unwanted request to a website where the user is authenticated.",
+    "level": "medium"
+  },
+  {
+    "question": "Which security mechanism is commonly used to defend against CSRF attacks?",
+    "options": [
+      "Anti-CSRF Tokens",
+      "Password Hashing",
+      "Database Indexing",
+      "File Compression"
+    ],
+    "answer": "Anti-CSRF Tokens",
+    "hint": "A unique value is validated with sensitive requests.",
+    "description": "Anti-CSRF tokens help verify that sensitive requests originate from the legitimate application interface rather than a forged cross-site request.",
+    "level": "medium"
+  },
+  {
+    "question": "Which statement correctly distinguishes SQL Injection from Cross-Site Scripting?",
+    "options": [
+      "SQL Injection targets databases; XSS targets browsers",
+      "SQL Injection targets browsers; XSS targets databases",
+      "Both exclusively target network routers",
+      "Both are password-cracking techniques"
+    ],
+    "answer": "SQL Injection targets databases; XSS targets browsers",
+    "hint": "Consider where the injected content is executed.",
+    "description": "SQL Injection manipulates database queries, whereas XSS causes malicious scripts to execute in users' browsers.",
+    "level": "medium"
+  },
+  {
+    "question": "A password hashing system processes 1,000 password hashes per second. How many hashes can it process in 5 minutes?",
+    "options": [
+      "30,000",
+      "100,000",
+      "300,000",
+      "500,000"
+    ],
+    "answer": "300,000",
+    "hint": "Convert 5 minutes into seconds and multiply by the processing rate.",
+    "description": "Total hashes = 1,000 × 5 × 60 = 300,000 hashes.",
+    "level": "medium"
+  },
+  {
+    "question": "Which password storage algorithm is specifically designed to resist brute-force attacks through configurable computational and memory costs?",
+    "options": [
+      "MD5",
+      "SHA-1",
+      "Argon2",
+      "Base64"
+    ],
+    "answer": "Argon2",
+    "hint": "It is a modern password-hashing algorithm.",
+    "description": "Argon2 is a password-hashing algorithm designed to resist brute-force attacks by requiring configurable computational and memory resources.",
+    "level": "hard"
+  },
+  {
+    "question": "Which of the following is a major characteristic of Reflected XSS?",
+    "options": [
+      "The malicious script is returned in a response",
+      "The script is permanently stored in a database",
+      "It only modifies database tables",
+      "It requires physical access"
+    ],
+    "answer": "The malicious script is returned in a response",
+    "hint": "The injected content is reflected immediately by the web application.",
+    "description": "Reflected XSS occurs when an application includes untrusted input in its immediate response without proper output encoding.",
+    "level": "hard"
+  },
+  {
+    "question": "Which measure helps prevent brute-force password attacks?",
+    "options": [
+      "Account Lockout and Rate Limiting",
+      "Disabling Login Monitoring",
+      "Using Default Passwords",
+      "Removing Authentication"
+    ],
+    "answer": "Account Lockout and Rate Limiting",
+    "hint": "It restricts repeated login attempts.",
+    "description": "Rate limiting and carefully designed account lockout controls reduce the effectiveness of repeated password-guessing attempts.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following correctly matches the attack with its primary target?",
+    "options": [
+      "SQL Injection — Database",
+      "XSS — Network Router",
+      "CSRF — Password Hash",
+      "Rainbow Table — Web Browser"
+    ],
+    "answer": "SQL Injection — Database",
+    "hint": "Identify the system component each attack primarily exploits.",
+    "description": "SQL Injection targets database queries. XSS targets browser-side script execution, CSRF abuses authenticated browser sessions, and Rainbow Tables target password hashes.",
+    "level": "medium"
+  },
+  {
+    "question": "Which password attack systematically tries every possible password combination until the correct one is found?",
+    "options": [
+      "Dictionary Attack",
+      "Brute Force Attack",
+      "Rainbow Table Attack",
+      "Phishing Attack"
+    ],
+    "answer": "Brute Force Attack",
+    "hint": "It attempts all possible combinations rather than relying on a predefined word list.",
+    "description": "A Brute Force Attack systematically tries possible password combinations until the correct password is discovered.",
+    "level": "easy"
+  },
+  {
+    "question": "Which password attack uses a predefined list of commonly used passwords and words?",
+    "options": [
+      "Brute Force Attack",
+      "Dictionary Attack",
+      "Rainbow Table Attack",
+      "SQL Injection"
+    ],
+    "answer": "Dictionary Attack",
+    "hint": "It relies on a collection of likely passwords.",
+    "description": "A Dictionary Attack attempts passwords from a predefined list of common words, phrases and password combinations.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the primary purpose of a Rainbow Table in password attacks?",
+    "options": [
+      "Store encrypted network traffic",
+      "Precompute password hash values",
+      "Generate digital signatures",
+      "Encrypt database connections"
+    ],
+    "answer": "Precompute password hash values",
+    "hint": "It is associated with password hashes and lookup tables.",
+    "description": "A Rainbow Table stores precomputed hash-chain information that can help recover passwords from certain unsalted password hashes.",
+    "level": "hard"
+  },
+  {
+    "question": "Which security technique makes Rainbow Table attacks significantly less effective?",
+    "options": [
+      "Using a unique salt",
+      "Using shorter passwords",
+      "Disabling encryption",
+      "Sharing passwords"
+    ],
+    "answer": "Using a unique salt",
+    "hint": "A random value is added to each password before hashing.",
+    "description": "A unique random salt for each password makes precomputed Rainbow Tables impractical to reuse against the resulting hashes.",
+    "level": "medium"
+  },
+  {
+    "question": "Which password attack attempts commonly used password combinations instead of every possible combination?",
+    "options": [
+      "Dictionary Attack",
+      "Brute Force Attack",
+      "SQL Injection",
+      "Cross-Site Scripting"
+    ],
+    "answer": "Dictionary Attack",
+    "hint": "It uses likely words and passwords.",
+    "description": "Dictionary attacks use a list of likely passwords, whereas brute-force attacks systematically try possible combinations.",
+    "level": "medium"
+  },
+  {
+    "question": "A password contains 4 digits, and each digit can be 0–9. If repetition is allowed, how many possible passwords exist?",
+    "options": [
+      "100",
+      "1,000",
+      "10,000",
+      "100,000"
+    ],
+    "answer": "10,000",
+    "hint": "Each position has 10 possible choices.",
+    "description": "Total combinations = 10 × 10 × 10 × 10 = 10^4 = 10,000.",
+    "level": "easy"
+  },
+  {
+    "question": "A password consists of 6 lowercase English letters. If repetition is allowed, how many possible combinations exist?",
+    "options": [
+      "26^4",
+      "26^5",
+      "26^6",
+      "6^26"
+    ],
+    "answer": "26^6",
+    "hint": "Each of the six positions has 26 possible letters.",
+    "description": "Total combinations = 26^6 = 308,915,776.",
+    "level": "medium"
+  },
+  {
+    "question": "A system allows 5 password attempts per minute. How many attempts can be made in 2 hours if there is no additional restriction?",
+    "options": [
+      "300",
+      "500",
+      "600",
+      "1,200"
+    ],
+    "answer": "600",
+    "hint": "Convert hours into minutes before multiplying.",
+    "description": "Total attempts = 5 × 2 × 60 = 600 attempts.",
+    "level": "medium"
+  },
+  {
+    "question": "Which web attack involves inserting malicious SQL statements into application input fields to manipulate a database?",
+    "options": [
+      "Cross-Site Scripting",
+      "SQL Injection",
+      "CSRF",
+      "Session Hijacking"
+    ],
+    "answer": "SQL Injection",
+    "hint": "It targets database queries.",
+    "description": "SQL Injection exploits improperly handled user input to manipulate SQL queries and potentially access or modify database information.",
+    "level": "easy"
+  },
+  {
+    "question": "Which technique is the most effective primary defense against SQL Injection?",
+    "options": [
+      "Parameterized Queries",
+      "Longer Session Time",
+      "Disabling HTTPS",
+      "Using Client-Side Validation Only"
+    ],
+    "answer": "Parameterized Queries",
+    "hint": "It separates SQL commands from user-supplied data.",
+    "description": "Parameterized queries, also called prepared statements, prevent user input from being interpreted as SQL commands.",
+    "level": "medium"
+  },
+  {
+    "question": "What does XSS stand for in web security?",
+    "options": [
+      "Cross-Site Scripting",
+      "Cross-System Security",
+      "External Server Spoofing",
+      "Extended Session Security"
+    ],
+    "answer": "Cross-Site Scripting",
+    "hint": "It involves injecting malicious scripts into web pages.",
+    "description": "XSS stands for Cross-Site Scripting. It allows malicious scripts to execute in another user's browser through a vulnerable website.",
+    "level": "easy"
+  },
+  {
+    "question": "Which type of XSS attack involves malicious scripts being permanently stored on a vulnerable website's server?",
+    "options": [
+      "Reflected XSS",
+      "Stored XSS",
+      "DOM-based XSS",
+      "CSRF"
+    ],
+    "answer": "Stored XSS",
+    "hint": "The malicious script remains stored and can affect multiple visitors.",
+    "description": "Stored XSS occurs when malicious input is saved by an application and later served to other users without proper handling.",
+    "level": "medium"
+  },
+  {
+    "question": "Which web attack tricks an authenticated user into unknowingly performing an unwanted action on a website?",
+    "options": [
+      "SQL Injection",
+      "CSRF",
+      "Brute Force",
+      "Rainbow Table"
+    ],
+    "answer": "CSRF",
+    "hint": "It exploits a user's existing authenticated session.",
+    "description": "Cross-Site Request Forgery (CSRF) tricks a browser into sending an unwanted request to a website where the user is authenticated.",
+    "level": "medium"
+  },
+  {
+    "question": "Which security mechanism is commonly used to defend against CSRF attacks?",
+    "options": [
+      "Anti-CSRF Tokens",
+      "Password Hashing",
+      "Database Indexing",
+      "File Compression"
+    ],
+    "answer": "Anti-CSRF Tokens",
+    "hint": "A unique value is validated with sensitive requests.",
+    "description": "Anti-CSRF tokens help verify that sensitive requests originate from the legitimate application interface rather than a forged cross-site request.",
+    "level": "medium"
+  },
+  {
+    "question": "Which statement correctly distinguishes SQL Injection from Cross-Site Scripting?",
+    "options": [
+      "SQL Injection targets databases; XSS targets browsers",
+      "SQL Injection targets browsers; XSS targets databases",
+      "Both exclusively target network routers",
+      "Both are password-cracking techniques"
+    ],
+    "answer": "SQL Injection targets databases; XSS targets browsers",
+    "hint": "Consider where the injected content is executed.",
+    "description": "SQL Injection manipulates database queries, whereas XSS causes malicious scripts to execute in users' browsers.",
+    "level": "medium"
+  },
+  {
+    "question": "A password hashing system processes 1,000 password hashes per second. How many hashes can it process in 5 minutes?",
+    "options": [
+      "30,000",
+      "100,000",
+      "300,000",
+      "500,000"
+    ],
+    "answer": "300,000",
+    "hint": "Convert 5 minutes into seconds and multiply by the processing rate.",
+    "description": "Total hashes = 1,000 × 5 × 60 = 300,000 hashes.",
+    "level": "medium"
+  },
+  {
+    "question": "Which password storage algorithm is specifically designed to resist brute-force attacks through configurable computational and memory costs?",
+    "options": [
+      "MD5",
+      "SHA-1",
+      "Argon2",
+      "Base64"
+    ],
+    "answer": "Argon2",
+    "hint": "It is a modern password-hashing algorithm.",
+    "description": "Argon2 is a password-hashing algorithm designed to resist brute-force attacks by requiring configurable computational and memory resources.",
+    "level": "hard"
+  },
+  {
+    "question": "Which of the following is a major characteristic of Reflected XSS?",
+    "options": [
+      "The malicious script is returned in a response",
+      "The script is permanently stored in a database",
+      "It only modifies database tables",
+      "It requires physical access"
+    ],
+    "answer": "The malicious script is returned in a response",
+    "hint": "The injected content is reflected immediately by the web application.",
+    "description": "Reflected XSS occurs when an application includes untrusted input in its immediate response without proper output encoding.",
+    "level": "hard"
+  },
+  {
+    "question": "Which measure helps prevent brute-force password attacks?",
+    "options": [
+      "Account Lockout and Rate Limiting",
+      "Disabling Login Monitoring",
+      "Using Default Passwords",
+      "Removing Authentication"
+    ],
+    "answer": "Account Lockout and Rate Limiting",
+    "hint": "It restricts repeated login attempts.",
+    "description": "Rate limiting and carefully designed account lockout controls reduce the effectiveness of repeated password-guessing attempts.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following correctly matches the attack with its primary target?",
+    "options": [
+      "SQL Injection — Database",
+      "XSS — Network Router",
+      "CSRF — Password Hash",
+      "Rainbow Table — Web Browser"
+    ],
+    "answer": "SQL Injection — Database",
+    "hint": "Identify the system component each attack primarily exploits.",
+    "description": "SQL Injection targets database queries. XSS targets browser-side script execution, CSRF abuses authenticated browser sessions, and Rainbow Tables target password hashes.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following best describes Social Engineering in cybersecurity?",
+    "options": [
+      "Manipulating people to reveal sensitive information",
+      "Damaging computer hardware physically",
+      "Increasing network bandwidth",
+      "Encrypting database records"
+    ],
+    "answer": "Manipulating people to reveal sensitive information",
+    "hint": "It targets human psychology rather than technical vulnerabilities.",
+    "description": "Social Engineering uses psychological manipulation to trick individuals into revealing confidential information or performing unsafe actions.",
+    "level": "easy"
+  },
+  {
+    "question": "Which social engineering technique involves impersonating a trusted organization through fraudulent emails?",
+    "options": [
+      "Phishing",
+      "Sniffing",
+      "Spoofing",
+      "DDoS"
+    ],
+    "answer": "Phishing",
+    "hint": "It commonly uses fake emails to steal credentials.",
+    "description": "Phishing is a social engineering attack in which attackers impersonate trusted entities to deceive users into revealing sensitive information.",
+    "level": "easy"
+  },
+  {
+    "question": "What distinguishes Spear Phishing from ordinary Phishing?",
+    "options": [
+      "It targets specific individuals",
+      "It targets network cables",
+      "It only uses SMS messages",
+      "It requires physical access"
+    ],
+    "answer": "It targets specific individuals",
+    "hint": "It is a more personalized and targeted form of phishing.",
+    "description": "Spear Phishing targets particular individuals or organizations using personalized and convincing messages.",
+    "level": "medium"
+  },
+  {
+    "question": "Which type of social engineering attack uses telephone calls to deceive victims?",
+    "options": [
+      "Smishing",
+      "Vishing",
+      "Pharming",
+      "Sniffing"
+    ],
+    "answer": "Vishing",
+    "hint": "The 'V' refers to voice communication.",
+    "description": "Vishing, or voice phishing, uses phone calls or voice communication to trick victims into disclosing sensitive information.",
+    "level": "easy"
+  },
+  {
+    "question": "An attacker sends a fraudulent SMS asking a bank customer to verify their account credentials. What is this attack called?",
+    "options": [
+      "Vishing",
+      "Smishing",
+      "Spear Phishing",
+      "Pharming"
+    ],
+    "answer": "Smishing",
+    "hint": "It combines SMS and phishing.",
+    "description": "Smishing is phishing conducted through SMS or text messages to deceive users into revealing sensitive information.",
+    "level": "easy"
+  },
+  {
+    "question": "Which social engineering technique involves gaining unauthorized physical access by following an authorized person through a secured entrance?",
+    "options": [
+      "Tailgating",
+      "Phishing",
+      "Sniffing",
+      "Spoofing"
+    ],
+    "answer": "Tailgating",
+    "hint": "An unauthorized person follows someone who has legitimate access.",
+    "description": "Tailgating is a physical social engineering technique in which an unauthorized person follows an authorized individual into a restricted area.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following is the most effective general defense against phishing attacks?",
+    "options": [
+      "Verify suspicious messages",
+      "Disable antivirus software",
+      "Share passwords with colleagues",
+      "Open every email attachment"
+    ],
+    "answer": "Verify suspicious messages",
+    "hint": "Do not trust unexpected requests without checking their authenticity.",
+    "description": "Users should verify unexpected messages through trusted communication channels and avoid suspicious links or attachments.",
+    "level": "easy"
+  },
+  {
+    "question": "Which network attack attempts to make a computer or network service unavailable to legitimate users?",
+    "options": [
+      "DoS",
+      "Sniffing",
+      "Spoofing",
+      "Phishing"
+    ],
+    "answer": "DoS",
+    "hint": "Its objective is to disrupt service availability.",
+    "description": "A Denial-of-Service (DoS) attack attempts to disrupt the availability of a service by overwhelming or exhausting its resources.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the primary difference between DoS and DDoS attacks?",
+    "options": [
+      "DDoS uses multiple sources",
+      "DoS uses multiple sources",
+      "DDoS only targets databases",
+      "DoS always uses encryption"
+    ],
+    "answer": "DDoS uses multiple sources",
+    "hint": "Consider the number of attacking systems involved.",
+    "description": "A Distributed Denial-of-Service (DDoS) attack originates from multiple distributed systems, whereas a traditional DoS attack generally originates from a single source.",
+    "level": "medium"
+  },
+  {
+    "question": "A network attack involves secretly intercepting communication between two parties. What is it called?",
+    "options": [
+      "Man-in-the-Middle",
+      "Denial-of-Service",
+      "Brute-Force",
+      "Tailgating"
+    ],
+    "answer": "Man-in-the-Middle",
+    "hint": "The attacker places themselves between two communicating parties.",
+    "description": "A Man-in-the-Middle (MITM) attack involves intercepting communication and potentially modifying messages exchanged between two parties.",
+    "level": "medium"
+  },
+  {
+    "question": "Which attack involves falsifying the source identity of a network communication?",
+    "options": [
+      "Spoofing",
+      "Sniffing",
+      "Smishing",
+      "Ransomware"
+    ],
+    "answer": "Spoofing",
+    "hint": "The attacker pretends to be another trusted source.",
+    "description": "Spoofing involves falsifying identifying information, such as an IP address, email address or DNS information, to appear as a trusted source.",
+    "level": "medium"
+  },
+  {
+    "question": "Which technique involves capturing and monitoring data packets traveling across a network?",
+    "options": [
+      "Sniffing",
+      "Phishing",
+      "Tailgating",
+      "Vishing"
+    ],
+    "answer": "Sniffing",
+    "hint": "It involves observing network traffic.",
+    "description": "Sniffing is the process of capturing and inspecting network packets. It can be legitimate for network troubleshooting or malicious for information theft.",
+    "level": "medium"
+  },
+  {
+    "question": "Which protocol is particularly vulnerable to credential interception because it transmits data without encryption?",
+    "options": [
+      "HTTPS",
+      "SSH",
+      "HTTP",
+      "SFTP"
+    ],
+    "answer": "HTTP",
+    "hint": "Its secure counterpart uses TLS encryption.",
+    "description": "HTTP does not encrypt application data in transit. HTTPS uses TLS to protect communication against interception and modification.",
+    "level": "medium"
+  },
+  {
+    "question": "Which security measure is most effective in reducing the risk of Man-in-the-Middle attacks on websites?",
+    "options": [
+      "TLS certificate validation",
+      "Disabling encryption",
+      "Using public Wi-Fi",
+      "Sharing session cookies"
+    ],
+    "answer": "TLS certificate validation",
+    "hint": "It helps verify the identity of the communicating website.",
+    "description": "Proper TLS certificate validation helps ensure that a user is communicating with the intended website rather than an impostor.",
+    "level": "medium"
+  },
+  {
+    "question": "A distributed network attack uses compromised devices controlled by an attacker. What is the collection of these devices commonly called?",
+    "options": [
+      "Botnet",
+      "Firewall",
+      "Gateway",
+      "Proxy server"
+    ],
+    "answer": "Botnet",
+    "hint": "It is a network of compromised computers or devices.",
+    "description": "A botnet is a collection of compromised devices controlled remotely. Botnets are frequently used to launch DDoS attacks.",
+    "level": "medium"
+  },
+  {
+    "question": "A server receives 10,000 requests per second. If it can handle only 2,000 requests per second, how many excess requests does it receive per second?",
+    "options": [
+      "2,000",
+      "5,000",
+      "8,000",
+      "12,000"
+    ],
+    "answer": "8,000",
+    "hint": "Subtract the server's processing capacity from incoming requests.",
+    "description": "Excess requests = 10,000 - 2,000 = 8,000 requests per second. Such overload can contribute to a denial of service.",
+    "level": "medium"
+  },
+  {
+    "question": "A network link has a bandwidth of 100 Mbps and is receiving traffic of 80 Mbps. What percentage of its bandwidth is being utilized?",
+    "options": [
+      "20%",
+      "40%",
+      "80%",
+      "100%"
+    ],
+    "answer": "80%",
+    "hint": "Utilization = (Used bandwidth / Total bandwidth) × 100.",
+    "description": "Bandwidth utilization = (80 / 100) × 100 = 80%.",
+    "level": "medium"
+  },
+  {
+    "question": "A server has 99% availability. Approximately how much downtime can it experience in a 30-day month?",
+    "options": [
+      "1.2 hours",
+      "3.6 hours",
+      "7.2 hours",
+      "12 hours"
+    ],
+    "answer": "7.2 hours",
+    "hint": "Downtime = (1 - Availability) × Total time.",
+    "description": "Downtime = 0.01 × 30 × 24 = 7.2 hours.",
+    "level": "hard"
+  },
+  {
+    "question": "Which attack exploits the trust relationship between a DNS query and its response by providing false DNS information?",
+    "options": [
+      "DNS Spoofing",
+      "Email Phishing",
+      "Packet Sniffing",
+      "Tailgating"
+    ],
+    "answer": "DNS Spoofing",
+    "hint": "It can redirect users to fraudulent websites.",
+    "description": "DNS spoofing involves providing false DNS information so that users may be directed to an incorrect or malicious IP address.",
+    "level": "hard"
+  },
+  {
+    "question": "Which of the following is a common defense against Distributed Denial-of-Service attacks?",
+    "options": [
+      "Traffic filtering",
+      "Password sharing",
+      "Disabling firewalls",
+      "Removing backups"
+    ],
+    "answer": "Traffic filtering",
+    "hint": "It helps identify and block malicious network traffic.",
+    "description": "Traffic filtering, rate limiting, DDoS protection services and network monitoring can help mitigate DDoS attacks.",
+    "level": "medium"
+  },
+  {
+    "question": "Which security technology creates an encrypted tunnel over a public network to ensure secure communication?",
+    "options": [
+      "VPN",
+      "DMZ",
+      "NAC",
+      "DNS"
+    ],
+    "answer": "VPN",
+    "hint": "It allows secure communication between remote users and private networks over the Internet.",
+    "description": "A Virtual Private Network (VPN) establishes an encrypted connection over a public network, protecting data during transmission.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the primary purpose of placing a web server in a DMZ?",
+    "options": [
+      "To isolate public servers from the internal network",
+      "To increase database storage capacity",
+      "To encrypt all internal files",
+      "To prevent all network traffic"
+    ],
+    "answer": "To isolate public servers from the internal network",
+    "hint": "A DMZ provides an additional security boundary between external users and an organization's private network.",
+    "description": "A Demilitarized Zone (DMZ) is a separate network segment that hosts publicly accessible services while protecting the internal network from direct exposure.",
+    "level": "medium"
+  },
+  {
+    "question": "Which technology controls network access based on the security status and identity of connected devices?",
+    "options": [
+      "NAC",
+      "VPN",
+      "DNS",
+      "DHCP"
+    ],
+    "answer": "NAC",
+    "hint": "It checks whether a device complies with organizational security policies before granting network access.",
+    "description": "Network Access Control (NAC) authenticates devices and evaluates their security posture before allowing them to access network resources.",
+    "level": "medium"
+  },
+  {
+    "question": "Which security principle requires continuous verification of users and devices rather than automatically trusting them?",
+    "options": [
+      "Zero Trust",
+      "Open Access",
+      "Single Sign-On",
+      "Defense in Depth"
+    ],
+    "answer": "Zero Trust",
+    "hint": "Its central principle is 'Never trust, always verify.'",
+    "description": "Zero Trust is a security model that continuously verifies access requests regardless of whether they originate inside or outside the network perimeter.",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following is the FIRST phase of the standard incident response lifecycle?",
+    "options": [
+      "Preparation",
+      "Containment",
+      "Eradication",
+      "Recovery"
+    ],
+    "answer": "Preparation",
+    "hint": "This phase involves establishing policies, tools, teams, and procedures before an incident occurs.",
+    "description": "Incident response commonly follows the NIST lifecycle: Preparation, Detection and Analysis, Containment, Eradication and Recovery, and Post-Incident Activity.",
+    "level": "medium"
+  },
+  {
+    "question": "During which incident response phase is a compromised computer isolated from the network to prevent further damage?",
+    "options": [
+      "Containment",
+      "Detection",
+      "Eradication",
+      "Recovery"
+    ],
+    "answer": "Containment",
+    "hint": "The main objective is to stop an ongoing security incident from spreading.",
+    "description": "Containment limits the impact of an incident by isolating affected systems, blocking malicious traffic, or restricting unauthorized access.",
+    "level": "medium"
+  },
+  {
+    "question": "Removing malware, malicious files, and unauthorized persistence mechanisms belongs to which incident response phase?",
+    "options": [
+      "Eradication",
+      "Detection",
+      "Preparation",
+      "Recovery"
+    ],
+    "answer": "Eradication",
+    "hint": "This phase focuses on eliminating the root cause and remaining traces of the security incident.",
+    "description": "Eradication removes malware, attacker tools, compromised accounts, and other components responsible for the incident.",
+    "level": "medium"
+  },
+  {
+    "question": "Restoring affected systems from clean backups and returning them to normal operation is part of which phase?",
+    "options": [
+      "Recovery",
+      "Containment",
+      "Detection",
+      "Preparation"
+    ],
+    "answer": "Recovery",
+    "hint": "This phase ensures that affected services are safely returned to normal operation.",
+    "description": "Recovery involves restoring systems, validating their functionality, monitoring for reinfection, and resuming normal business operations.",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following is primarily responsible for detecting suspicious activities by monitoring network traffic?",
+    "options": [
+      "IDS",
+      "DHCP",
+      "FTP",
+      "SMTP"
+    ],
+    "answer": "IDS",
+    "hint": "It stands for Intrusion Detection System.",
+    "description": "An Intrusion Detection System (IDS) monitors network or system activities to identify suspicious patterns and potential security threats.",
+    "level": "easy"
+  },
+  {
+    "question": "Which security system can automatically block detected malicious network traffic?",
+    "options": [
+      "IPS",
+      "IDS",
+      "DNS",
+      "NAT"
+    ],
+    "answer": "IPS",
+    "hint": "Unlike a passive detection system, it can take preventive action against detected threats.",
+    "description": "An Intrusion Prevention System (IPS) monitors network traffic and can actively block or prevent detected malicious activities.",
+    "level": "medium"
+  },
+  {
+    "question": "An organization has a 100 Mbps Internet connection. If VPN encryption introduces a 20% throughput overhead, what is the effective throughput?",
+    "options": [
+      "80 Mbps",
+      "100 Mbps",
+      "120 Mbps",
+      "60 Mbps"
+    ],
+    "answer": "80 Mbps",
+    "hint": "Subtract 20% of 100 Mbps from the original throughput.",
+    "description": "Overhead = 100 × 20/100 = 20 Mbps. Effective throughput = 100 − 20 = 80 Mbps.",
+    "level": "medium"
+  },
+  {
+    "question": "A firewall processes 5,000 packets per second. How many packets will it process in 2 minutes?",
+    "options": [
+      "600,000",
+      "300,000",
+      "500,000",
+      "900,000"
+    ],
+    "answer": "600,000",
+    "hint": "Convert 2 minutes into 120 seconds and multiply by the packet processing rate.",
+    "description": "Total packets = 5,000 × 120 = 600,000 packets.",
+    "level": "medium"
+  },
+  {
+    "question": "An organization detects 200 security alerts, of which 25% are false positives. How many alerts represent potential genuine incidents?",
+    "options": [
+      "150",
+      "125",
+      "175",
+      "50"
+    ],
+    "answer": "150",
+    "hint": "Calculate 25% of 200 and subtract it from the total alerts.",
+    "description": "False positives = 200 × 25/100 = 50. Potential genuine incidents = 200 − 50 = 150.",
+    "level": "medium"
+  },
+  {
+    "question": "A security team identifies 40 compromised devices and successfully isolates 75% of them. How many devices remain unisolated?",
+    "options": [
+      "10",
+      "15",
+      "20",
+      "30"
+    ],
+    "answer": "10",
+    "hint": "Calculate the number isolated first, then subtract it from 40.",
+    "description": "Isolated devices = 40 × 75/100 = 30. Remaining devices = 40 − 30 = 10.",
+    "level": "medium"
+  },
+  {
+    "question": "Which type of VPN is commonly used to securely connect geographically separated branch offices?",
+    "options": [
+      "Site-to-Site VPN",
+      "Remote Access VPN",
+      "Personal VPN",
+      "Clientless VPN"
+    ],
+    "answer": "Site-to-Site VPN",
+    "hint": "It establishes a secure connection between two or more organizational networks.",
+    "description": "A Site-to-Site VPN securely connects entire networks, such as the headquarters and branch offices of a bank.",
+    "level": "medium"
+  },
+  {
+    "question": "Which protocol is commonly used to provide encryption and authentication at the IP layer in VPN communication?",
+    "options": [
+      "IPsec",
+      "HTTP",
+      "FTP",
+      "SNMP"
+    ],
+    "answer": "IPsec",
+    "hint": "It is widely used for securing IP communications and establishing site-to-site VPNs.",
+    "description": "Internet Protocol Security (IPsec) provides authentication, integrity, and encryption for IP packets.",
+    "level": "medium"
+  },
+  {
+    "question": "A company discovers unauthorized access to its internal database. What should the incident response team generally prioritize first after confirming the incident?",
+    "options": [
+      "Contain the incident",
+      "Delete all databases",
+      "Reinstall every computer",
+      "Publish the incident report"
+    ],
+    "answer": "Contain the incident",
+    "hint": "The immediate objective is to prevent further unauthorized access and limit damage.",
+    "description": "After detection and analysis, containment is generally prioritized to limit the incident's impact while preserving evidence and planning eradication.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following is an example of a DMZ-hosted service?",
+    "options": [
+      "Public-facing web server",
+      "Internal payroll database",
+      "Employee private file server",
+      "Internal domain controller"
+    ],
+    "answer": "Public-facing web server",
+    "hint": "A DMZ commonly hosts services that must be accessible to external users.",
+    "description": "Public-facing web servers are commonly placed in a DMZ to provide external access without exposing the internal corporate network directly.",
+    "level": "medium"
+  },
+  {
+    "question": "Which NIST incident response activity focuses on identifying what happened, determining its scope, and assessing its impact?",
+    "options": [
+      "Detection and Analysis",
+      "Containment",
+      "Eradication",
+      "Recovery"
+    ],
+    "answer": "Detection and Analysis",
+    "hint": "This activity involves examining alerts, logs, and indicators of compromise.",
+    "description": "Detection and Analysis identifies potential incidents, validates security alerts, investigates their scope, and assesses their impact.",
+    "level": "medium"
+  },
+  {
+    "question": "Which of the following is the MOST appropriate action after completing incident recovery?",
+    "options": [
+      "Conduct post-incident review",
+      "Disable all security controls",
+      "Ignore the incident",
+      "Delete all audit logs"
+    ],
+    "answer": "Conduct post-incident review",
+    "hint": "The organization should learn from the incident and improve its future response capabilities.",
+    "description": "Post-incident review evaluates the response, documents lessons learned, identifies weaknesses, and recommends improvements to security controls.",
+    "level": "medium"
+  }
+]

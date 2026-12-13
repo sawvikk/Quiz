@@ -1,0 +1,1536 @@
+[
+  {
+    "question": "What is the worst-case time complexity of binary search on a sorted array of n elements?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "answer": "O(log n)",
+    "hint": "Each comparison halves the remaining search interval.",
+    "description": "Binary search repeatedly divides a sorted search space in half, giving a worst-case time complexity of O(log n).",
+    "level": "easy"
+  },
+  {
+    "question": "Why does inserting or deleting at the beginning of a singly linked list take O(1) time once the head pointer is known?",
+    "options": [
+      "No nodes shift",
+      "Elements are sorted",
+      "Array doubles size",
+      "Binary tree rebalances"
+    ],
+    "answer": "No nodes shift",
+    "hint": "You only update node pointers rather than moving neighboring elements in memory.",
+    "description": "Unlike a contiguous array, inserting or deleting at the head of a singly linked list only updates pointer references without shifting elements.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the worst-case time complexity of Quick Sort?",
+    "options": [
+      "O(log n)",
+      "O(n)",
+      "O(n log n)",
+      "O(n^2)"
+    ],
+    "answer": "O(n^2)",
+    "hint": "It occurs when partitions are consistently unbalanced, such as picking the smallest or largest element as pivot.",
+    "description": "Quick Sort has an average time complexity of O(n log n) but degrades to O(n^2) in the worst case when partitions are maximally skewed.",
+    "level": "medium"
+  },
+  {
+    "question": "Which sorting algorithm guarantees O(n log n) worst-case time complexity across all inputs?",
+    "options": [
+      "Bubble Sort",
+      "Merge Sort",
+      "Selection Sort",
+      "Insertion Sort"
+    ],
+    "answer": "Merge Sort",
+    "hint": "It consistently splits the array in half and merges sorted subarrays.",
+    "description": "Merge Sort uses divide-and-conquer to guarantee O(n log n) time in best, average, and worst cases, at the cost of O(n) auxiliary space.",
+    "level": "medium"
+  },
+  {
+    "question": "In a Binary Search Tree (BST), how are node values arranged relative to any given node?",
+    "options": [
+      "Left < Node < Right",
+      "Left > Node > Right",
+      "Left == Node == Right",
+      "No ordering applies"
+    ],
+    "answer": "Left < Node < Right",
+    "hint": "Smaller keys go to one subtree and larger keys go to the other.",
+    "description": "In a standard BST, keys in the left subtree are less than the node's key, and keys in the right subtree are greater.",
+    "level": "easy"
+  },
+  {
+    "question": "Which tree traversal visits Left subtree, then Root, then Right subtree?",
+    "options": [
+      "Preorder",
+      "Inorder",
+      "Postorder",
+      "Level-order"
+    ],
+    "answer": "Inorder",
+    "hint": "On a Binary Search Tree, this traversal visits keys in sorted ascending order.",
+    "description": "Inorder traversal follows Left -> Root -> Right and produces keys in non-decreasing order for a BST.",
+    "level": "easy"
+  },
+  {
+    "question": "Which tree traversal is commonly used to evaluate or delete nodes from bottom up (children before parent)?",
+    "options": [
+      "Preorder",
+      "Inorder",
+      "Postorder",
+      "Breadth-first"
+    ],
+    "answer": "Postorder",
+    "hint": "The root is visited last, after both subtrees are processed.",
+    "description": "Postorder traversal visits Left -> Right -> Root, making it useful for freeing subtrees or evaluating postfix expression trees.",
+    "level": "medium"
+  },
+  {
+    "question": "What property characterizes a min-heap?",
+    "options": [
+      "Parent <= children",
+      "Parent >= children",
+      "Leaves are sorted",
+      "Strictly balanced AVL"
+    ],
+    "answer": "Parent <= children",
+    "hint": "The smallest element always sits at the root.",
+    "description": "A min-heap is a complete binary tree where every parent node has a key less than or equal to the keys of its children.",
+    "level": "easy"
+  },
+  {
+    "question": "Which data structure is typically used to implement Breadth-First Search (BFS) on a graph?",
+    "options": [
+      "Stack",
+      "Queue",
+      "Trie",
+      "Disjoint Set"
+    ],
+    "answer": "Queue",
+    "hint": "It explores neighboring vertices layer by layer in arrival order.",
+    "description": "BFS uses a queue to visit vertices level by level, finding shortest paths in unweighted graphs.",
+    "level": "easy"
+  },
+  {
+    "question": "Which data structure naturally supports Depth-First Search (DFS) traversal via recursion or explicit storage?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Hash Table",
+      "Circular Buffer"
+    ],
+    "answer": "Stack",
+    "hint": "It dives deep along a branch before backtracking.",
+    "description": "DFS explores as far as possible along each branch before backtracking, using either the call stack or an explicit stack.",
+    "level": "easy"
+  },
+  {
+    "question": "In hash tables, what is a 'collision'?",
+    "options": [
+      "Two keys hash to slot",
+      "Table exceeds load 1",
+      "Pointer becomes null",
+      "Key exceeds word size"
+    ],
+    "answer": "Two keys hash to slot",
+    "hint": "Different keys map to the same index in the underlying array.",
+    "description": "A hash collision happens when a hash function maps two distinct keys to the same bucket or index.",
+    "level": "easy"
+  },
+  {
+    "question": "How does separate chaining resolve collisions in a hash table?",
+    "options": [
+      "Linked list per slot",
+      "Probe next free slot",
+      "Double array capacity",
+      "Sort keys in place"
+    ],
+    "answer": "Linked list per slot",
+    "hint": "Each bucket holds a list (or similar collection) of entries that hash to that index.",
+    "description": "Separate chaining stores multiple colliding elements at the same hash index using a linked list or bucket chain.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the best-case time complexity of Insertion Sort on an already sorted array?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "O(n log n)",
+      "O(n^2)"
+    ],
+    "answer": "O(n)",
+    "hint": "Each element requires only a single comparison without shifting prior elements.",
+    "description": "When the input array is already sorted, Insertion Sort makes one comparison per element and performs zero shifts, running in O(n) time.",
+    "level": "medium"
+  },
+  {
+    "question": "Which data structure is best suited for implementing Undo/Redo history and function call tracking?",
+    "options": [
+      "Stack",
+      "Queue",
+      "Priority Queue",
+      "Adjacency Matrix"
+    ],
+    "answer": "Stack",
+    "hint": "The most recent action or call must be reversed or returned from first.",
+    "description": "Stacks naturally track nested function calls and recent state changes where the latest item is needed first.",
+    "level": "easy"
+  },
+  {
+    "question": "How does a circular queue improve upon a simple linear array queue?",
+    "options": [
+      "Reuses vacated slots",
+      "Eliminates front index",
+      "Sorts items on insert",
+      "Allows random deletion"
+    ],
+    "answer": "Reuses vacated slots",
+    "hint": "Wrapping around with modulo arithmetic prevents false overflow when front advances.",
+    "description": "A circular queue wraps indices around the buffer size so freed front positions can be reused without shifting elements.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the primary advantage of a doubly linked list over a singly linked list?",
+    "options": [
+      "Two-way traversal",
+      "Zero pointer overhead",
+      "Constant-time search",
+      "Contiguous cache lines"
+    ],
+    "answer": "Two-way traversal",
+    "hint": "Each node stores pointers to both the next and previous nodes.",
+    "description": "Doubly linked lists maintain both next and previous pointers, enabling backward traversal and easier deletion when a node reference is given.",
+    "level": "easy"
+  },
+  {
+    "question": "What does a 'priority queue' do when removing an element?",
+    "options": [
+      "Removes highest priority",
+      "Removes middle item",
+      "Removes oldest item",
+      "Removes random item"
+    ],
+    "answer": "Removes highest priority",
+    "hint": "Ordering is governed by priority keys rather than strictly arrival order.",
+    "description": "A priority queue dequeues the element with the highest (or lowest, in a min-priority queue) priority rather than strictly FIFO order.",
+    "level": "easy"
+  },
+  {
+    "question": "Which representation is generally more space-efficient for a sparse graph with many vertices and few edges?",
+    "options": [
+      "Adjacency list",
+      "Adjacency matrix",
+      "Complete binary tree",
+      "Fixed circular array"
+    ],
+    "answer": "Adjacency list",
+    "hint": "An adjacency matrix always uses O(V^2) space regardless of how few edges exist.",
+    "description": "An adjacency list uses O(V + E) space, which is far more memory-efficient than an O(V^2) adjacency matrix when a graph is sparse.",
+    "level": "medium"
+  },
+  {
+    "question": "In a balanced binary search tree, what is the height bound for n nodes?",
+    "options": [
+      "O(log n)",
+      "O(n)",
+      "O(n^2)",
+      "O(1)"
+    ],
+    "answer": "O(log n)",
+    "hint": "Balancing keeps the tree depth logarithmic relative to the number of nodes.",
+    "description": "Balanced trees such as AVL or Red-Black trees maintain a height of O(log n), keeping search, insert, and delete at O(log n).",
+    "level": "medium"
+  },
+  {
+    "question": "Which algorithm is used to find shortest paths from a single source in a graph with non-negative edge weights?",
+    "options": [
+      "Dijkstra's algorithm",
+      "Kruskal's algorithm",
+      "Prim's algorithm",
+      "Topological sort"
+    ],
+    "answer": "Dijkstra's algorithm",
+    "hint": "It greedily relaxes edges from the unvisited vertex with the smallest tentative distance.",
+    "description": "Dijkstra's algorithm computes single-source shortest paths when all edge weights are non-negative.",
+    "level": "medium"
+  },
+  {
+    "question": "What does a Minimum Spanning Tree (MST) of a connected, undirected, weighted graph connect?",
+    "options": [
+      "All vertices, min weight",
+      "All cycles, max weight",
+      "Half vertices, equal edge",
+      "Only leaf nodes"
+    ],
+    "answer": "All vertices, min weight",
+    "hint": "A spanning tree on V vertices has V - 1 edges and no cycles.",
+    "description": "An MST connects all vertices with V - 1 edges and no cycles while minimizing the sum of edge weights.",
+    "level": "medium"
+  },
+  {
+    "question": "Which data structure is classic for prefix matching and dictionary autocomplete queries?",
+    "options": [
+      "Trie",
+      "Stack",
+      "Circular Queue",
+      "Adjacency Matrix"
+    ],
+    "answer": "Trie",
+    "hint": "Also called a prefix tree, it branches character by character along shared prefixes.",
+    "description": "A trie (prefix tree) stores strings along character-indexed edges, making prefix lookups fast and structured.",
+    "level": "medium"
+  },
+  {
+    "question": "In big-O notation, how does time complexity behave when an algorithm has two nested loops each running n times?",
+    "options": [
+      "O(n^2)",
+      "O(2n)",
+      "O(log n)",
+      "O(n + n)"
+    ],
+    "answer": "O(n^2)",
+    "hint": "For each of the n outer iterations, the inner loop executes n times.",
+    "description": "Two nested loops of length n execute n × n = n^2 basic operations in the proportional sense, giving O(n^2).",
+    "level": "easy"
+  },
+  {
+    "question": "What is the maximum number of nodes in a binary tree of height h (where root alone has height 0)?",
+    "options": [
+      "2^(h+1) - 1",
+      "2^h",
+      "2h + 1",
+      "h^2 + 1"
+    ],
+    "answer": "2^(h+1) - 1",
+    "hint": "Sum 2^0 + 2^1 + ... + 2^h across levels 0 through h.",
+    "description": "A binary tree of height h (root at height 0) has at most 2^0 + 2^1 + ... + 2^h = 2^(h+1) - 1 nodes.",
+    "level": "hard"
+  },
+  {
+    "question": "A 32-bit integer array has 500 elements and starts at memory address 1000. What is the byte address of index 12 (assuming 4 bytes per element)?",
+    "options": [
+      "1048",
+      "1012",
+      "1044",
+      "1052"
+    ],
+    "answer": "1048",
+    "hint": "Use Address(i) = Base + i × Element_Size.",
+    "description": "Address(12) = 1000 + (12 × 4) = 1000 + 48 = 1048.",
+    "level": "easy"
+  },
+  {
+    "question": "A hash table has 11 slots (indices 0 to 10) and uses h(k) = k mod 11. At which index is key 59 placed?",
+    "options": [
+      "4",
+      "5",
+      "6",
+      "9"
+    ],
+    "answer": "4",
+    "hint": "Divide 59 by 11: 59 = 5 × 11 + 4.",
+    "description": "h(59) = 59 mod 11 = 4, because 11 × 5 = 55 and 59 - 55 = 4.",
+    "level": "easy"
+  },
+  {
+    "question": "A complete binary tree has 15 nodes. What is its height (taking root at height 0)?",
+    "options": [
+      "3",
+      "4",
+      "5",
+      "7"
+    ],
+    "answer": "3",
+    "hint": "Levels 0, 1, 2, and 3 hold 1 + 2 + 4 + 8 = 15 nodes.",
+    "description": "A full/complete tree with 2^4 - 1 = 15 nodes has 4 levels (0 to 3), so its height is 3.",
+    "level": "medium"
+  },
+  {
+    "question": "A stack starts empty. After 8 push operations and 3 pop operations, how many elements remain in the stack?",
+    "options": [
+      "5 elements",
+      "8 elements",
+      "3 elements",
+      "11 elements"
+    ],
+    "answer": "5 elements",
+    "hint": "Subtract the 3 popped elements from the 8 pushed elements.",
+    "description": "Starting from 0, pushing 8 items gives 8 items, and popping 3 removes 3 items, leaving 8 - 3 = 5 elements.",
+    "level": "easy"
+  },
+  {
+    "question": "Which comparison-based sorting algorithm repeatedly finds the minimum element from the unsorted part and swaps it to the front?",
+    "options": [
+      "Selection Sort",
+      "Insertion Sort",
+      "Bubble Sort",
+      "Radix Sort"
+    ],
+    "answer": "Selection Sort",
+    "hint": "It always performs O(n^2) comparisons even if the array is already sorted.",
+    "description": "Selection Sort selects the minimum (or maximum) element in each pass and places it at its sorted position, taking O(n^2) comparisons in all cases.",
+    "level": "easy"
+  },
+  {
+    "question": "What does 'stability' in a sorting algorithm mean for elements with equal keys?",
+    "options": [
+      "Same order kept",
+      "Uses fixed RAM only",
+      "Avoids swap loops",
+      "Runs in linear time"
+    ],
+    "answer": "Same order kept",
+    "hint": "Equal items appear in the same sequence after sorting as before.",
+    "description": "A sorting algorithm is stable if equal elements retain their original relative order in the sorted output.",
+    "level": "easy"
+  },
+  {
+    "question": "Among Bubble Sort, Selection Sort, Merge Sort, and Heap Sort, which pair is naturally stable?",
+    "options": [
+      "Bubble and Merge",
+      "Selection and Heap",
+      "Bubble and Heap",
+      "Selection and Merge"
+    ],
+    "answer": "Bubble and Merge",
+    "hint": "Standard Selection Sort and Heap Sort can reorder equal elements across distant swaps.",
+    "description": "Bubble Sort (with strict > comparisons) and Merge Sort (breaking ties in favor of the left subarray) are stable, whereas standard Heap Sort and Selection Sort are unstable.",
+    "level": "medium"
+  },
+  {
+    "question": "Which sorting algorithm builds the sorted array one item at a time by shifting larger elements right to insert the current key?",
+    "options": [
+      "Insertion Sort",
+      "Heap Sort",
+      "Counting Sort",
+      "Selection Sort"
+    ],
+    "answer": "Insertion Sort",
+    "hint": "It works much like sorting playing cards in your hand.",
+    "description": "Insertion Sort maintains a sorted prefix and inserts each subsequent element into its proper position by shifting elements as needed.",
+    "level": "easy"
+  },
+  {
+    "question": "Which sorting algorithm uses a binary heap structure to sort elements in-place in O(n log n) worst-case time?",
+    "options": [
+      "Heap Sort",
+      "Bubble Sort",
+      "Bucket Sort",
+      "Insertion Sort"
+    ],
+    "answer": "Heap Sort",
+    "hint": "It repeatedly extracts the root of a max-heap or min-heap and restores the heap property.",
+    "description": "Heap Sort builds a heap and repeatedly extracts the top element in O(n log n) worst-case time with O(1) extra space.",
+    "level": "easy"
+  },
+  {
+    "question": "Which non-comparison sorting algorithm sorts integers by counting occurrences of each key value within a known range?",
+    "options": [
+      "Counting Sort",
+      "Quick Sort",
+      "Merge Sort",
+      "Selection Sort"
+    ],
+    "answer": "Counting Sort",
+    "hint": "It runs in O(n + k) time where k is the range of input values.",
+    "description": "Counting Sort counts frequencies of each value and computes prefix positions, achieving linear O(n + k) time without element comparisons.",
+    "level": "medium"
+  },
+  {
+    "question": "Which sorting algorithm swaps adjacent out-of-order elements repeatedly until the array is sorted?",
+    "options": [
+      "Bubble Sort",
+      "Quick Sort",
+      "Heap Sort",
+      "Radix Sort"
+    ],
+    "answer": "Bubble Sort",
+    "hint": "Larger values 'bubble' toward the end of the array across passes.",
+    "description": "Bubble Sort compares adjacent pairs and swaps them when out of order, pushing the largest unsorted item to its place each pass.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the 'depth' of a node in a rooted tree?",
+    "options": [
+      "Edges from root down",
+      "Edges to deepest leaf",
+      "Total children count",
+      "Subtree node sum"
+    ],
+    "answer": "Edges from root down",
+    "hint": "The root node itself has depth 0.",
+    "description": "The depth of a node is the number of edges on the unique path from the root node down to that node.",
+    "level": "easy"
+  },
+  {
+    "question": "In a full (strict) binary tree, how many children does every non-leaf (internal) node have?",
+    "options": [
+      "Exactly 2 children",
+      "At most 1 child",
+      "At least 3 children",
+      "Only left children"
+    ],
+    "answer": "Exactly 2 children",
+    "hint": "Also called a proper or full binary tree, every node has either 0 or 2 children.",
+    "description": "A full (or strict) binary tree is one in which every internal node has two children and every leaf has zero children.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the 'height' of a node in a tree?",
+    "options": [
+      "Longest path to leaf",
+      "Path length from root",
+      "Number of siblings",
+      "Parent key value"
+    ],
+    "answer": "Longest path to leaf",
+    "hint": "A leaf node has height 0 when measured in edges.",
+    "description": "The height of a node is the number of edges on the longest downward path from that node to a leaf.",
+    "level": "medium"
+  },
+  {
+    "question": "Which tree traversal visits Root first, then Left subtree, then Right subtree?",
+    "options": [
+      "Preorder",
+      "Inorder",
+      "Postorder",
+      "Level-order"
+    ],
+    "answer": "Preorder",
+    "hint": "Useful for creating a prefix copy or serializing tree structure.",
+    "description": "Preorder traversal processes the current node before recursively visiting its left and right subtrees (Root -> Left -> Right).",
+    "level": "easy"
+  },
+  {
+    "question": "In a complete binary tree, how are levels filled from top to bottom?",
+    "options": [
+      "Left to right strictly",
+      "Right to left strictly",
+      "Odd levels skipped",
+      "Leaves placed first"
+    ],
+    "answer": "Left to right strictly",
+    "hint": "All levels except possibly the last are completely full, and the last level fills from the left.",
+    "description": "A complete binary tree has all levels completely filled except possibly the last, which is filled from left to right without gaps.",
+    "level": "medium"
+  },
+  {
+    "question": "In any non-empty full binary tree with L leaf nodes, how many internal nodes does it contain?",
+    "options": [
+      "L - 1 internal nodes",
+      "L internal nodes",
+      "2L internal nodes",
+      "L + 1 internal nodes"
+    ],
+    "answer": "L - 1 internal nodes",
+    "hint": "In a full binary tree, internal nodes = leaves - 1.",
+    "description": "Every full binary tree with L leaves has L - 1 internal nodes and 2L - 1 total nodes.",
+    "level": "medium"
+  },
+  {
+    "question": "Which traversal visits nodes layer by layer from the root downward?",
+    "options": [
+      "BFS level",
+      "Preorder",
+      "Inorder",
+      "Postorder"
+    ],
+    "answer": "BFS level",
+    "hint": "It is level-order traversal and typically uses a FIFO queue rather than recursion.",
+    "description": "Level-order (BFS) traversal visits all nodes at depth d before visiting nodes at depth d + 1, typically using a queue.",
+    "level": "easy"
+  },
+  {
+    "question": "Which ordering principles describe a Stack and a standard Queue respectively?",
+    "options": [
+      "LIFO and FIFO",
+      "FIFO and LIFO",
+      "FILO and LIFO",
+      "Random and sorted"
+    ],
+    "answer": "LIFO and FIFO",
+    "hint": "Stack is Last-In, First-Out; Queue is First-In, First-Out.",
+    "description": "A stack operates on Last-In, First-Out (LIFO), while a standard queue operates on First-In, First-Out (FIFO).",
+    "level": "easy"
+  },
+  {
+    "question": "When does 'stack underflow' occur?",
+    "options": [
+      "Pop on empty stack",
+      "Push on full stack",
+      "Peek on top item",
+      "Clear non-empty stack"
+    ],
+    "answer": "Pop on empty stack",
+    "hint": "There are no elements available to remove.",
+    "description": "Stack underflow happens when a pop (or peek on an empty structure) is attempted when the stack contains zero elements.",
+    "level": "easy"
+  },
+  {
+    "question": "When does 'queue overflow' occur in a bounded array queue?",
+    "options": [
+      "Enqueue when full",
+      "Dequeue when empty",
+      "Read front element",
+      "Reset rear pointer"
+    ],
+    "answer": "Enqueue when full",
+    "hint": "The underlying capacity limit has already been reached.",
+    "description": "Queue overflow occurs when an enqueue operation attempts to insert a new item into a queue that is already at full capacity.",
+    "level": "easy"
+  },
+  {
+    "question": "Why is a stack ideal for converting infix expressions to postfix (Reverse Polish Notation)?",
+    "options": [
+      "Handles operator precedence",
+      "Eliminates parentheses",
+      "Sorts operands first",
+      "Allocates heap blocks"
+    ],
+    "answer": "Handles operator precedence",
+    "hint": "Operators with lower precedence wait on the stack until higher-precedence operators finish.",
+    "description": "A stack temporarily holds operators and parentheses to respect operator precedence and associativity when generating postfix notation.",
+    "level": "medium"
+  },
+  {
+    "question": "In a circular queue implemented with an array of size N, how does `rear` advance on enqueue?",
+    "options": [
+      "(rear + 1) mod N",
+      "rear - 1 only",
+      "rear × 2 always",
+      "front + N / 2"
+    ],
+    "answer": "(rear + 1) mod N",
+    "hint": "Modulo N wraps index N back to 0.",
+    "description": "Circular queues use modular arithmetic, advancing `rear` to `(rear + 1) mod N` so indices wrap around cleanly.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the postfix (RPN) equivalent of the infix expression `(A + B) * C`?",
+    "options": [
+      "AB+C*",
+      "ABC+*",
+      "*+ABC",
+      "AB*C+"
+    ],
+    "answer": "AB+C*",
+    "hint": "Evaluate `A + B` first (`AB+`), then multiply by `C` (`*`).",
+    "description": "Parentheses force `A + B` first (`AB+`), followed by multiplying by `C`, giving `AB+C*`.",
+    "level": "easy"
+  },
+  {
+    "question": "What does the `peek` (or `top`) operation do on a stack?",
+    "options": [
+      "Views top, no remove",
+      "Removes bottom item",
+      "Reverses all items",
+      "Empties entire stack"
+    ],
+    "answer": "Views top, no remove",
+    "hint": "It inspects the topmost element without changing the stack's contents.",
+    "description": "The `peek` or `top` operation returns the top element of the stack without popping it.",
+    "level": "easy"
+  },
+  {
+    "question": "In a 2D array stored in row-major order, how are elements laid out in contiguous memory?",
+    "options": [
+      "Row by row sequentially",
+      "Column by column first",
+      "Diagonally interleaved",
+      "Reverse index order"
+    ],
+    "answer": "Row by row sequentially",
+    "hint": "All elements of row 0 come first, followed by row 1, and so on.",
+    "description": "Row-major order stores a 2D matrix row by row in contiguous memory, which C and C++ use by default.",
+    "level": "easy"
+  },
+  {
+    "question": "Which programming language family famously uses column-major order for multi-dimensional arrays?",
+    "options": [
+      "Fortran and MATLAB",
+      "C and C++ only",
+      "HTML and CSS",
+      "SQL and Bash"
+    ],
+    "answer": "Fortran and MATLAB",
+    "hint": "Consecutive elements down a column sit adjacent in memory.",
+    "description": "Fortran and MATLAB store multi-dimensional arrays in column-major order, placing elements of the same column contiguously.",
+    "level": "medium"
+  },
+  {
+    "question": "In a circular singly linked list, what does the last node's next pointer reference?",
+    "options": [
+      "First (head) node",
+      "NULL pointer value",
+      "Previous node always",
+      "Middle list node"
+    ],
+    "answer": "First (head) node",
+    "hint": "Instead of terminating with NULL, the tail loops back to the start.",
+    "description": "In a circular singly linked list, the last node points back to the head node rather than NULL.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the time complexity of accessing the k-th element by index in a standard array of length n?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "answer": "O(1)",
+    "hint": "Direct address arithmetic computes the exact memory location immediately.",
+    "description": "Arrays support O(1) random access because any element's address can be calculated directly from the base address and index.",
+    "level": "easy"
+  },
+  {
+    "question": "In a doubly linked list, why is deleting a given node often faster than in a singly linked list?",
+    "options": [
+      "Has previous pointer",
+      "No heap pointers used",
+      "Elements stay sorted",
+      "Uses O(1) extra disk"
+    ],
+    "answer": "Has previous pointer",
+    "hint": "You do not need to scan from the head just to find the predecessor node.",
+    "description": "Because each node in a doubly linked list stores a pointer to its predecessor, you can unlink a known node directly without traversing from the head.",
+    "level": "medium"
+  },
+  {
+    "question": "A 2D array `A[0..9][0..14]` (10 rows, 15 columns) has base address 2000 and 2 bytes per element. In row-major order, what is the address of `A[3][5]`?",
+    "options": [
+      "2100",
+      "2060",
+      "2080",
+      "2120"
+    ],
+    "answer": "2100",
+    "hint": "Offset in elements = 3 × 15 + 5 = 50; multiply by 2 bytes and add to 2000.",
+    "description": "Row-major address = Base + ((i × num_cols) + j) × size = 2000 + ((3 × 15) + 5) × 2 = 2000 + 50 × 2 = 2100.",
+    "level": "medium"
+  },
+  {
+    "question": "A 2D array `B[0..5][0..7]` (6 rows, 8 columns) starts at address 500 with 4 bytes per element. In column-major order, what is the address of `B[2][4]`?",
+    "options": [
+      "604",
+      "548",
+      "580",
+      "624"
+    ],
+    "answer": "604",
+    "hint": "Offset in elements = 4 × 6 + 2 = 26; multiply by 4 bytes and add to 500.",
+    "description": "Column-major address = Base + ((j × num_rows) + i) × size = 500 + ((4 × 6) + 2) × 4 = 500 + 26 × 4 = 604.",
+    "level": "medium"
+  },
+  {
+    "question": "A full binary tree has 12 internal nodes. How many leaf nodes does it have?",
+    "options": [
+      "13 leaves",
+      "12 leaves",
+      "11 leaves",
+      "24 leaves"
+    ],
+    "answer": "13 leaves",
+    "hint": "For a full binary tree, number of leaves = internal nodes + 1.",
+    "description": "In any non-empty full binary tree, Leaves = Internal Nodes + 1 = 12 + 1 = 13 leaves.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the minimum number of comparisons needed to sort 5 distinct elements using a comparison-based sort in the worst case (`ceil(log2(5!))`)?",
+    "options": [
+      "7 comparisons",
+      "5 comparisons",
+      "6 comparisons",
+      "10 comparisons"
+    ],
+    "answer": "7 comparisons",
+    "hint": "5! = 120, and 2^6 = 64 < 120 <= 128 = 2^7.",
+    "description": "Decision-tree lower bound is ceil(log2(5!)) = ceil(log2(120)) = 7 comparisons (since 2^6 = 64 and 2^7 = 128).",
+    "level": "hard"
+  },
+  {
+    "question": "In a 0-indexed binary heap array, what is the index of the left child of node at index i?",
+    "options": [
+      "2i + 1",
+      "2i",
+      "i / 2",
+      "2i + 2"
+    ],
+    "answer": "2i + 1",
+    "hint": "For root at index 0, its left child sits at index 1.",
+    "description": "In 0-based array representation of a binary heap, node i has left child at 2i + 1 and right child at 2i + 2.",
+    "level": "easy"
+  },
+  {
+    "question": "In a 1-indexed binary heap array, what is the index of the parent of node at index i (for i > 1)?",
+    "options": [
+      "floor(i/2)",
+      "2i",
+      "floor(i/1)",
+      "i - 1"
+    ],
+    "answer": "floor(i/2)",
+    "hint": "In 1-based indexing, children of i are 2i and 2i + 1.",
+    "description": "When indexing starts at 1, the parent of node i is at floor(i / 2), while children are at 2i and 2i + 1.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the time complexity of building a binary heap from n unsorted elements using bottom-up heapify?",
+    "options": [
+      "O(n)",
+      "O(n log n)",
+      "O(log n)",
+      "O(n^2)"
+    ],
+    "answer": "O(n)",
+    "hint": "Most nodes are near the leaves where heapify does little or no work.",
+    "description": "Bottom-up Floyd heap construction runs in O(n) time because the sum of heights across all nodes is bounded by O(n).",
+    "level": "medium"
+  },
+  {
+    "question": "What is the worst-case time complexity of running `heapify` (sift-down) on a single node in a binary heap of n elements?",
+    "options": [
+      "O(log n)",
+      "O(1)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "answer": "O(log n)",
+    "hint": "A single element may travel down from the root to a leaf along the tree height.",
+    "description": "Sifting a node down a binary heap takes at most height steps, which is O(log n) in the worst case.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the auxiliary space complexity of standard in-place Heap Sort on an array of size n?",
+    "options": [
+      "O(1)",
+      "O(n)",
+      "O(log n)",
+      "O(n log n)"
+    ],
+    "answer": "O(1)",
+    "hint": "Heapify and swaps happen directly inside the input array.",
+    "description": "Standard Heap Sort sorts in place using O(1) auxiliary space (or O(log n) if recursive call stack is counted).",
+    "level": "easy"
+  },
+  {
+    "question": "In a max-heap, where is the largest element always located?",
+    "options": [
+      "At the root",
+      "At rightmost leaf",
+      "At leftmost leaf",
+      "In middle index"
+    ],
+    "answer": "At the root",
+    "hint": "Every parent is greater than or equal to its children.",
+    "description": "Because every parent holds a key >= its children in a max-heap, the maximum element always resides at index 0 (the root).",
+    "level": "easy"
+  },
+  {
+    "question": "Which operation removes and returns the highest-priority item in a max-priority queue implemented with a max-heap?",
+    "options": [
+      "Extract-Max",
+      "Insert-Key",
+      "Decrease-Key",
+      "Build-Heap"
+    ],
+    "answer": "Extract-Max",
+    "hint": "It pops the root, moves the last element to the root, and heapifies down.",
+    "description": "Extract-Max removes the maximum element at the root and restores the max-heap property in O(log n) time.",
+    "level": "easy"
+  },
+  {
+    "question": "In a max-heap, which direction does a key move when its priority is increased (`Increase-Key`)?",
+    "options": [
+      "Up toward root",
+      "Down to leaves",
+      "Left across tree",
+      "Stays in place"
+    ],
+    "answer": "Up toward root",
+    "hint": "The increased key may now exceed its parent's value, requiring sift-up.",
+    "description": "Increasing a key in a max-heap may violate the parent >= child rule upward, so the node sifts up toward the root in O(log n) time.",
+    "level": "medium"
+  },
+  {
+    "question": "How many leaf nodes exist in a binary heap of n elements?",
+    "options": [
+      "ceil(n / 2)",
+      "n - 1",
+      "floor(n / 4)",
+      "2n"
+    ],
+    "answer": "ceil(n / 2)",
+    "hint": "Roughly half of the nodes in a complete binary tree are leaves.",
+    "description": "A complete binary tree (heap) with n nodes has ceil(n / 2) leaf nodes and floor(n / 2) internal nodes.",
+    "level": "medium"
+  },
+  {
+    "question": "Why is Heap Sort generally not preferred over Quick Sort in practice for typical in-memory arrays?",
+    "options": [
+      "Poor cache locality",
+      "O(n^2) worst case",
+      "Needs O(n) extra RAM",
+      "Fails on duplicates"
+    ],
+    "answer": "Poor cache locality",
+    "hint": "Jumping between index i and 2i accesses scattered memory locations.",
+    "description": "Heap Sort has non-sequential memory access patterns during heapify, giving worse cache locality than Quick Sort's contiguous scans.",
+    "level": "medium"
+  },
+  {
+    "question": "Which operation on a binary heap takes O(log n) worst-case time in a standard array heap?",
+    "options": [
+      "Insert element",
+      "Peek maximum",
+      "Count elements",
+      "Read root index"
+    ],
+    "answer": "Insert element",
+    "hint": "Reading the maximum at the root takes O(1), while inserting sifts up along the height.",
+    "description": "Inserting into a heap places the element at the end and sifts up in O(log n) worst-case time, whereas peeking the max/min takes O(1).",
+    "level": "easy"
+  },
+  {
+    "question": "What is the essential prerequisite for applying standard Binary Search on a list or array?",
+    "options": [
+      "Sorted order",
+      "Unique keys only",
+      "Linked list nodes",
+      "Even array length"
+    ],
+    "answer": "Sorted order",
+    "hint": "Comparing the middle element only tells you which half to discard if elements are ordered.",
+    "description": "Standard Binary Search requires the search space to be sorted so comparisons against the midpoint reliably eliminate half the elements.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the best-case time complexity of Linear Search when the target is at the very first element?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "answer": "O(1)",
+    "hint": "The match is found on the very first comparison.",
+    "description": "Linear Search takes O(1) time in the best case when the target appears at index 0.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the average-case time complexity of unsuccessful Linear Search on an array of n elements?",
+    "options": [
+      "O(n)",
+      "O(1)",
+      "O(log n)",
+      "O(n^2)"
+    ],
+    "answer": "O(n)",
+    "hint": "Every single element must be checked before concluding the target is absent.",
+    "description": "When the target is not present, Linear Search inspects all n elements, taking O(n) time.",
+    "level": "easy"
+  },
+  {
+    "question": "Why is Binary Search inefficient on a standard singly linked list even if the nodes are sorted?",
+    "options": [
+      "No O(1) middle jump",
+      "Cannot compare keys",
+      "Requires extra stack",
+      "Only works on strings"
+    ],
+    "answer": "No O(1) middle jump",
+    "hint": "Reaching the middle element of a linked list takes linear pointer traversal.",
+    "description": "Linked lists lack O(1) random indexing, so finding the midpoint of a subarray takes O(n) traversal steps.",
+    "level": "medium"
+  },
+  {
+    "question": "In Binary Search on `low` and `high`, which expression avoids integer overflow when computing `mid`?",
+    "options": [
+      "low+(high-low)/2",
+      "(low + high) / 2",
+      "(high - low) × 2",
+      "low × high / 2"
+    ],
+    "answer": "low+(high-low)/2",
+    "hint": "Subtracting `low` from `high` first prevents adding two large indices past max int.",
+    "description": "`low + (high - low) / 2` computes the same midpoint mathematically while preventing signed integer overflow when `low + high` exceeds type limits.",
+    "level": "medium"
+  },
+  {
+    "question": "When is Linear Search preferable to Binary Search on an unsorted array?",
+    "options": [
+      "Unsorted data",
+      "Millions of queries",
+      "Strict O(log n) need",
+      "Pre-sorted big table"
+    ],
+    "answer": "Unsorted data",
+    "hint": "Sorting an unsorted array first costs O(n log n) time.",
+    "description": "Linear Search works on unsorted arrays without needing an O(n log n) sort first, and is also simple for small arrays.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the best-case time complexity of Binary Search when the target is right at the initial middle index?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(sqrt n)"
+    ],
+    "answer": "O(1)",
+    "hint": "The very first midpoint check hits the target.",
+    "description": "If the target element happens to sit at the initial middle position, Binary Search finishes after one comparison in O(1) time.",
+    "level": "easy"
+  },
+  {
+    "question": "Which search algorithm divides a sorted array into blocks of size roughly `sqrt(n)` and jumps ahead before a linear scan?",
+    "options": [
+      "Jump Search",
+      "Ternary Search",
+      "Depth Search",
+      "Counting Search"
+    ],
+    "answer": "Jump Search",
+    "hint": "It steps forward by fixed block sizes and then scans linearly within the matching block.",
+    "description": "Jump Search operates on sorted arrays by jumping ahead in steps of size sqrt(n) and doing a linear scan once the block is identified, taking O(sqrt(n)) time.",
+    "level": "medium"
+  },
+  {
+    "question": "In asymptotic notation, what does Big-O (`O`) formally describe?",
+    "options": [
+      "Asymptotic upper bound",
+      "Asymptotic lower bound",
+      "Exact tight bound only",
+      "Exact CPU clock ticks"
+    ],
+    "answer": "Asymptotic upper bound",
+    "hint": "It gives a ceiling on growth rate for sufficiently large inputs.",
+    "description": "Big-O notation characterizes an asymptotic upper bound on an algorithm's growth rate (f(n) <= c·g(n) for n >= n0).",
+    "level": "easy"
+  },
+  {
+    "question": "In asymptotic notation, what does Big-Omega (`Ω`) represent?",
+    "options": [
+      "Asymptotic lower bound",
+      "Asymptotic upper bound",
+      "Memory leak count",
+      "Cache miss penalty"
+    ],
+    "answer": "Asymptotic lower bound",
+    "hint": "It establishes a floor below which growth does not fall asymptotically.",
+    "description": "Big-Omega (`Ω`) denotes an asymptotic lower bound (f(n) >= c·g(n) for n >= n0).",
+    "level": "easy"
+  },
+  {
+    "question": "When is an algorithm's growth rate expressed using Big-Theta (`Θ`)?",
+    "options": [
+      "Tight upper & lower",
+      "Upper bound only",
+      "Lower bound only",
+      "Zero input size only"
+    ],
+    "answer": "Tight upper & lower",
+    "hint": "The function is bounded both above and below by constant multiples of g(n).",
+    "description": "Big-Theta (`Θ`) provides an asymptotically tight bound—meaning f(n) is both O(g(n)) and Ω(g(n)).",
+    "level": "medium"
+  },
+  {
+    "question": "What does 'space complexity' measure for an algorithm?",
+    "options": [
+      "Memory vs input size",
+      "Disk RPM speed",
+      "Network bandwidth",
+      "Loop iteration count"
+    ],
+    "answer": "Memory vs input size",
+    "hint": "It tracks auxiliary and working memory used as input size n grows.",
+    "description": "Space complexity measures how much memory an algorithm requires as a function of input size n.",
+    "level": "easy"
+  },
+  {
+    "question": "Which asymptotic growth order increases slowest as n becomes very large?",
+    "options": [
+      "O(log n)",
+      "O(n)",
+      "O(n log n)",
+      "O(n^2)"
+    ],
+    "answer": "O(log n)",
+    "hint": "Logarithmic growth flattens out compared to linear, linearithmic, and quadratic growth.",
+    "description": "For large n, O(1) < O(log n) < O(n) < O(n log n) < O(n^2) < O(2^n).",
+    "level": "easy"
+  },
+  {
+    "question": "Which algorithm time complexity class represents exponential growth as n increases?",
+    "options": [
+      "O(2^n)",
+      "O(n log n)",
+      "O(n^3)",
+      "O(log n)"
+    ],
+    "answer": "O(2^n)",
+    "hint": "Adding 1 to n roughly doubles the number of operations.",
+    "description": "O(2^n) is exponential time complexity, growing much faster than any polynomial O(n^k).",
+    "level": "easy"
+  },
+  {
+    "question": "What is the main distinction between 'worst-case time' and 'Big-O notation'?",
+    "options": [
+      "Scenario vs bound",
+      "RAM vs CPU clock",
+      "Recursion vs loop",
+      "Sorted vs unsorted"
+    ],
+    "answer": "Scenario vs bound",
+    "hint": "Worst case is a scenario over inputs; Big-O is a mathematical bound on growth rate.",
+    "description": "Worst case refers to the hardest input instance of size n, while Big-O is an asymptotic upper-bound notation (applicable to worst, average, or best case).",
+    "level": "medium"
+  },
+  {
+    "question": "What is the maximum number of comparisons Binary Search makes on a sorted array of 1,024 elements?",
+    "options": [
+      "11 comparisons",
+      "10 comparisons",
+      "9 comparisons",
+      "12 comparisons"
+    ],
+    "answer": "11 comparisons",
+    "hint": "floor(log2(1024)) + 1 = 10 + 1.",
+    "description": "For n = 1,024 = 2^10, binary search takes at most floor(log2(1024)) + 1 = 10 + 1 = 11 comparisons.",
+    "level": "medium"
+  },
+  {
+    "question": "A max-heap has 20 elements in a 0-indexed array. What is the index of the parent of the element at index 9?",
+    "options": [
+      "4",
+      "5",
+      "8",
+      "19"
+    ],
+    "answer": "4",
+    "hint": "In 0-based indexing, parent index = (i - 1) // 2 = (9 - 1) // 2.",
+    "description": "For 0-based indexing, parent((9 - 1) / 2) = 8 / 2 = 4.",
+    "level": "easy"
+  },
+  {
+    "question": "If an algorithm executes `3n^2 + 5n + 2` basic operations for input size n = 10, what is the exact total operation count?",
+    "options": [
+      "352 operations",
+      "307 operations",
+      "350 operations",
+      "107 operations"
+    ],
+    "answer": "352 operations",
+    "hint": "Substitute n = 10: 3(100) + 5(10) + 2 = 300 + 50 + 2.",
+    "description": "3(10^2) + 5(10) + 2 = 300 + 50 + 2 = 352 operations.",
+    "level": "easy"
+  },
+  {
+    "question": "A sorted array of 256 elements is searched using Binary Search. At most how many times can the search interval be halved?",
+    "options": [
+      "8 times",
+      "7 times",
+      "9 times",
+      "16 times"
+    ],
+    "answer": "8 times",
+    "hint": "256 = 2^8, so halving repeatedly reaches 1 in log2(256) steps.",
+    "description": "Since 256 = 2^8, halving the interval repeatedly takes log2(256) = 8 halving steps.",
+    "level": "medium"
+  },
+  {
+    "question": "In open addressing, which probing technique checks consecutive slots `(h(k) + i) mod m` when a collision occurs?",
+    "options": [
+      "Linear probing",
+      "Quadratic probing",
+      "Double hashing",
+      "Separate chaining"
+    ],
+    "answer": "Linear probing",
+    "hint": "It steps forward one slot at a time (i = 0, 1, 2, ...), which can cause primary clustering.",
+    "description": "Linear probing inspects adjacent table slots sequentially using `(h(k) + i) mod m` until an empty slot is found.",
+    "level": "easy"
+  },
+  {
+    "question": "What major performance issue is caused by Linear Probing as contiguous occupied blocks grow?",
+    "options": [
+      "Primary clustering",
+      "Stack overflow",
+      "Infinite recursion",
+      "Tree imbalance"
+    ],
+    "answer": "Primary clustering",
+    "hint": "Long runs of filled slots grow longer and increase average probe lengths.",
+    "description": "Primary clustering occurs in linear probing when colliding keys form long contiguous blocks of occupied slots, slowing down searches and insertions.",
+    "level": "medium"
+  },
+  {
+    "question": "How does Double Hashing reduce clustering compared to linear and quadratic probing?",
+    "options": [
+      "Key-based step size",
+      "Sorts bucket chains",
+      "Uses fixed step of 2",
+      "Doubles key bits first"
+    ],
+    "answer": "Key-based step size",
+    "hint": "A second hash function `h2(k)` determines the probe interval for each key.",
+    "description": "Double hashing computes `(h1(k) + i * h2(k)) mod m`, giving different keys different probe sequences even if they collide initially.",
+    "level": "medium"
+  },
+  {
+    "question": "In Quadratic Probing, how does the probe offset grow with probe step `i`?",
+    "options": [
+      "Proportional to i^2",
+      "Proportional to 2^i",
+      "Fixed at constant 1",
+      "Decreases by i - 1"
+    ],
+    "answer": "Proportional to i^2",
+    "hint": "Probe positions follow `h(k) + c1*i + c2*i^2 (mod m)`.",
+    "description": "Quadratic probing uses a quadratic function of `i` (such as `(h(k) + i^2) mod m`), eliminating primary clustering though secondary clustering can still occur.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the 'load factor' (`alpha`) of a hash table with `n` stored elements and `m` buckets/slots?",
+    "options": [
+      "n / m",
+      "m / n",
+      "n + m",
+      "n * m"
+    ],
+    "answer": "n / m",
+    "hint": "It represents the average number of elements per slot.",
+    "description": "The load factor is defined as alpha = n / m, where n is the number of entries and m is the table size.",
+    "level": "easy"
+  },
+  {
+    "question": "In open addressing without chaining, why must deleted entries be marked with a special 'tombstone' (deleted marker) instead of simply cleared to empty?",
+    "options": [
+      "Keeps probe chains intact",
+      "Frees disk sectors fast",
+      "Prevents integer overflow",
+      "Encrypts removed keys"
+    ],
+    "answer": "Keeps probe chains intact",
+    "hint": "Clearing a slot to empty would prematurely stop searches for keys probed past that slot.",
+    "description": "A tombstone marker ensures lookups continue probing past a deleted slot rather than falsely stopping at an empty slot.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the expected average-case time complexity for search, insert, and delete in a hash table with a good uniform hash function and low load factor?",
+    "options": [
+      "O(1)",
+      "O(log n)",
+      "O(n)",
+      "O(n log n)"
+    ],
+    "answer": "O(1)",
+    "hint": "Direct address computation avoids scanning all elements.",
+    "description": "Under simple uniform hashing with bounded load factor, hash table operations run in O(1) expected time.",
+    "level": "easy"
+  },
+  {
+    "question": "Which property is essential for a well-designed hash function in hash tables?",
+    "options": [
+      "Uniform distribution",
+      "Random output per call",
+      "Reversible decryption",
+      "Sorted output indices"
+    ],
+    "answer": "Uniform distribution",
+    "hint": "It must also be deterministic—always mapping the same key to the same index.",
+    "description": "A good hash function is deterministic, fast to compute, and distributes keys uniformly across slots to minimize collisions.",
+    "level": "easy"
+  },
+  {
+    "question": "In a directed graph, what does the 'in-degree' of a vertex `v` count?",
+    "options": [
+      "Edges entering v",
+      "Edges leaving v",
+      "All self-loops only",
+      "Disconnected nodes"
+    ],
+    "answer": "Edges entering v",
+    "hint": "Incoming arrows point into vertex v; outgoing arrows count toward out-degree.",
+    "description": "The in-degree of vertex v in a directed graph is the number of directed edges whose head (destination) is v.",
+    "level": "easy"
+  },
+  {
+    "question": "In an undirected graph without self-loops, what is true about its adjacency matrix `A`?",
+    "options": [
+      "Symmetric (A[i][j]=A[j][i])",
+      "Upper triangular only",
+      "All entries equal 1",
+      "Diagonal holds degrees"
+    ],
+    "answer": "Symmetric (A[i][j]=A[j][i])",
+    "hint": "An undirected edge between i and j connects both directions equally.",
+    "description": "Because edges in an undirected graph are bidirectional, A[i][j] equals A[j][i], making the adjacency matrix symmetric.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the time complexity of Breadth-First Search (BFS) on a graph with `V` vertices and `E` edges represented by an adjacency list?",
+    "options": [
+      "O(V + E)",
+      "O(V * E)",
+      "O(V^2)",
+      "O(E log V)"
+    ],
+    "answer": "O(V + E)",
+    "hint": "Every vertex is enqueued once and every edge is explored once (or twice if undirected).",
+    "description": "Using an adjacency list, BFS visits each reachable vertex and traverses its incident edges in O(V + E) time.",
+    "level": "easy"
+  },
+  {
+    "question": "In an unweighted graph, which traversal algorithm guarantees finding the shortest path (fewest edges) from a source vertex to all reachable vertices?",
+    "options": [
+      "BFS",
+      "DFS",
+      "Inorder",
+      "Postorder"
+    ],
+    "answer": "BFS",
+    "hint": "It explores all vertices at distance k before moving to distance k + 1.",
+    "description": "Breadth-First Search (BFS) expands outward layer by layer, guaranteeing minimum-edge shortest paths in unweighted graphs.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the time complexity of checking whether a specific edge `(u, v)` exists using an adjacency matrix vs an adjacency list (with degree `deg(u)`)?",
+    "options": [
+      "O(1) vs O(deg(u))",
+      "O(V) vs O(1)",
+      "O(E) vs O(V^2)",
+      "O(log V) vs O(1)"
+    ],
+    "answer": "O(1) vs O(deg(u))",
+    "hint": "Matrix lookup checks `matrix[u][v]` directly, while a list scans neighbors of `u`.",
+    "description": "An adjacency matrix checks edge existence in O(1) array indexing, whereas an adjacency list scans u's neighbor list in O(deg(u)) time.",
+    "level": "medium"
+  },
+  {
+    "question": "Which type of directed graph allows Topological Sorting of its vertices?",
+    "options": [
+      "Directed Acyclic Graph",
+      "Complete Cyclic Graph",
+      "Undirected Tree Graph",
+      "Disconnected Bipartite"
+    ],
+    "answer": "Directed Acyclic Graph",
+    "hint": "A cycle makes linear dependency ordering impossible.",
+    "description": "Topological sorting is defined only for Directed Acyclic Graphs (DAGs), ordering vertices so every directed edge u -> v has u before v.",
+    "level": "medium"
+  },
+  {
+    "question": "In Depth-First Search (DFS) on a directed graph, what does encountering a 'back edge' to an ancestor currently on the recursion stack indicate?",
+    "options": [
+      "Graph contains a cycle",
+      "Graph is bipartite",
+      "Tree is balanced",
+      "Zero in-degree root"
+    ],
+    "answer": "Graph contains a cycle",
+    "hint": "Reaching an active ancestor closes a directed loop.",
+    "description": "A back edge in DFS points from a vertex to one of its ancestors in the DFS tree, proving the graph has a cycle.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the maximum number of edges in a simple undirected graph with `V` vertices (no self-loops or parallel edges)?",
+    "options": [
+      "V(V - 1) / 2",
+      "V(V + 1) / 2",
+      "V^2",
+      "2V - 1"
+    ],
+    "answer": "V(V - 1) / 2",
+    "hint": "It equals the combination `V choose 2`.",
+    "description": "Each pair of distinct vertices can share at most one edge, giving at most V(V - 1) / 2 edges in a simple undirected graph.",
+    "level": "medium"
+  },
+  {
+    "question": "A hash table of size 10 uses `h(k) = k mod 10` with Linear Probing. Keys 23, 43, and 13 are inserted in order. At which index is key 13 placed?",
+    "options": [
+      "5",
+      "3",
+      "4",
+      "6"
+    ],
+    "answer": "5",
+    "hint": "23 goes to 3, 43 probes to 4, and 13 probes past 3 and 4 to the next free slot.",
+    "description": "23 mod 10 = 3 (placed at 3). 43 mod 10 = 3 -> collides -> placed at 4. 13 mod 10 = 3 -> collides at 3 and 4 -> placed at 5.",
+    "level": "medium"
+  },
+  {
+    "question": "A hash table has 25 slots and currently stores 18 elements. What is its load factor?",
+    "options": [
+      "0.72",
+      "0.25",
+      "1.39",
+      "0.18"
+    ],
+    "answer": "0.72",
+    "hint": "Divide number of elements (18) by total slots (25).",
+    "description": "Load factor alpha = n / m = 18 / 25 = 0.72.",
+    "level": "easy"
+  },
+  {
+    "question": "In an undirected graph with 6 vertices, the vertex degrees are 2, 3, 3, 2, 4, and 2. How many edges does the graph have?",
+    "options": [
+      "8 edges",
+      "16 edges",
+      "6 edges",
+      "12 edges"
+    ],
+    "answer": "8 edges",
+    "hint": "By the Handshaking Lemma, sum of degrees = 2 × number of edges.",
+    "description": "Sum of degrees = 2 + 3 + 3 + 2 + 4 + 2 = 16. By the Handshaking Lemma, E = 16 / 2 = 8 edges.",
+    "level": "easy"
+  },
+  {
+    "question": "A simple undirected graph has 8 vertices. What is the maximum possible number of edges in this graph?",
+    "options": [
+      "28 edges",
+      "56 edges",
+      "64 edges",
+      "16 edges"
+    ],
+    "answer": "28 edges",
+    "hint": "Compute V(V - 1) / 2 for V = 8.",
+    "description": "Maximum edges = 8 × (8 - 1) / 2 = 56 / 2 = 28 edges.",
+    "level": "easy"
+  },
+  {
+    "question": "When deleting a node with two children in a Binary Search Tree, which replacement node preserves the BST ordering property?",
+    "options": [
+      "Inorder successor",
+      "Any leftmost leaf",
+      "Root node always",
+      "Parent key directly"
+    ],
+    "answer": "Inorder successor",
+    "hint": "The smallest key in the right subtree (or largest in the left subtree) keeps everything ordered.",
+    "description": "Replacing a two-child BST node with its inorder successor (minimum of right subtree) or inorder predecessor preserves the BST invariant.",
+    "level": "medium"
+  },
+  {
+    "question": "In an AVL tree, which rotation sequence restores balance when a node is inserted into the right subtree of a left child (Left-Right case)?",
+    "options": [
+      "Left then Right",
+      "Right then Left",
+      "Single Left only",
+      "Single Right only"
+    ],
+    "answer": "Left then Right",
+    "hint": "First straighten the inner kink with a left rotation on the left child, then rotate right at the unbalanced node.",
+    "description": "A Left-Right (LR) imbalance is resolved by performing a left rotation on the left child followed by a right rotation at the unbalanced ancestor.",
+    "level": "medium"
+  },
+  {
+    "question": "In a circular queue of capacity 8 (`indices 0..7`), `front = 5` and `rear = 2` (both inclusive of occupied slots). How many elements are in the queue?",
+    "options": [
+      "6 elements",
+      "3 elements",
+      "7 elements",
+      "5 elements"
+    ],
+    "answer": "6 elements",
+    "hint": "Count occupied slots from 5 through 7 and 0 through 2 inclusive.",
+    "description": "Occupied indices are 5, 6, 7, 0, 1, 2—which equals `(2 - 5 + 8) mod 8 + 1 = 5 + 1 = 6` elements.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the prefix (Polish notation) form of the infix expression `(A - B) / (C + D * E)`?",
+    "options": [
+      "/-AB+C*DE",
+      "/ - A B + C * D E",
+      "AB-CDE*+/",
+      "-AB/+C*DE"
+    ],
+    "answer": "/-AB+C*DE",
+    "hint": "`-AB` is numerator, `+C*DE` is denominator (`*DE` before `+C`), and `/` goes at the front.",
+    "description": "Numerator `A - B` in prefix is `-AB`. Denominator `C + (D * E)` is `+C*DE`. Dividing them gives `/-AB+C*DE`.",
+    "level": "hard"
+  },
+  {
+    "question": "In a hash table of size 13 using double hashing `h(k, i) = (h1(k) + i * h2(k)) mod 13`, why must `h2(k)` never evaluate to 0?",
+    "options": [
+      "Stuck on same slot",
+      "Causes stack crash",
+      "Skips even indices",
+      "Doubles table size"
+    ],
+    "answer": "Stuck on same slot",
+    "hint": "If `h2(k) = 0`, every probe `i` repeats the exact same index `h1(k)`.",
+    "description": "If `h2(k)` were 0, probing would repeatedly check only `h1(k)` instead of stepping through alternative slots.",
+    "level": "medium"
+  },
+  {
+    "question": "In a graph with `V` vertices and `E` edges, what is the worst-case time complexity of DFS when checking connectivity across all components using an adjacency list?",
+    "options": [
+      "O(V + E)",
+      "O(V^2 + E)",
+      "O(E log V)",
+      "O(V * E)"
+    ],
+    "answer": "O(V + E)",
+    "hint": "Each vertex is marked visited once and each edge in the adjacency list is examined once per direction.",
+    "description": "Traversing an entire graph via DFS with an adjacency list visits every vertex once and scans every edge once (or twice in undirected graphs), taking O(V + E) time.",
+    "level": "easy"
+  },
+  {
+    "question": "A 3D array `C[0..3][0..4][0..5]` (4 × 5 × 6) starts at base address 1000 with 2 bytes per element. In row-major order, what is the address of `C[1][2][3]`?",
+    "options": [
+      "1106",
+      "1053",
+      "1080",
+      "1120"
+    ],
+    "answer": "1106",
+    "hint": "Element offset = `1*(5*6) + 2*6 + 3 = 30 + 12 + 3 = 45`; multiply by 2 and add to 1000.",
+    "description": "Element index offset = ((1 × 5 + 2) × 6 + 3) = 45 elements. Byte address = 1000 + 45 × 2 = 1106.",
+    "level": "hard"
+  },
+  {
+    "question": "Which algorithm finds the k-th smallest element in an unsorted array of size n in O(n) average time without fully sorting the array?",
+    "options": [
+      "Quickselect",
+      "Merge Sort",
+      "Heap Sort",
+      "Binary Search"
+    ],
+    "answer": "Quickselect",
+    "hint": "Like Quick Sort partitioning, it recurses into only the single partition containing the target rank.",
+    "description": "Quickselect partitions around a pivot and recurses into only one side, achieving O(n) expected time for order statistics.",
+    "level": "medium"
+  },
+  {
+    "question": "How can you find the median of a continuously streaming sequence of numbers in O(log n) per insertion and O(1) to read the median?",
+    "options": [
+      "Two balanced heaps",
+      "Sorted fixed array",
+      "Singly linked list",
+      "Circular queue"
+    ],
+    "answer": "Two balanced heaps",
+    "hint": "A max-heap holds the lower half and a min-heap holds the upper half, kept within size 1 of each other.",
+    "description": "Maintaining a max-heap for the smaller half and a min-heap for the larger half lets you insert in O(log n) and inspect the median in O(1).",
+    "level": "hard"
+  },
+  {
+    "question": "Which search technique can find the maximum of a unimodal (strictly increasing then strictly decreasing) array in O(log n) comparisons?",
+    "options": [
+      "Ternary search",
+      "Linear search",
+      "Counting sort",
+      "Topological sort"
+    ],
+    "answer": "Ternary search",
+    "hint": "Comparing two midpoints `m1` and `m2` discards one-third of the unimodal range each step.",
+    "description": "Ternary search (or peak-finding binary search on slope) narrows a unimodal interval in logarithmic time by comparing two interior points.",
+    "level": "hard"
+  }
+]

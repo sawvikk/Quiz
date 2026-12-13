@@ -1,0 +1,366 @@
+[
+  {
+    "question": "Which normal form eliminates transitive functional dependencies from a relation that is already in 2NF?",
+    "options": [
+      "3NF",
+      "1NF",
+      "BCNF",
+      "4NF"
+    ],
+    "answer": "3NF",
+    "hint": "Every non-key attribute must depend directly on the primary key, not on another non-key attribute.",
+    "description": "Third Normal Form (3NF) removes transitive dependencies so non-prime attributes depend solely on candidate keys.",
+    "level": "easy"
+  },
+  {
+    "question": "What does First Normal Form (1NF) require for attributes in a relational table?",
+    "options": [
+      "Atomic scalar values",
+      "No foreign keys",
+      "BCNF determinants",
+      "Lossless join only"
+    ],
+    "answer": "Atomic scalar values",
+    "hint": "Repeating groups and multi-valued columns are split into atomic fields.",
+    "description": "1NF requires each table cell to hold a single atomic value with no repeating groups or arrays.",
+    "level": "easy"
+  },
+  {
+    "question": "Which dependency is eliminated when moving a table from 1NF to Second Normal Form (2NF)?",
+    "options": [
+      "Partial dependency",
+      "Join dependency",
+      "Multi-valued dep",
+      "Candidate key loop"
+    ],
+    "answer": "Partial dependency",
+    "hint": "Occurs when a non-key attribute depends on only part of a composite primary key.",
+    "description": "2NF removes partial dependencies so every non-key attribute depends on the entire primary key.",
+    "level": "medium"
+  },
+  {
+    "question": "In Boyce-Codd Normal Form (BCNF), what must hold for every non-trivial functional dependency X -> Y?",
+    "options": [
+      "X is a superkey",
+      "Y is a primary key",
+      "X has one column",
+      "Y is non-prime"
+    ],
+    "answer": "X is a superkey",
+    "hint": "Every determinant in a non-trivial FD must uniquely identify a tuple.",
+    "description": "BCNF requires that for every non-trivial functional dependency X -> Y, X must be a superkey of the relation.",
+    "level": "medium"
+  },
+  {
+    "question": "Which SQL constraint ensures that all values in a column or column set are distinct across rows?",
+    "options": [
+      "UNIQUE",
+      "DEFAULT",
+      "CHECK",
+      "INDEX"
+    ],
+    "answer": "UNIQUE",
+    "hint": "Unlike PRIMARY KEY, a table can generally define multiple constraints of this type.",
+    "description": "The UNIQUE constraint enforces distinctness across rows for the specified column or combination of columns.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the primary purpose of a FOREIGN KEY constraint in a relational database?",
+    "options": [
+      "Referential integrity",
+      "Faster string sorting",
+      "Data compression",
+      "Query plan caching"
+    ],
+    "answer": "Referential integrity",
+    "hint": "It links a child column to a referenced key in a parent table.",
+    "description": "A foreign key maintains referential integrity by ensuring a referencing value matches an existing referenced row or is NULL (if allowed).",
+    "level": "easy"
+  },
+  {
+    "question": "Which ACID property guarantees that a transaction either completes entirely or leaves no partial changes?",
+    "options": [
+      "Atomicity",
+      "Isolation",
+      "Durability",
+      "Consistency"
+    ],
+    "answer": "Atomicity",
+    "hint": "Follows the 'all-or-nothing' rule during commits and rollbacks.",
+    "description": "Atomicity ensures all operations within a transaction succeed together or roll back completely if any failure occurs.",
+    "level": "easy"
+  },
+  {
+    "question": "Which ACID property ensures committed transactions survive system crashes or power loss?",
+    "options": [
+      "Durability",
+      "Atomicity",
+      "Isolation",
+      "Serializability"
+    ],
+    "answer": "Durability",
+    "hint": "Typically achieved using write-ahead logging (WAL) and non-volatile storage.",
+    "description": "Durability guarantees that once a transaction commits, its effects persist even after crashes or restarts.",
+    "level": "easy"
+  },
+  {
+    "question": "Which concurrency anomaly occurs when Transaction T1 reads a row, T2 modifies and commits it, and T1 re-reads a changed value?",
+    "options": [
+      "Non-repeatable read",
+      "Lost update",
+      "Phantom read",
+      "Deadlock cycle"
+    ],
+    "answer": "Non-repeatable read",
+    "hint": "The same existing row yields different values within the same transaction.",
+    "description": "A non-repeatable read happens when a transaction reads the same row twice and gets different values because another committed transaction updated it in between.",
+    "level": "medium"
+  },
+  {
+    "question": "Which concurrency anomaly happens when a re-executed query returns new rows inserted by another committed transaction?",
+    "options": [
+      "Phantom read",
+      "Dirty read",
+      "Deadlock",
+      "Checkpointing"
+    ],
+    "answer": "Phantom read",
+    "hint": "New matching rows 'appear' between two identical range or filter queries.",
+    "description": "Phantom reads occur when newly inserted or deleted rows matching a search condition appear during a transaction's repeated query.",
+    "level": "medium"
+  },
+  {
+    "question": "What does a 'dirty read' mean in database transaction isolation?",
+    "options": [
+      "Reading uncommitted data",
+      "Reading encrypted rows",
+      "Skipping index scans",
+      "Dropping temp tables"
+    ],
+    "answer": "Reading uncommitted data",
+    "hint": "The data being read might later be rolled back by the writer transaction.",
+    "description": "A dirty read occurs when a transaction reads modifications made by another transaction that has not yet committed.",
+    "level": "easy"
+  },
+  {
+    "question": "In Strict Two-Phase Locking (Strict 2PL), when are exclusive (X) locks released?",
+    "options": [
+      "After commit or abort",
+      "Right after read op",
+      "Before shrinking phase",
+      "At table creation"
+    ],
+    "answer": "After commit or abort",
+    "hint": "Holding write locks until transaction end prevents cascading aborts.",
+    "description": "Strict 2PL holds all exclusive locks until the transaction commits or aborts, guaranteeing recoverability and avoiding cascading rollbacks.",
+    "level": "medium"
+  },
+  {
+    "question": "In a B+ tree index, where are actual data pointers (or records) stored?",
+    "options": [
+      "Only in leaf nodes",
+      "Only in root node",
+      "In all internal nodes",
+      "In hash buckets"
+    ],
+    "answer": "Only in leaf nodes",
+    "hint": "Internal nodes store separator keys and child pointers to guide search.",
+    "description": "In a B+ tree, search keys and child pointers sit in internal nodes while leaf nodes hold index entries/data pointers and link sequentially.",
+    "level": "easy"
+  },
+  {
+    "question": "Why are B+ trees widely preferred over binary search trees for disk-based database indexing?",
+    "options": [
+      "High fan-out, low height",
+      "No disk seeks needed",
+      "Zero key comparisons",
+      "Fixed 2-way branching"
+    ],
+    "answer": "High fan-out, low height",
+    "hint": "Many keys and pointers fit per disk block, keeping tree depth small.",
+    "description": "High fan-out per node keeps B+ tree height very small, minimizing expensive disk block I/O operations during lookups.",
+    "level": "medium"
+  },
+  {
+    "question": "What advantage do linked leaf nodes give a B+ tree during database queries?",
+    "options": [
+      "Fast range scans",
+      "O(1) random lookup",
+      "Automatic sharding",
+      "No node splits"
+    ],
+    "answer": "Fast range scans",
+    "hint": "Once the starting key is reached, adjacent keys can be scanned sequentially.",
+    "description": "Sequential pointers linking leaf nodes allow efficient range queries without repeatedly traversing back up to internal nodes.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the key difference between a clustered index and a non-clustered (secondary) index?",
+    "options": [
+      "Data sort order matches",
+      "Uses no search keys",
+      "Disallows duplicates",
+      "Stored only in RAM"
+    ],
+    "answer": "Data sort order matches",
+    "hint": "A table can have only one physical row order on disk.",
+    "description": "A clustered index determines the physical storage order of table rows, whereas a non-clustered index maintains a separate lookup structure.",
+    "level": "medium"
+  },
+  {
+    "question": "Which SQL clause filters grouped rows after `GROUP BY` and aggregate functions are evaluated?",
+    "options": [
+      "HAVING",
+      "WHERE",
+      "ORDER BY",
+      "DISTINCT"
+    ],
+    "answer": "HAVING",
+    "hint": "`WHERE` filters individual rows before grouping, whereas this clause filters groups.",
+    "description": "The HAVING clause filters aggregated groups produced by GROUP BY, unlike WHERE which filters rows prior to aggregation.",
+    "level": "easy"
+  },
+  {
+    "question": "Which relational algebra operation combines tuples from two union-compatible relations that appear in either or both?",
+    "options": [
+      "Union",
+      "Projection",
+      "Selection",
+      "Natural join"
+    ],
+    "answer": "Union",
+    "hint": "Denoted by the symbol U and removes duplicate tuples.",
+    "description": "Relational union (R U S) returns distinct tuples belonging to relation R, relation S, or both, provided R and S are union-compatible.",
+    "level": "easy"
+  },
+  {
+    "question": "Which relational algebra operation selects a subset of columns from a relation?",
+    "options": [
+      "Projection",
+      "Selection",
+      "Cartesian product",
+      "Set difference"
+    ],
+    "answer": "Projection",
+    "hint": "Denoted by Greek letter pi and eliminates duplicate rows in relational algebra.",
+    "description": "Projection outputs specified attributes (columns) from a relation and eliminates duplicate tuples in standard relational algebra.",
+    "level": "easy"
+  },
+  {
+    "question": "What does `LEFT OUTER JOIN` return when a row in the left table has no matching row in the right table?",
+    "options": [
+      "Left row, NULLs right",
+      "Drops unmatched left",
+      "Only matching keys",
+      "Duplicates right table"
+    ],
+    "answer": "Left row, NULLs right",
+    "hint": "All rows from the left table are preserved in the result set.",
+    "description": "A LEFT OUTER JOIN includes all rows from the left table and fills right-side columns with NULL when no match exists.",
+    "level": "easy"
+  },
+  {
+    "question": "In Entity-Relationship (ER) modeling, what is a 'weak entity'?",
+    "options": [
+      "Needs owner key",
+      "Has no attributes",
+      "Cannot have relations",
+      "Always a view table"
+    ],
+    "answer": "Needs owner key",
+    "hint": "It relies on an identifying relationship and a partial key (discriminator).",
+    "description": "A weak entity lacks a primary key of its own and depends on an identifying owner entity plus a partial key to uniquely identify instances.",
+    "level": "medium"
+  },
+  {
+    "question": "What does a `TRUNCATE TABLE` statement do compared to `DELETE` without a `WHERE` clause in SQL?",
+    "options": [
+      "Deallocates data pages",
+      "Deletes table schema",
+      "Rolls back autocommit",
+      "Renames all columns"
+    ],
+    "answer": "Deallocates data pages",
+    "hint": "It generally logs page deallocations rather than individual row deletions.",
+    "description": "TRUNCATE removes all rows quickly by deallocating data pages used by the table while keeping the table structure intact.",
+    "level": "medium"
+  },
+  {
+    "question": "What is a 'candidate key' in a relational schema?",
+    "options": [
+      "Minimal superkey",
+      "Any foreign key",
+      "Nullable attribute",
+      "Indexed view column"
+    ],
+    "answer": "Minimal superkey",
+    "hint": "Removing any attribute from it breaks unique tuple identification.",
+    "description": "A candidate key is a superkey with no proper subset that is also a superkey (uniqueness plus minimality).",
+    "level": "easy"
+  },
+  {
+    "question": "Which isolation level in SQL prevents dirty reads and non-repeatable reads, yet still permits phantom reads?",
+    "options": [
+      "Repeatable Read",
+      "Read Uncommitted",
+      "Read Committed",
+      "Serializable"
+    ],
+    "answer": "Repeatable Read",
+    "hint": "Standard ANSI SQL isolation level sitting just below Serializable.",
+    "description": "Repeatable Read prevents dirty and non-repeatable reads, though phantom reads may still occur unless range/predicate locks are enforced.",
+    "level": "hard"
+  },
+  {
+    "question": "A B+ tree allows at most 7 pointers in a node. What is the minimum number of keys in a non-root leaf node?",
+    "options": [
+      "3",
+      "2",
+      "4",
+      "6"
+    ],
+    "answer": "3",
+    "hint": "For order n = 7, compute ceiling of (n - 1) / 2.",
+    "description": "With maximum pointers n = 7, minimum keys in a non-root leaf is ceil((7 - 1) / 2) = ceil(6 / 2) = 3.",
+    "level": "medium"
+  },
+  {
+    "question": "A table has 1,000,000 rows, and each data block holds 250 rows. Assuming no free slack space, how many data blocks are needed?",
+    "options": [
+      "4,000 blocks",
+      "2,500 blocks",
+      "400 blocks",
+      "25,000 blocks"
+    ],
+    "answer": "4,000 blocks",
+    "hint": "Divide total rows (1,000,000) by rows per block (250).",
+    "description": "Blocks required = 1,000,000 / 250 = 4,000 data blocks.",
+    "level": "easy"
+  },
+  {
+    "question": "A disk block is 4,096 bytes. Each record is 128 bytes with no block overhead. How many records fit in one block?",
+    "options": [
+      "32 records",
+      "16 records",
+      "64 records",
+      "8 records"
+    ],
+    "answer": "32 records",
+    "hint": "Divide 4,096 bytes by 128 bytes per record.",
+    "description": "Blocking factor = 4,096 / 128 = 32 records per block.",
+    "level": "easy"
+  },
+  {
+    "question": "A B+ tree has order (max pointers) p = 10. What is the minimum number of children for a non-root internal node?",
+    "options": [
+      "5 children",
+      "4 children",
+      "6 children",
+      "9 children"
+    ],
+    "answer": "5 children",
+    "hint": "For order p = 10, compute ceiling of p / 2.",
+    "description": "A non-root internal node in a B+ tree of order p = 10 requires at least ceil(10 / 2) = 5 children.",
+    "level": "medium"
+  }
+]

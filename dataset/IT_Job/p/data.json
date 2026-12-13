@@ -1,0 +1,1029 @@
+[
+  {
+    "question": "What is the main function of a rectifier in an electronic circuit?",
+    "options": [
+      "Converts AC to DC",
+      "Converts DC to AC",
+      "Stores energy in a magnetic field",
+      "Generates periodic signals"
+    ],
+    "answer": "Converts AC to DC",
+    "hint": "Think about changing alternating current into direct current.",
+    "description": "A rectifier converts alternating current (AC) into direct current (DC).",
+    "level": "easy"
+  },
+  {
+    "question": "Which component converts direct current (DC) into alternating current (AC)?",
+    "options": [
+      "Inverter",
+      "Rectifier",
+      "Capacitor",
+      "Fuse"
+    ],
+    "answer": "Inverter",
+    "hint": "It performs the reverse conversion of a rectifier.",
+    "description": "An inverter converts DC power into AC power.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the primary role of a transformer in electrical systems?",
+    "options": [
+      "Changes AC voltage",
+      "Converts DC into light",
+      "Protects against overcurrent by melting",
+      "Regulates DC voltage via reverse breakdown"
+    ],
+    "answer": "Changes AC voltage",
+    "hint": "It works with alternating current and steps voltage up or down.",
+    "description": "A transformer steps AC voltage up or down through electromagnetic induction.",
+    "level": "easy"
+  },
+  {
+    "question": "How does a standard diode behave with respect to electric current?",
+    "options": [
+      "Allows current primarily in one direction",
+      "Amplifies weak AC signals",
+      "Stores energy in an electric field",
+      "Provides backup power during outages"
+    ],
+    "answer": "Allows current primarily in one direction",
+    "hint": "It acts like a one-way valve for current.",
+    "description": "A diode conducts current easily in one direction (forward bias) while blocking it in the opposite direction.",
+    "level": "easy"
+  },
+  {
+    "question": "Which component is specifically used for voltage regulation?",
+    "options": [
+      "Zener diode",
+      "Relay",
+      "Inductor",
+      "Inverter"
+    ],
+    "answer": "Zener diode",
+    "hint": "It is a special type of diode designed to operate in its reverse breakdown region.",
+    "description": "A Zener diode maintains a nearly constant output voltage and is used for voltage regulation.",
+    "level": "easy"
+  },
+  {
+    "question": "Zener diode is a _______ conducting device",
+    "options": [
+      "Bidirectional",
+      "Unidirectional",
+      "Tridirectional",
+      "Multidirectional"
+    ],
+    "answer": "Bidirectional",
+    "hint": "It can conduct current in both directions under specific conditions.",
+    "description": "A Zener diode is a bidirectional conducting device that allows current to flow in both directions when properly biased.",
+    "level": "easy"
+  },
+  {
+    "question": "Which of the following does not achieve encapsulation?",
+    "options": [
+      "Using Private access specifiers",
+      "Using classes in OOP",
+      "Using Getter and Setter methods",
+      "Using Global variables"
+    ],
+    "answer": "Using Global variables",
+    "hint": "Encapsulation restricts direct access to internal details.",
+    "description": "Encapsulation is achieved by using private access specifiers and providing controlled access through public methods.",
+    "level": "easy"
+  },
+  {
+    "question": "What does an LED do when energized?",
+    "options": [
+      "Converts electrical energy into light",
+      "Opposes current flow to drop voltage",
+      "Stores energy in a magnetic field",
+      "Switches high power using a coil"
+    ],
+    "answer": "Converts electrical energy into light",
+    "hint": "LED stands for light-emitting diode.",
+    "description": "An LED (light-emitting diode) emits light when electrical current passes through it.",
+    "level": "easy"
+  },
+  {
+    "question": "What are the two main functions of a transistor?",
+    "options": [
+      "Switching and amplification",
+      "Rectification and filtering",
+      "Energy storage and isolation",
+      "Frequency division and power backup"
+    ],
+    "answer": "Switching and amplification",
+    "hint": "It can turn a circuit on/off or boost a smaller signal into a larger one.",
+    "description": "Transistors act as electronic switches and signal amplifiers in circuits.",
+    "level": "easy"
+  },
+  {
+    "question": "How does a capacitor store electrical energy?",
+    "options": [
+      "In an electric field",
+      "In a magnetic field",
+      "As chemical potential",
+      "As heat across a filament"
+    ],
+    "answer": "In an electric field",
+    "hint": "Charges build up on plates separated by a dielectric.",
+    "description": "A capacitor stores energy in an electric field between two conductive plates.",
+    "level": "easy"
+  },
+  {
+    "question": "How does an inductor store energy?",
+    "options": [
+      "In a magnetic field",
+      "In an electric field",
+      "In a semiconductor junction",
+      "In a chemical electrolyte"
+    ],
+    "answer": "In a magnetic field",
+    "hint": "Current flowing through a coil creates magnetic flux around it.",
+    "description": "An inductor stores energy in a magnetic field when electric current flows through its coil.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the primary function of a resistor?",
+    "options": [
+      "Opposes current flow",
+      "Generates periodic waveforms",
+      "Converts AC to DC",
+      "Provides temporary backup power"
+    ],
+    "answer": "Opposes current flow",
+    "hint": "Its opposition to current is measured in ohms.",
+    "description": "A resistor limits or opposes the flow of electric current in a circuit.",
+    "level": "easy"
+  },
+  {
+    "question": "What does an amplifier do to an input signal?",
+    "options": [
+      "Increases signal amplitude",
+      "Converts DC to AC",
+      "Breaks the circuit on overcurrent",
+      "Stores charge in an electric field"
+    ],
+    "answer": "Increases signal amplitude",
+    "hint": "It makes a weak signal stronger in voltage, current, or power.",
+    "description": "An amplifier increases the amplitude (strength) of an electrical signal.",
+    "level": "easy"
+  },
+  {
+    "question": "Which device generates periodic signals without requiring an external AC input signal?",
+    "options": [
+      "Oscillator",
+      "Rectifier",
+      "Fuse",
+      "Resistor"
+    ],
+    "answer": "Oscillator",
+    "hint": "Think of clock signals or repeating sine/square waves.",
+    "description": "An oscillator generates continuous, periodic signals such as sine, square, or clock waves.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the main purpose of a UPS?",
+    "options": [
+      "Provides temporary backup power",
+      "Converts AC voltage to higher frequency",
+      "Measures electrical resistance",
+      "Amplifies low-frequency audio"
+    ],
+    "answer": "Provides temporary backup power",
+    "hint": "UPS stands for uninterruptible power supply.",
+    "description": "A UPS provides temporary backup power when the main power supply fails or fluctuates.",
+    "level": "easy"
+  },
+  {
+    "question": "What does an SMPS do?",
+    "options": [
+      "Converts and regulates electrical power efficiently",
+      "Stores energy in a magnetic field only",
+      "Emits light when forward-biased",
+      "Acts strictly as a manual switch"
+    ],
+    "answer": "Converts and regulates electrical power efficiently",
+    "hint": "SMPS stands for switched-mode power supply.",
+    "description": "An SMPS uses high-frequency switching to convert and regulate electrical power with high efficiency.",
+    "level": "easy"
+  },
+  {
+    "question": "Which component acts as an electrically controlled switch?",
+    "options": [
+      "Relay",
+      "Capacitor",
+      "Zener diode",
+      "Transformer"
+    ],
+    "answer": "Relay",
+    "hint": "A low-power control signal energizes a coil to open or close contacts.",
+    "description": "A relay is an electrically operated switch commonly used to control one circuit with another.",
+    "level": "easy"
+  },
+  {
+    "question": "How does a fuse protect a circuit?",
+    "options": [
+      "Protects against excessive current",
+      "Regulates AC frequency",
+      "Amplifies weak DC signals",
+      "Stores energy in an electric field"
+    ],
+    "answer": "Protects against excessive current",
+    "hint": "When current exceeds its rating, the element melts and opens the path.",
+    "description": "A fuse protects circuits and equipment by melting to break the circuit during excessive current.",
+    "level": "easy"
+  },
+  {
+    "question": "How does AC differ fundamentally from DC?",
+    "options": [
+      "AC periodically reverses direction, while DC flows in one direction",
+      "AC only flows in one direction, while DC reverses every second",
+      "AC cannot pass through a transformer, while DC always does",
+      "AC has zero voltage, while DC has constant frequency"
+    ],
+    "answer": "AC periodically reverses direction, while DC flows in one direction",
+    "hint": "Compare alternating current with direct current.",
+    "description": "Alternating current (AC) periodically reverses direction, whereas direct current (DC) flows in one direction.",
+    "level": "easy"
+  },
+  {
+    "question": "Which pair of components both store energy in fields rather than primarily dissipating it as heat?",
+    "options": [
+      "Capacitor and inductor",
+      "Resistor and fuse",
+      "LED and Zener diode",
+      "Relay and fuse"
+    ],
+    "answer": "Capacitor and inductor",
+    "hint": "One uses an electric field and the other uses a magnetic field.",
+    "description": "Capacitors store energy in an electric field and inductors store energy in a magnetic field.",
+    "level": "medium"
+  },
+  {
+    "question": "A current of 3 A flows through a resistor of 8 Ω. What is the voltage across the resistor?",
+    "options": [
+      "24 V",
+      "11 V",
+      "2.67 V",
+      "5 V"
+    ],
+    "answer": "24 V",
+    "hint": "Multiply current (3 A) by resistance (8 Ω) using V = IR.",
+    "description": "V = I × R = 3 A × 8 Ω = 24 V.",
+    "level": "easy"
+  },
+  {
+    "question": "A circuit has a voltage of 12 V and a current of 0.5 A. What is the electrical power?",
+    "options": [
+      "6 W",
+      "24 W",
+      "12.5 W",
+      "0.04 W"
+    ],
+    "answer": "6 W",
+    "hint": "Multiply voltage (12 V) by current (0.5 A).",
+    "description": "P = V × I = 12 V × 0.5 A = 6 W.",
+    "level": "easy"
+  },
+  {
+    "question": "A 100 W appliance runs for 2 hours. How much electrical energy does it use?",
+    "options": [
+      "200 Wh",
+      "50 Wh",
+      "102 Wh",
+      "20 Wh"
+    ],
+    "answer": "200 Wh",
+    "hint": "Multiply power (100 W) by time (2 hours).",
+    "description": "E = P × t = 100 W × 2 h = 200 Wh (0.2 kWh).",
+    "level": "easy"
+  },
+  {
+    "question": "If a load has a voltage of 20 V across it and draws 4 A of current, what is its resistance?",
+    "options": [
+      "5 Ω",
+      "80 Ω",
+      "0.2 Ω",
+      "16 Ω"
+    ],
+    "answer": "5 Ω",
+    "hint": "Divide voltage (20 V) by current (4 A).",
+    "description": "R = V / I = 20 V / 4 A = 5 Ω.",
+    "level": "easy"
+  },
+  {
+    "question": "A periodic signal has a time period (T) of 0.02 seconds. What is its frequency?",
+    "options": [
+      "50 Hz",
+      "20 Hz",
+      "0.02 Hz",
+      "100 Hz"
+    ],
+    "answer": "50 Hz",
+    "hint": "Divide 1 by the time period 0.02 s.",
+    "description": "f = 1 / T = 1 / 0.02 s = 50 Hz.",
+    "level": "easy"
+  },
+  {
+    "question": "A sinusoidal AC voltage has a maximum value of 141.4 V. What is its RMS voltage?",
+    "options": [
+      "100 V",
+      "200 V",
+      "70.7 V",
+      "141.4 V"
+    ],
+    "answer": "100 V",
+    "hint": "Divide 141.4 V by √2 (approximately 1.414).",
+    "description": "V_rms = V_max / √2 ≈ 141.4 V / 1.414 = 100 V.",
+    "level": "medium"
+  },
+  {
+    "question": "A 230 V supply delivers 2 A of current to a heater. How much energy in watt-hours (Wh) is consumed over 3 hours?",
+    "options": [
+      "1380 Wh",
+      "690 Wh",
+      "345 Wh",
+      "460 Wh"
+    ],
+    "answer": "1380 Wh",
+    "hint": "First find power P = V × I, then multiply by 3 hours.",
+    "description": "P = 230 V × 2 A = 460 W; E = P × t = 460 W × 3 h = 1380 Wh.",
+    "level": "medium"
+  },
+  {
+    "question": "A signal has a frequency of 250 Hz. What is its time period T ?",
+    "options": [
+      "0.004 s",
+      "0.25 s",
+      "250 s",
+      "0.04 s"
+    ],
+    "answer": "0.004 s",
+    "hint": "Divide 1 by 250.",
+    "description": "T = 1 / f = 1 / 250 Hz = 0.004 s (4 ms).",
+    "level": "medium"
+  },
+  {
+    "question": "If a sinusoidal AC waveform has an RMS voltage of 220 V, approximately what is its peak voltage V_max ?",
+    "options": [
+      "311 V",
+      "155.6 V",
+      "220 V",
+      "440 V"
+    ],
+    "answer": "311 V",
+    "hint": "Multiply 220 V by √2 (≈ 1.414).",
+    "description": "V_max = V_rms × √2 ≈ 220 V × 1.414 = 311.08 V (≈ 311 V).",
+    "level": "medium"
+  },
+  {
+    "question": "A 60 W bulb operates at 12 V DC. What is its resistance ?",
+    "options": [
+      "2.4 Ω",
+      "5 Ω",
+      "720 Ω",
+      "0.2 Ω"
+    ],
+    "answer": "2.4 Ω",
+    "hint": "First find current I = P / V = 60 / 12 = 5 A, or use R = V² / P.",
+    "description": "I = P / V = 60 W / 12 V = 5 A; then R = V / I = 12 V / 5 A = 2.4 Ω.",
+    "level": "hard"
+  },
+  {
+    "question": "Which data structure is typically used to implement a Priority Queue?",
+    "options": [
+      "Heap",
+      "Stack",
+      "Trie",
+      "Disjoint Set"
+    ],
+    "answer": "Heap",
+    "hint": "It keeps the highest- or lowest-priority element accessible at the root.",
+    "description": "A heap efficiently supports priority queue operations by maintaining heap order at the root.",
+    "level": "easy"
+  },
+  {
+    "question": "Which data structure commonly backs a dictionary or symbol table for fast key-based lookups?",
+    "options": [
+      "Hash Table",
+      "Segment Tree",
+      "Queue",
+      "Stack"
+    ],
+    "answer": "Hash Table",
+    "hint": "It maps keys to indices using a hash function.",
+    "description": "A hash table provides fast average-time lookups, insertions, and deletions for dictionaries and symbol tables.",
+    "level": "easy"
+  },
+  {
+    "question": "Which principle and data structure handle function call and recursion management?",
+    "options": [
+      "LIFO with a Stack",
+      "FIFO with a Queue",
+      "Prefix matching with a Trie",
+      "Range splitting with a Segment Tree"
+    ],
+    "answer": "LIFO with a Stack",
+    "hint": "The most recently called function finishes first.",
+    "description": "Recursion uses a call stack following Last-In, First-Out (LIFO) order so active frames unwind in reverse order.",
+    "level": "easy"
+  },
+  {
+    "question": "Which data structure drives Breadth-First Search (BFS) traversal in a graph?",
+    "options": [
+      "Queue",
+      "Stack",
+      "Heap",
+      "B+ Tree"
+    ],
+    "answer": "Queue",
+    "hint": "BFS visits nodes level by level in First-In, First-Out (FIFO) order.",
+    "description": "BFS uses a queue (FIFO) to explore neighboring nodes level by level before moving deeper.",
+    "level": "easy"
+  },
+  {
+    "question": "Which data structure is naturally used for Depth-First Search (DFS) traversal?",
+    "options": [
+      "Stack",
+      "Queue",
+      "Hash Table",
+      "Disjoint Set"
+    ],
+    "answer": "Stack",
+    "hint": "DFS goes as deep as possible along a branch before backtracking (LIFO).",
+    "description": "DFS uses a stack (either explicitly or via the recursion call stack) to explore deep paths first and backtrack.",
+    "level": "easy"
+  },
+  {
+    "question": "Both Dijkstra's shortest path algorithm and Prim's Minimum Spanning Tree algorithm rely on which abstraction?",
+    "options": [
+      "Priority Queue",
+      "Trie",
+      "FIFO Queue",
+      "Hash Table"
+    ],
+    "answer": "Priority Queue",
+    "hint": "Both repeatedly pick the minimum-weight or shortest-distance candidate next.",
+    "description": "Dijkstra's algorithm selects the unvisited vertex with the smallest tentative distance, and Prim's algorithm selects the minimum-weight edge connecting to the tree—both using a priority queue.",
+    "level": "medium"
+  },
+  {
+    "question": "Which tree structure is widely used for database indexing?",
+    "options": [
+      "B+ Tree",
+      "Stack",
+      "Disjoint Set",
+      "Queue"
+    ],
+    "answer": "B+ Tree",
+    "hint": "It keeps high branching factors and stores values in leaf nodes for fast disk range/point lookups.",
+    "description": "B+ Trees are standard for database indexing because they stay balanced and minimize disk I/O operations.",
+    "level": "easy"
+  },
+  {
+    "question": "Which data structure is best suited for prefix searching, such as autocomplete?",
+    "options": [
+      "Trie",
+      "Disjoint Set",
+      "Stack",
+      "Heap"
+    ],
+    "answer": "Trie",
+    "hint": "Shared prefixes follow the same path of character nodes.",
+    "description": "A trie (prefix tree) organizes strings character by character, making prefix searches fast.",
+    "level": "easy"
+  },
+  {
+    "question": "Which data structure supports Union-Find operations for tracking connected components or sets?",
+    "options": [
+      "Disjoint Set",
+      "Segment Tree",
+      "B+ Tree",
+      "Hash Table"
+    ],
+    "answer": "Disjoint Set",
+    "hint": "Also known as Union-Find, it merges sets and checks whether two elements share a representative.",
+    "description": "A Disjoint Set (Union-Find) data structure tracks partitioned elements and efficiently handles union and find queries.",
+    "level": "easy"
+  },
+  {
+    "question": "Which data structure is designed to answer range queries efficiently, such as sum or minimum over an interval?",
+    "options": [
+      "Segment Tree",
+      "Stack",
+      "Trie",
+      "FIFO Queue"
+    ],
+    "answer": "Segment Tree",
+    "hint": "Each node represents an interval or segment of an array.",
+    "description": "A segment tree divides an array into intervals so range queries and updates run in logarithmic time.",
+    "level": "medium"
+  },
+  {
+    "question": "What is the full form of HTTP?",
+    "options": [
+      "Hypertext Transfer Protocol",
+      "High Transfer Transmission Protocol",
+      "Hyperlink Terminal Transport Protocol",
+      "Host Transfer Text Protocol"
+    ],
+    "answer": "Hypertext Transfer Protocol",
+    "hint": "It transfers hypertext documents such as web pages.",
+    "description": "HTTP stands for Hypertext Transfer Protocol and is used to transfer web pages.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the main function of HTTP and what is its default port?",
+    "options": [
+      "Transfers web pages; default port 80",
+      "Secure web communication; default port 443",
+      "Transfers files; default port 21",
+      "Converts domain names into IP addresses; default port 53"
+    ],
+    "answer": "Transfers web pages; default port 80",
+    "hint": "Unencrypted web traffic uses port 80 by default.",
+    "description": "HTTP transfers web pages and uses default port 80.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the full form of HTTPS and what is its default port?",
+    "options": [
+      "HTTP Secure; default port 443",
+      "HTTP Standard; default port 80",
+      "Hypertext Transfer Protocol Security; default port 22",
+      "Host Transport Protocol Secure; default port 143"
+    ],
+    "answer": "HTTP Secure; default port 443",
+    "hint": "It provides secure web communication over port 443.",
+    "description": "HTTPS stands for HTTP Secure, handles secure web communication, and uses default port 443.",
+    "level": "easy"
+  },
+  {
+    "question": "What does FTP stand for and which default ports does it use?",
+    "options": [
+      "File Transfer Protocol; default ports 20, 21",
+      "Fast Transfer Protocol; default port 69",
+      "File Transmission Process; default port 22",
+      "Folder Transfer Protocol; default ports 67, 68"
+    ],
+    "answer": "File Transfer Protocol; default ports 20, 21",
+    "hint": "FTP transfers files and uses two standard ports: 20 and 21.",
+    "description": "FTP stands for File Transfer Protocol, transfers files, and uses default ports 20 and 21.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the full form of SFTP?",
+    "options": [
+      "SSH File Transfer Protocol",
+      "Secure FTP Transfer Protocol",
+      "Simple File Transfer Protocol",
+      "System File Transport Protocol"
+    ],
+    "answer": "SSH File Transfer Protocol",
+    "hint": "It runs file transfer securely over SSH.",
+    "description": "SFTP stands for SSH File Transfer Protocol and performs secure file transfer over SSH.",
+    "level": "easy"
+  },
+  {
+    "question": "Which protocol performs secure file transfer over SSH on default port 22?",
+    "options": [
+      "SFTP",
+      "TFTP",
+      "FTP",
+      "Telnet"
+    ],
+    "answer": "SFTP",
+    "hint": "It shares default port 22 with SSH.",
+    "description": "SFTP (SSH File Transfer Protocol) provides secure file transfer over SSH on default port 22.",
+    "level": "easy"
+  },
+  {
+    "question": "What does TFTP stand for, what is its main function, and what is its default port?",
+    "options": [
+      "Trivial File Transfer Protocol; simple file transfer; default port 69",
+      "Terminal File Transfer Protocol; remote login; default port 23",
+      "Temporary File Transfer Protocol; email download; default port 110",
+      "Trusted File Transfer Protocol; secure web traffic; default port 443"
+    ],
+    "answer": "Trivial File Transfer Protocol; simple file transfer; default port 69",
+    "hint": "TFTP handles simple file transfer on port 69.",
+    "description": "TFTP stands for Trivial File Transfer Protocol, handles simple file transfer, and uses default port 69.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the full form of SMTP?",
+    "options": [
+      "Simple Mail Transfer Protocol",
+      "Secure Mail Transport Protocol",
+      "Standard Message Transfer Protocol",
+      "Simple Mailbox Transmission Protocol"
+    ],
+    "answer": "Simple Mail Transfer Protocol",
+    "hint": "It is used to send emails.",
+    "description": "SMTP stands for Simple Mail Transfer Protocol.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the main function of SMTP and what is its default port?",
+    "options": [
+      "Sends emails; default port 25",
+      "Downloads/receives emails; default port 110",
+      "Accesses and synchronizes emails; default port 143",
+      "Automatically assigns IP addresses; default port 67"
+    ],
+    "answer": "Sends emails; default port 25",
+    "hint": "SMTP sends outgoing mail on port 25.",
+    "description": "SMTP sends emails and uses default port 25.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the full form of POP3?",
+    "options": [
+      "Post Office Protocol v3",
+      "Public Office Protocol v3",
+      "Postal Output Protocol v3",
+      "Post Operation Protocol v3"
+    ],
+    "answer": "Post Office Protocol v3",
+    "hint": "It is an email retrieval protocol on port 110.",
+    "description": "POP3 stands for Post Office Protocol v3.",
+    "level": "easy"
+  },
+  {
+    "question": "Which protocol downloads/receives emails on default port 110?",
+    "options": [
+      "POP3",
+      "SMTP",
+      "IMAP",
+      "DNS"
+    ],
+    "answer": "POP3",
+    "hint": "Compare its role with IMAP on port 143 and SMTP on port 25.",
+    "description": "POP3 (Post Office Protocol v3) downloads/receives emails and uses default port 110.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the full form of IMAP?",
+    "options": [
+      "Internet Message Access Protocol",
+      "Internal Mail Access Protocol",
+      "Internet Mailbox Allocation Protocol",
+      "Integrated Message Archive Protocol"
+    ],
+    "answer": "Internet Message Access Protocol",
+    "hint": "It accesses and synchronizes emails across devices.",
+    "description": "IMAP stands for Internet Message Access Protocol.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the main function of IMAP and what is its default port?",
+    "options": [
+      "Accesses and synchronizes emails; default port 143",
+      "Sends emails; default port 25",
+      "Downloads/receives emails; default port 110",
+      "Converts domain names into IP addresses; default port 53"
+    ],
+    "answer": "Accesses and synchronizes emails; default port 143",
+    "hint": "IMAP keeps messages synchronized on port 143.",
+    "description": "IMAP accesses and synchronizes emails and uses default port 143.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the full form of DNS?",
+    "options": [
+      "Domain Name System",
+      "Dynamic Network Service",
+      "Domain Network Server",
+      "Directory Name System"
+    ],
+    "answer": "Domain Name System",
+    "hint": "It maps human-readable domain names to IP addresses.",
+    "description": "DNS stands for Domain Name System.",
+    "level": "easy"
+  },
+  {
+    "question": "What does DHCP stand for?",
+    "options": [
+      "Dynamic Host Configuration Protocol",
+      "Default Host Connection Protocol",
+      "Dynamic Hardware Configuration Process",
+      "Direct Host Control Protocol"
+    ],
+    "answer": "Dynamic Host Configuration Protocol",
+    "hint": "It dynamically configures hosts with IP addresses.",
+    "description": "DHCP stands for Dynamic Host Configuration Protocol.",
+    "level": "easy"
+  },
+  {
+    "question": "Which protocol automatically assigns IP addresses and uses default ports 67, 68?",
+    "options": [
+      "DHCP",
+      "DNS",
+      "TFTP",
+      "FTP"
+    ],
+    "answer": "DHCP",
+    "hint": "Its main function is automatic IP address assignment.",
+    "description": "DHCP (Dynamic Host Configuration Protocol) automatically assigns IP addresses and uses default ports 67 and 68.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the full form of Telnet?",
+    "options": [
+      "Teletype Network",
+      "Telephone Network",
+      "Terminal Net",
+      "Telecommunication Network"
+    ],
+    "answer": "Teletype Network",
+    "hint": "It provides unencrypted remote login on port 23.",
+    "description": "Telnet stands for Teletype Network.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the main function of Telnet and what is its default port?",
+    "options": [
+      "Remote login (unencrypted); default port 23",
+      "Secure remote login; default port 22",
+      "Transfers files; default ports 20, 21",
+      "Sends emails; default port 25"
+    ],
+    "answer": "Remote login (unencrypted); default port 23",
+    "hint": "Unlike SSH on port 22, Telnet is unencrypted on port 23.",
+    "description": "Telnet is used for unencrypted remote login and uses default port 23.",
+    "level": "easy"
+  },
+  {
+    "question": "What is the full form of SSH, what is its main function, and what is its default port?",
+    "options": [
+      "Secure Shell; secure remote login; default port 22",
+      "System Shell; simple file transfer; default port 69",
+      "Secure Socket Host; secure web communication; default port 443",
+      "Session Shell; remote login (unencrypted); default port 23"
+    ],
+    "answer": "Secure Shell; secure remote login; default port 22",
+    "hint": "SSH provides encrypted remote access on port 22.",
+    "description": "SSH stands for Secure Shell, provides secure remote login, and uses default port 22.",
+    "level": "easy"
+  },
+  {
+    "question": "Which two protocols in the list both use default port 22?",
+    "options": [
+      "SFTP and SSH",
+      "FTP and TFTP",
+      "HTTP and HTTPS",
+      "SMTP and POP3"
+    ],
+    "answer": "SFTP and SSH",
+    "hint": "One is for secure remote login and the other is for secure file transfer over SSH.",
+    "description": "Both SFTP (SSH File Transfer Protocol) and SSH (Secure Shell) use default port 22.",
+    "level": "medium"
+  },
+  {
+    "question": "How do POP3 and IMAP differ in their main functions according to the table?",
+    "options": [
+      "POP3 downloads/receives emails (port 110), while IMAP accesses and synchronizes emails (port 143)",
+      "POP3 sends emails (port 25), while IMAP downloads/receives emails (port 110)",
+      "POP3 converts domain names (port 53), while IMAP assigns IP addresses (ports 67, 68)",
+      "POP3 transfers files (port 21), while IMAP handles secure login (port 22)"
+    ],
+    "answer": "POP3 downloads/receives emails (port 110), while IMAP accesses and synchronizes emails (port 143)",
+    "hint": "Compare port 110 with port 143.",
+    "description": "POP3 (port 110) downloads/receives emails, whereas IMAP (port 143) accesses and synchronizes emails.",
+    "level": "medium"
+  },
+  {
+    "question": "How do FTP and TFTP differ in function and default ports?",
+    "options": [
+      "FTP transfers files on ports 20, 21; TFTP handles simple file transfer on port 69",
+      "FTP handles simple file transfer on port 69; TFTP transfers files on ports 20, 21",
+      "FTP uses port 22; TFTP uses port 23",
+      "FTP uses port 80; TFTP uses port 443"
+    ],
+    "answer": "FTP transfers files on ports 20, 21; TFTP handles simple file transfer on port 69",
+    "hint": "FTP uses 20 and 21; TFTP uses 69.",
+    "description": "FTP (File Transfer Protocol) transfers files on ports 20 and 21, while TFTP (Trivial File Transfer Protocol) handles simple file transfer on port 69.",
+    "level": "medium"
+  },
+  {
+    "question": "Which protocol matches default port 53 and converts domain names into IP addresses?",
+    "options": [
+      "DNS",
+      "DHCP",
+      "IMAP",
+      "SMTP"
+    ],
+    "answer": "DNS",
+    "hint": "DNS stands for Domain Name System.",
+    "description": "DNS converts domain names into IP addresses and uses default port 53.",
+    "level": "easy"
+  },
+  {
+    "question": "Which protocol matches default ports 67, 68 and automatically assigns IP addresses?",
+    "options": [
+      "DHCP",
+      "DNS",
+      "FTP",
+      "Telnet"
+    ],
+    "answer": "DHCP",
+    "hint": "DHCP stands for Dynamic Host Configuration Protocol.",
+    "description": "DHCP automatically assigns IP addresses and uses default ports 67 and 68.",
+    "level": "easy"
+  },
+  {
+    "question": "On a 64-bit system where a pointer is 8 bytes and an int is 4 bytes, suppose int arr[5] = {10, 20, 30, 40, 50}; starts at memory address 0x1000. What is the value of *(arr + 3) and the address (arr + 3)?",
+    "options": [
+      "Value: 40, Address: 0x100c",
+      "Value: 30, Address: 0x1003",
+      "Value: 40, Address: 0x1018",
+      "Value: 50, Address: 0x100c"
+    ],
+    "answer": "Value: 40, Address: 0x100c",
+    "hint": "Pointer arithmetic scales by sizeof(int) = 4 bytes; 3 * 4 = 12 = 0x0c in hex.",
+    "description": "arr + 3 advances 3 * 4 = 12 bytes from 0x1000 to 0x100c (4108 in decimal). Dereferencing *(arr + 3) reads arr[3], which is 40.",
+    "level": "medium"
+  },
+  {
+    "question": "Given int a = 5; int *p = &a; int **pp = &p; what is the output of *pp == p && **pp == a and what does **pp = 20 do?",
+    "options": [
+      "Condition is true (1); **pp = 20 sets a to 20",
+      "Condition is false (0); **pp = 20 sets p to 20",
+      "Condition is true (1); **pp = 20 sets *p to a new address 20",
+      "Compile error due to double indirection"
+    ],
+    "answer": "Condition is true (1); **pp = 20 sets a to 20",
+    "hint": "Trace *pp first: it yields p, which equals &a.",
+    "description": "*pp evaluates to p (the address of a), and **pp evaluates to *p (the value of a, which is 5). Assigning **pp = 20 writes 20 directly into a.",
+    "level": "medium"
+  },
+  {
+    "question": "Suppose int matrix[3][4] is stored in row-major order starting at address 0x2000, with sizeof(int) == 4. At what byte offset and hexadecimal address is &matrix[1][2] located?",
+    "options": [
+      "Offset +24 bytes, Address: 0x2018",
+      "Offset +16 bytes, Address: 0x2010",
+      "Offset +12 bytes, Address: 0x200c",
+      "Offset +32 bytes, Address: 0x2020"
+    ],
+    "answer": "Offset +24 bytes, Address: 0x2018",
+    "hint": "Each row has 4 ints (16 bytes). Row 1 starts at +16 bytes, plus 2 ints (+8 bytes).",
+    "description": "Index offset is (1 * 4 + 2) = 6 ints. Byte offset is 6 * 4 = 24 bytes (0x18). 0x2000 + 0x18 = 0x2018.",
+    "level": "hard"
+  },
+  {
+    "question": "Assume 64-bit pointers (8 bytes) and int *p = (int *)0x5000; int *q = (int *)0x5014; assuming 4-byte ints, what does (q - p) evaluate to in C?",
+    "options": [
+      "5",
+      "20",
+      "4",
+      "80"
+    ],
+    "answer": "5",
+    "hint": "Pointer subtraction yields the number of elements of the pointed-to type between the two addresses.",
+    "description": "0x5014 - 0x5000 = 0x14 = 20 bytes. Dividing by sizeof(int) = 4 gives 20 / 4 = 5 elements.",
+    "level": "medium"
+  },
+  {
+  "question": "What happens in the following snippet?\n\nint *bad(void) {\n  int x = 42;\n  int *ptr = &x;\n  return ptr;\n}\n\nint main(void) {\n  int *p = bad();\n  return *p;\n}",
+  "options": [
+    "Undefined behavior due to returning a pointer to a local stack variable that goes out of scope",
+    "Guaranteed to return 42 safely because ptr copies the integer value",
+    "Compile-time syntax error for returning a pointer from a function",
+    "Sets *p to 0 automatically when bad() returns"
+  ],
+  "answer": "Undefined behavior due to returning a pointer to a local stack variable that goes out of scope",
+  "hint": "x has automatic storage duration inside bad() and ceases to exist once bad() returns.",
+  "description": "x is local to bad() and its lifetime ends when bad() returns, leaving p as a dangling pointer; dereferencing *p in main() causes undefined behavior.",
+  "level": "easy"
+},
+  {
+    "question": "What is the key distinction between HTTP status code 401 (Unauthorized) and 403 (Forbidden)?",
+    "options": [
+      "401 indicates authentication is required, whereas 403 means access is refused even after understanding the request",
+      "401 means the requested resource is permanently gone, whereas 403 means too many requests were sent",
+      "401 indicates a temporary redirect, whereas 403 indicates a permanent redirect",
+      "401 means the upstream server timed out, whereas 403 means the request body was too large"
+    ],
+    "answer": "401 indicates authentication is required, whereas 403 means access is refused even after understanding the request",
+    "hint": "Focus on whether credentials/authentication are missing versus refusing permission.",
+    "description": "401 Unauthorized indicates authentication is required, while 403 Forbidden means the server understands the request but refuses access.",
+    "level": "medium"
+  },
+  {
+    "question": "Which HTTP status code indicates that a new resource has been successfully created on the server?",
+    "options": [
+      "201",
+      "200",
+      "204",
+      "301"
+    ],
+    "answer": "201",
+    "hint": "200 is a general success, while this 2xx code specifically signals new resource creation.",
+    "description": "201 Created indicates that the request succeeded and a new resource was created.",
+    "level": "easy"
+  },
+  {
+    "question": "Which HTTP status code tells a client that it can reuse a cached response because the resource has not changed?",
+    "options": [
+      "304",
+      "301",
+      "302",
+      "404"
+    ],
+    "answer": "304",
+    "hint": "It is a 3xx code meaning Not Modified.",
+    "description": "304 Not Modified indicates that the cached version can be reused.",
+    "level": "easy"
+  },
+  {
+    "question": "An API gateway receives an invalid response from an upstream server. Which HTTP status code does this represent?",
+    "options": [
+      "502",
+      "500",
+      "503",
+      "504"
+    ],
+    "answer": "502",
+    "hint": "Compare Bad Gateway with Internal Server Error (500), Service Unavailable (503), and Gateway Timeout (504).",
+    "description": "502 Bad Gateway indicates an invalid response received from an upstream server.",
+    "level": "medium"
+  },
+  {
+    "question": "Which HTTP status code indicates that the client has sent too many requests within a given time (rate limit exceeded)?",
+    "options": [
+      "429",
+      "400",
+      "408",
+      "503"
+    ],
+    "answer": "429",
+    "hint": "Look for the 4xx client error code for Too Many Requests.",
+    "description": "429 Too Many Requests indicates that the rate limit has been exceeded.",
+    "level": "easy"
+  },
+  {
+    "question": "In the SQL logical execution order, which clause is executed first?",
+    "options": [
+      "FROM",
+      "SELECT",
+      "WHERE",
+      "ORDER BY"
+    ],
+    "answer": "FROM",
+    "hint": "SQL must identify the source table(s) before filtering, grouping, or selecting columns.",
+    "description": "FROM is step 1 in the logical execution order because the query first identifies the source table(s) to read data from.",
+    "level": "easy"
+  },
+  {
+    "question": "Which step happens immediately after WHERE and right before HAVING in the SQL logical execution order?",
+    "options": [
+      "GROUP BY",
+      "SELECT",
+      "DISTINCT",
+      "LIMIT / OFFSET"
+    ],
+    "answer": "GROUP BY",
+    "hint": "Individual rows are filtered in WHERE, then grouped into categories before group filtering in HAVING.",
+    "description": "After WHERE filters individual rows (step 3), GROUP BY groups rows into categories (step 4), followed by HAVING to filter groups (step 5).",
+    "level": "easy"
+  },
+  {
+    "question": "Why are column aliases defined in SELECT often unavailable in a WHERE clause according to logical execution order?",
+    "options": [
+      "WHERE is logically evaluated before SELECT",
+      "WHERE runs after ORDER BY and LIMIT / OFFSET",
+      "SELECT runs before FROM and JOIN / ON",
+      "WHERE only operates after DISTINCT removes duplicates"
+    ],
+    "answer": "WHERE is logically evaluated before SELECT",
+    "hint": "Compare step 3 (WHERE) with step 6 (SELECT).",
+    "description": "WHERE (step 3) filters individual rows before SELECT (step 6) chooses output columns or expressions.",
+    "level": "medium"
+  },
+  {
+    "question": "In what order are DISTINCT, ORDER BY, and LIMIT / OFFSET logically executed at the end of a query?",
+    "options": [
+      "DISTINCT, then ORDER BY, then LIMIT / OFFSET",
+      "ORDER BY, then DISTINCT, then LIMIT / OFFSET",
+      "LIMIT / OFFSET, then DISTINCT, then ORDER BY",
+      "DISTINCT, then LIMIT / OFFSET, then ORDER BY"
+    ],
+    "answer": "DISTINCT, then ORDER BY, then LIMIT / OFFSET",
+    "hint": "Duplicates are removed (step 7), then results are sorted (step 8), then row count is restricted (step 9).",
+    "description": "Logical execution order finishes with DISTINCT (step 7) to remove duplicate rows, ORDER BY (step 8) to sort the result, and LIMIT / OFFSET (step 9) to restrict returned rows.",
+    "level": "medium"
+  },
+  {
+    "question": "Which clause is evaluated before GROUP BY to filter individual rows rather than grouped categories?",
+    "options": [
+      "WHERE",
+      "HAVING",
+      "SELECT",
+      "DISTINCT"
+    ],
+    "answer": "WHERE",
+    "hint": "HAVING filters groups (step 5), whereas another clause filters individual rows (step 3).",
+    "description": "WHERE (step 3) filters individual rows before GROUP BY (step 4) creates groups, whereas HAVING (step 5) filters those groups afterward.",
+    "level": "easy"
+  }
+]

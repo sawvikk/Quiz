@@ -1,0 +1,259 @@
+* {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: url('images/bg.png') no-repeat center center fixed;
+            background-size: cover;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column; /* এলিমেন্টগুলো উপর-নিচ করার জন্য এটি জরুরি */
+            justify-content: center;
+            align-items: center;
+            overflow-x: hidden;
+            gap: 20px; /* ন্যাভবার ও কুইজ বক্সের মাঝখানের দূরত্ব */
+        }
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 90px;
+            width: 100%;
+            max-width: 750px;
+            margin: 0 auto 20px auto;
+            padding: 10px 20px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(5px);
+            -webkit-backdrop-filter: blur(5px); /* Safari support */
+            border-radius: 10px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            color: white;
+        }
+
+        .nav-home-btn {
+            font-size: 20px;
+            font-weight:900;
+            cursor: pointer;
+            color: #0c960c;
+            flex-shrink: 0;
+            user-select: none; /* Prevents text selection on accidental double clicks */
+        }
+
+        .nav-breadcrumbs {
+            font-size: 20px;
+            color: #ff7300;
+            font-style: italic;
+            text-align: right;
+            flex-grow: 1;
+        }
+        /* -------------------------------------------------------------
+           ২. গ্লাস-মরফিজম (স্বচ্ছ কাঁচের মতো কার্ড ইন্টারফেস)
+        ------------------------------------------------------------- */
+        .quiz-container {
+            background: rgba(255, 255, 255, 0.596); /* আধা-স্বচ্ছ ডার্ক ব্যাকগ্রাউন্ড */
+            backdrop-filter: blur(12px); /* পেছনের ছবিকে সুন্দরভাবে ঝাপসা করবে */
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            border-radius: 20px;
+            width: 100%;
+            max-width: 750px;
+            padding: 40px;
+            box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+            color: #ffffff;
+            transition: all 0.3s ease;
+        }
+
+        /* টপ অ্যাকসেন্ট বার */
+        .accent-bar {
+            width: 100%;
+            height: 5px;
+            background: #ff007f;
+            position: fixed;
+            top: 0;
+            left: 0;
+            z-index: 1000;
+        }
+
+        /* Style for the error subtitle message */
+        .error-subtitle {
+            color: #ff4757;
+            font-style: italic; /* Matches your previous subtitle aesthetic */
+            margin: 15px 0;
+        }
+
+        /* Ensure the layout looks structured inside the quiz card during an error */
+        #quiz-card h1 {
+            margin-bottom: 10px;
+        }
+
+        /* -------------------------------------------------------------
+           ৩. টেক্সট ও কম্পোনেন্ট স্টাইল
+        ------------------------------------------------------------- */
+        h1 {
+            font-size: 24px;
+            text-align: center;
+            margin-bottom: 25px;
+            color: #155f64;
+            text-shadow: 0 0 10px rgba(0, 240, 255, 0.3);
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 16px;
+            margin-bottom: 20px;
+            color: #0073ff;
+        }
+
+        .breadcrumb {
+            font-size: 13px;
+            color: #a4b0be;
+            margin-bottom: 20px;
+            font-style: italic;
+        }
+
+        /* বাটন ও অপশন লিস্ট */
+        .btn-list, .options-list {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .btn {
+            background: rgba(169, 191, 238, 0.364);
+            color: rgb(0, 0, 0);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            padding: 14px 20px;
+            font-size: 16px;
+            font-weight: bold;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: background 0.2s, transform 0.1s;
+            text-align: left;
+        }
+
+        .btn:hover {
+            background: #7396dd;
+            color: white;
+            transform: translateY(-2px);
+        }
+
+        .btn-submit { background: #2ed573; color: white; text-align: center; }
+        .btn-submit:hover { background: #26af5f; }
+
+        .btn-hint { background: #ff8800; color: #ffffff; text-align: center; }
+        .btn-hint:hover { background: #eebc33; color: white; }
+        
+        .btn-skip {background: rgba(153, 185, 255, 0.459); color: rgb(0, 0, 0); text-align:center; }
+        .btn-skip:hover { background: #a0afca; }
+
+                /* Button Row Layout */
+        .btn-row {
+            display: flex;
+            flex-direction: row;
+            margin-top: 25px;
+            gap: 10px; /* Optional: adds a nice clean gap between row buttons */
+        }
+
+        /* Row-specific sizing factors */
+        .flex-small {
+            flex: 1;
+        }
+
+        .flex-large {
+            flex: 1.5;
+        }
+
+        /* Quit/Abort Button Specific Styling */
+        .btn-quit {
+            margin-top: 20px;
+            width: 100%;
+            text-align: center;
+            background: rgba(235, 94, 85, 0.2);
+            border: 1px solid #ff4757;
+        }
+
+        /* Optional: Smooth hover transitions for the quit button */
+        .btn-quit:hover {
+            background: rgba(235, 94, 85, 0.3);
+                color: #ff4757;
+        }
+
+        /* অপশন রেডিও বাটন কাস্টমাইজেশন */
+        .option-label {
+            background: rgb(255, 166, 0);
+            padding: 14px 20px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            cursor: pointer;
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: background 0.2s;
+        }
+
+        .option-label:hover {
+            background: rgb(255, 136, 0);
+        }
+
+        .option-label input[type="radio"] {
+            accent-color: #ff007f;
+            transform: scale(1.3);
+        }
+
+        /* -------------------------------------------------------------
+           ৪. গেমপ্লে এলিমেন্টস
+        ------------------------------------------------------------- */
+        .hud-panel {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            margin-bottom: 15px;
+            color: #682ed5;
+        }
+
+        .question-title {
+            color: #ff007f;
+            font-size: 18px;
+            margin-bottom: 15px;
+        }
+
+        .hint-text {
+            margin: 10px;
+            padding: 12px;
+            background: rgba(236, 204, 104, 0.15);
+            border: 4px solid #eccc68;
+            border-radius: 4px;
+            color: #745700;
+            font-style: italic;
+            display:none;
+        }
+
+        /* স্ক্রলিং রিভিউ কার্ড */
+        .review-box {
+            max-height: 400px;
+            overflow-y: auto;
+            margin: 20px 0;
+            padding-right: 10px;
+        }
+
+        .review-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 15px;
+            text-align: justify;
+            margin-bottom: 15px;
+        }
+
+        .review-card h3 { color: #4a4dff; font-size: 16px; margin-bottom: 5px; }
+        .review-card p { font-size: 14px; margin-bottom: 5px; }
+        .review-ans { color: #2ed573; font-weight: bold; }
+        .review-desc { color: #1e58a0; font-size: 13px; border-top: 1px dashed rgba(255,255,255,0.1); padding-top: 5px; margin-top: 5px; }
+
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-thumb { background: rgba(255, 255, 255, 0.2); border-radius: 10px; }
+    
